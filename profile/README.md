@@ -1,12 +1,7 @@
-<!-- RunnerDeck Organization Profile v1.2 -->
+<!-- RunnerDeck Organization Profile v1.3 — Neon Cyber-Tech -->
 <p align="center">
-  <img src="https://raw.githubusercontent.com/RunnerDeck/.github/main/profile/assets/runnerdeck-banner.png" alt="RunnerDeck — Self-hosted GitHub Actions runner management" width="100%" />
-</p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/RunnerDeck/.github/main/profile/assets/badges/development.svg" alt="Development: In progress" />
-  <img src="https://raw.githubusercontent.com/RunnerDeck/.github/main/profile/assets/badges/platforms.svg" alt="Target platforms: Windows and Linux" />
-  <img src="https://raw.githubusercontent.com/RunnerDeck/.github/main/profile/assets/badges/runners.svg" alt="Focus: Self-hosted runners" />
+  <img src="https://raw.githubusercontent.com/RunnerDeck/.github/main/profile/assets/runnerdeck-banner.png" alt="RunnerDeck — Self-Hosted GitHub Actions Runners" width="100%" />
+  <img src="https://raw.githubusercontent.com/RunnerDeck/.github/main/profile/assets/neon-profile.svg" alt="RunnerDeck is in development for Windows and Linux. Six planned modules: Runner Management, Diagnostics and Monitoring, AI Diagnostics, Security and Credentials, Settings and Configuration, Notifications. Long-Term Vision: future server and infrastructure management." width="100%" />
 </p>
 
 <p align="center">
@@ -19,13 +14,8 @@
   <a href="https://docs.github.com/en/actions">GitHub Actions Docs</a>
 </p>
 
----
-
-## About
-
-RunnerDeck is an independent software project building a native desktop application for managing and monitoring self-hosted GitHub Actions runners. The goal is to make runner setup, day-to-day operations and troubleshooting more accessible to individual developers, teams and organizations.
-
-> **Development status:** In development. The features and platforms below describe intended capabilities, not a claim of production readiness.
+<details>
+<summary>Development roadmap &amp; technical information</summary>
 
 ## Development focus
 
@@ -67,18 +57,8 @@ These technology targets remain subject to dependency verification, implementati
 
 The roadmap is directional, not a release schedule. No dates or completion claims are implied.
 
-## Long-term vision — distant future
+</details>
 
-RunnerDeck may eventually explore advanced server management, remote system administration, centralized infrastructure management, distributed monitoring and enterprise capabilities.
+<p align="center"><sub>Independent project. Not an official GitHub product.</sub></p>
 
-**These are exploratory ideas for the distant future, not part of current development priorities.** There are no implementation commitments or release dates. The primary focus remains the desktop application for self-hosted GitHub Actions runner management.
-
-## Repositories and participation
-
-Explore the [RunnerDeck repositories](https://github.com/orgs/RunnerDeck/repositories) for available resources, documentation and repository-specific contribution guidelines.
-
-Please do not share access tokens, API keys, private logs or sensitive infrastructure details in public issues. Follow repository-specific security and reporting instructions where available.
-
----
-
-*Independent project. Not an official GitHub product.*
+Please do not share access tokens, API keys, private logs or sensitive infrastructure details in public issues.
