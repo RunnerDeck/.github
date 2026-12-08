@@ -1,11 +1,6 @@
-<!-- RunnerDeck Organization Profile v1.3 — Neon Cyber-Tech -->
+<!-- RunnerDeck Organization Profile v1.4 — Refined developer platform -->
 <p align="center">
-  <img src="https://raw.githubusercontent.com/RunnerDeck/.github/main/profile/assets/runnerdeck-banner.png" alt="RunnerDeck — Self-Hosted GitHub Actions Runners" width="100%" />
-  <img src="https://raw.githubusercontent.com/RunnerDeck/.github/main/profile/assets/neon-profile.svg" alt="RunnerDeck is in development for Windows and Linux. Six planned modules: Runner Management, Diagnostics and Monitoring, AI Diagnostics, Security and Credentials, Settings and Configuration, Notifications. Long-Term Vision: future server and infrastructure management." width="100%" />
-</p>
-
-<p align="center">
-  <a href="https://www.githubstatus.com/"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fwww.githubstatus.com%2Fapi%2Fv2%2Fcomponents.json&amp;query=%24.components%5B%3F%28%40.id%3D%3D%22br0l2tvcx85d%22%29%5D.status&amp;label=GitHub+Actions&amp;color=09687e&amp;labelColor=21262d&amp;style=for-the-badge&amp;logo=githubactions&amp;logoColor=white&amp;cacheSeconds=300" alt="GitHub Actions service status" /></a>
+  <img src="https://raw.githubusercontent.com/RunnerDeck/.github/main/profile/assets/runnerdeck-profile-v1.4.svg" alt="RunnerDeck — independent self-hosted GitHub Actions runner management platform in development for Windows and Linux. Planned capabilities: runner management, diagnostics and monitoring, AI diagnostics, security and credentials, settings and configuration, and notifications. Future server and infrastructure management is conceptual." width="100%" />
 </p>
 
 <p align="center">
@@ -32,7 +27,7 @@
 
 ## GitHub Actions service status
 
-The badge above reads the official GitHub Actions component status through Shields.io. It updates automatically, subject to caching; click it for incident details. The badge reports **GitHub's service status**, not the availability of individual RunnerDeck runners or their jobs. Badge color is neutral and does not indicate service health; read the displayed status text.
+Visit the [official GitHub Status page](https://www.githubstatus.com/) for current GitHub Actions availability and incident details. This reports **GitHub's service status**, not the availability of individual RunnerDeck runners or their jobs. No live runner or service status is embedded in this profile.
 
 ## Technical direction
 
