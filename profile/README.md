@@ -39,6 +39,7 @@ Windows and Linux desktop foundations are the current focus. AI-assisted diagnos
 | [RunnerDeck project](https://github.com/RunnerDeck/RunnerDeck) | Product vision, editions and development direction |
 | [Organization Hub](https://github.com/RunnerDeck/.github) | Organization resources and shared presentation |
 | [Brand system v1.6](https://github.com/RunnerDeck/.github/blob/main/profile/BRANDING.md) | Visual identity and editorial standards |
+| [Technical Design System](https://github.com/RunnerDeck/.github/tree/main/design-system) | Shared design tokens, component preview and validation |
 | [GitHub Status](https://www.githubstatus.com/) · [Actions documentation](https://docs.github.com/en/actions) | Official service availability and integration guidance |
 
 <details>

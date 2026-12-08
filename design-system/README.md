@@ -1,0 +1,21 @@
+# RunnerDeck Design System
+
+**Version 1.0.0-draft** — shared technical foundation for the existing RunnerDeck branding v1.6. This is not an application release.
+
+![RunnerDeck Organization Hub](../profile/assets/runnerdeck-banner.png)
+
+| Resource | Purpose |
+| --- | --- |
+| [Brand guidelines](docs/BRAND-GUIDELINES.md) | Visual and accessibility rules |
+| [Source provenance](docs/SOURCES.md) | Original asset identities and measurement limitations |
+| [CSS tokens](tokens/colors.css) · [JSON tokens](tokens/colors.json) | Shared palette |
+| [Typography](tokens/typography.json) · [Effects](tokens/effects.css) | Proposed implementation values |
+| [Components](components/runnerdeck.css) | Reusable panel, grid, button and focus styles |
+| [Preview HTML](templates/preview.html) | Download/clone this repository and open locally; GitHub displays source |
+| [Validation](tests/VALIDATION.md) | Static checks and contrast calculations |
+| [Continuation log](docs/CONTINUE.md) | Current state and next steps |
+| [Changelog](CHANGELOG.md) | Version history |
+
+Keep this directory and the existing profile assets together. Import `components/runnerdeck.css` to use the standalone preview styling; scope or adapt it when embedding in an application. No build, external fonts or network dependencies. Native desktop implementation (C++/wxWidgets) remains separate.
+
+Independent project. Not an official GitHub product.
