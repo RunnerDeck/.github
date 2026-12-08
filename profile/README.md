@@ -1,13 +1,25 @@
-<!-- RunnerDeck Organization Profile v1.4 — Refined developer platform -->
+<!-- RunnerDeck Organization Profile v1.5 — Neon Developer Platform -->
 <p align="center">
-  <img src="https://raw.githubusercontent.com/RunnerDeck/.github/main/profile/assets/runnerdeck-profile-v1.4.svg" alt="RunnerDeck — independent self-hosted GitHub Actions runner management platform in development for Windows and Linux. Planned capabilities: runner management, diagnostics and monitoring, AI diagnostics, security and credentials, settings and configuration, and notifications. Future server and infrastructure management is conceptual." width="100%" />
+  <a href="https://github.com/RunnerDeck/RunnerDeck">
+    <img src="https://raw.githubusercontent.com/RunnerDeck/.github/main/profile/assets/RunnerDeck%20Neon%20Developer%20Platform.png" alt="RunnerDeck — independent self-hosted GitHub Actions runner management platform in development. Planned areas: runner management, diagnostics and monitoring, AI diagnostics, security and credentials, settings and configuration, and notifications." width="100%" />
+  </a>
 </p>
 
 <p align="center">
+  <strong>In development · Windows &amp; Linux target platforms · Self-hosted GitHub Actions</strong>
+</p>
+
+<p align="center">
+  <a href="https://github.com/RunnerDeck/RunnerDeck">Main project</a> ·
   <a href="https://github.com/orgs/RunnerDeck/repositories">Repositories</a> ·
+  <a href="https://github.com/RunnerDeck/.github">Organization Hub</a> ·
   <a href="https://www.githubstatus.com/">GitHub Status</a> ·
   <a href="https://docs.github.com/en/actions">GitHub Actions Docs</a>
 </p>
+
+## About RunnerDeck
+
+RunnerDeck is an independent desktop platform in development for managing, monitoring, diagnosing and automating self-hosted GitHub Actions runners. The artwork represents the intended product direction, not released features. Server and broader infrastructure management remain conceptual.
 
 <details>
 <summary>Development roadmap &amp; technical information</summary>
