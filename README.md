@@ -1,15 +1,17 @@
-<!-- RunnerDeck Organization Hub v1.5 -->
+<!-- RunnerDeck Organization Hub v1.6 — Neon Developer Platform -->
 <p align="center">
-  <img src="./profile/assets/runnerdeck-banner.png" alt="RunnerDeck — self-hosted GitHub Actions runner management" width="100%" />
+  <a href="https://github.com/RunnerDeck"><img src="./profile/assets/runnerdeck-banner.png" alt="RunnerDeck — self-hosted GitHub Actions runner management" width="100%" /></a>
 </p>
 
 <h1 align="center">Organization Hub</h1>
 <p align="center"><strong>Governance · Security · Standards · Community</strong></p>
 <p align="center">The central home for the public organization profile and shared resources of the RunnerDeck ecosystem.</p>
+<p align="center"><strong>IN DEVELOPMENT</strong> &nbsp;·&nbsp; Windows &amp; Linux target platforms &nbsp;·&nbsp; Self-hosted GitHub Actions</p>
 
 <p align="center">
-  <a href="https://github.com/RunnerDeck">Organization profile</a> ·
-  <a href="https://github.com/RunnerDeck/RunnerDeck">RunnerDeck project</a> ·
+  <a href="https://github.com/RunnerDeck">Organization</a> &nbsp;·&nbsp;
+  <a href="https://github.com/RunnerDeck/RunnerDeck">Project</a> &nbsp;·&nbsp;
+  <a href="https://github.com/RunnerDeck/.github">Organization Hub</a> &nbsp;·&nbsp;
   <a href="https://github.com/orgs/RunnerDeck/repositories">Repositories</a>
 </p>
 
@@ -23,15 +25,17 @@
 | Security | Responsible handling of credentials, access and sensitive information |
 | Standards | Consistent documentation, development and quality practices |
 | Community | Clear project information and constructive collaboration |
+| [Brand system v1.6](profile/BRANDING.md) | Shared visual identity, approved artwork and editorial rules |
 
-These areas describe the intended organization structure; formal policies will be linked when published.
+Governance, security, standards and community describe the intended organization structure; formal policies will be linked when published.
 
 ## Repository structure
 
 | Location | Purpose |
 | --- | --- |
-| [`profile/README.md`](profile/README.md) | Public organization landing page |
-| [`profile/assets/`](profile/assets/) | Branding, illustrations and profile artwork |
+| [Public organization profile](profile/README.md) | Landing page and development direction |
+| [Brand system](profile/BRANDING.md) | Visual and editorial guidelines |
+| [Brand assets](profile/assets/) | Original banners, illustrations and profile artwork |
 
 ## Project status
 
@@ -43,4 +47,4 @@ Please do not publish access tokens, API keys, private logs or sensitive infrast
 
 ---
 
-<p align="center"><sub>Independent project. Not an official GitHub product.</sub></p>
+<p align="center"><sub>Independent project · Not an official GitHub product · Organization branding v1.6</sub></p>
