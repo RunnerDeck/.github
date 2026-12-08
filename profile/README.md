@@ -1,30 +1,50 @@
-<!-- RunnerDeck Organization Profile v1.5 — Neon Developer Platform -->
+<!-- RunnerDeck Organization Profile v1.6 — Neon Developer Platform -->
 <p align="center">
   <a href="https://github.com/RunnerDeck/RunnerDeck">
     <img src="https://raw.githubusercontent.com/RunnerDeck/.github/main/profile/assets/RunnerDeck%20Neon%20Developer%20Platform.png" alt="RunnerDeck — independent self-hosted GitHub Actions runner management platform in development. Planned areas: runner management, diagnostics and monitoring, AI diagnostics, security and credentials, settings and configuration, and notifications." width="100%" />
   </a>
 </p>
 
-<p align="center">
-  <strong>In development · Windows &amp; Linux target platforms · Self-hosted GitHub Actions</strong>
-</p>
+<h1 align="center">RunnerDeck</h1>
+<p align="center"><strong>Independent desktop platform for GitHub Actions self-hosted runner management.</strong></p>
+<p align="center"><strong>IN DEVELOPMENT</strong> &nbsp;·&nbsp; Windows &amp; Linux target platforms &nbsp;·&nbsp; Self-hosted GitHub Actions</p>
 
 <p align="center">
-  <a href="https://github.com/RunnerDeck/RunnerDeck">Main project</a> ·
-  <a href="https://github.com/orgs/RunnerDeck/repositories">Repositories</a> ·
-  <a href="https://github.com/RunnerDeck/.github">Organization Hub</a> ·
-  <a href="https://www.githubstatus.com/">GitHub Status</a> ·
-  <a href="https://docs.github.com/en/actions">GitHub Actions Docs</a>
+  <a href="https://github.com/RunnerDeck">Organization</a> &nbsp;·&nbsp;
+  <a href="https://github.com/RunnerDeck/RunnerDeck">Project</a> &nbsp;·&nbsp;
+  <a href="https://github.com/RunnerDeck/.github">Organization Hub</a> &nbsp;·&nbsp;
+  <a href="https://github.com/orgs/RunnerDeck/repositories">Repositories</a>
 </p>
 
-## About RunnerDeck
+---
 
-RunnerDeck is an independent desktop platform in development for managing, monitoring, diagnosing and automating self-hosted GitHub Actions runners. The artwork represents the intended product direction, not released features. Server and broader infrastructure management remain conceptual.
+## Built around the runner lifecycle
+
+RunnerDeck is in development for individual developers, home labs and teams. Its intended desktop experience brings runner administration, workflow visibility, monitoring and diagnostics together. The hero artwork illustrates the product direction, not released features.
+
+| Development area | Intended experience |
+| --- | --- |
+| Runner management | Configure, organize and monitor runner lifecycles |
+| GitHub Actions | Inspect workflows, jobs and execution logs |
+| Diagnostics | Investigate connectivity, dependencies and host health |
+| Security & credentials | Protect access and keep optional integrations user-controlled |
+| Settings & notifications | Configure preferences and actionable alerts |
+
+Windows and Linux desktop foundations are the current focus. AI-assisted diagnostics are planned; broader Server and Hybrid concepts remain experimental and paused.
+
+## Explore RunnerDeck
+
+| Resource | Purpose |
+| --- | --- |
+| [RunnerDeck project](https://github.com/RunnerDeck/RunnerDeck) | Product vision, editions and development direction |
+| [Organization Hub](https://github.com/RunnerDeck/.github) | Organization resources and shared presentation |
+| [Brand system v1.6](https://github.com/RunnerDeck/.github/blob/main/profile/BRANDING.md) | Visual identity and editorial standards |
+| [GitHub Status](https://www.githubstatus.com/) · [Actions documentation](https://docs.github.com/en/actions) | Official service availability and integration guidance |
 
 <details>
 <summary>Development roadmap &amp; technical information</summary>
 
-## Development focus
+### Development focus
 
 | Area | Intended capabilities | Stage |
 | --- | --- | --- |
@@ -37,11 +57,11 @@ RunnerDeck is an independent desktop platform in development for managing, monit
 | Security and credentials | Protected credential handling and permissions | Planned |
 | Settings and notifications | Preferences, alerts and integrations | Planned |
 
-## GitHub Actions service status
+### GitHub Actions service status
 
 Visit the [official GitHub Status page](https://www.githubstatus.com/) for current GitHub Actions availability and incident details. This reports **GitHub's service status**, not the availability of individual RunnerDeck runners or their jobs. No live runner or service status is embedded in this profile.
 
-## Technical direction
+### Technical direction
 
 | Layer | Technology / target |
 | --- | --- |
@@ -53,7 +73,7 @@ Visit the [official GitHub Status page](https://www.githubstatus.com/) for curre
 
 These technology targets remain subject to dependency verification, implementation and testing.
 
-## Development roadmap
+### Development roadmap
 
 | Horizon | Focus |
 | --- | --- |
@@ -66,6 +86,8 @@ The roadmap is directional, not a release schedule. No dates or completion claim
 
 </details>
 
-<p align="center"><sub>Independent project. Not an official GitHub product.</sub></p>
+---
+
+<p align="center"><sub>Independent project · Not an official GitHub product · Organization branding v1.6</sub></p>
 
 Please do not share access tokens, API keys, private logs or sensitive infrastructure details in public issues.
