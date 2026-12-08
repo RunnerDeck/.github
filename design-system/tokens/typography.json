@@ -1,0 +1,12 @@
+{
+  "status": "proposed; original raster font unknown",
+  "body": "system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif",
+  "wordmark": "Use official artwork; do not retype as official logo",
+  "sizes": {
+    "caption": 12,
+    "body": 16,
+    "heading": 24,
+    "display": 40
+  },
+  "lineHeight": 1.5
+}

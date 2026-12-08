@@ -1,0 +1,11 @@
+# RunnerDeck brand guidelines
+
+Technical design-system version 1.0.0-draft. Complements [public branding v1.6](../../profile/BRANDING.md).
+
+Preserve existing original banners and logo files. The owner-supplied Organization Hub reference uses an italic white/cyan RunnerDeck wordmark, dark navy background and luminous green/cyan/blue/violet/magenta accents. Preserve the aspect ratio, disclaimer and composition. Use existing artwork rather than recreating the wordmark; its original typeface has not been identified.
+
+The portrait-derived palette in [colors.json](../tokens/colors.json) is a supplied representative selection, not recovered source design variables. It differs from the older five-color conceptual v1.6 palette; do not retroactively label that palette as measured. Use cyan for primary interactions, green for security/positive states and violet/magenta for AI, notifications and vision. Keep body text white; use the lighter purple for normal AI text and original violet for decoration. The gradient spacing, typography, radius and glow are proposed.
+
+Use real text for essential content, visible keyboard focus, descriptive alternatives and status labels in addition to color. Respect reduced motion. Do not claim full WCAG compliance without runtime and assistive-technology testing. GitHub controls its own page theme; the CSS is not injected into GitHub README pages.
+
+Retain the independent-project disclaimer and distinguish planned features from verified releases. Server and Hybrid concepts are experimental and paused.

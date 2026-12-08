@@ -1,0 +1,25 @@
+:root {
+  --rd-neon-cyan: #00EAFC;
+  --rd-neon-green: #00DF36;
+  --rd-neon-blue: #11A1F2;
+  --rd-neon-violet: #9243F5;
+  --rd-turquoise: #00CCA8;
+  --rd-neon-magenta: #B247F7;
+  --rd-bg-primary: #01060F;
+  --rd-bg-secondary: #07111C;
+  --rd-panel-cyan: #0A1926;
+  --rd-panel-green: #0B1925;
+  --rd-panel-purple: #0C1828;
+  --rd-panel-vision: #0E1026;
+  --rd-text-primary: #FFFFFF;
+  --rd-runner: #57FFFF;
+  --rd-diagnostics: #5DFFF6;
+  --rd-ai: #9243F5;
+  --rd-security: #61FFCA;
+  --rd-notifications: #E89EFF;
+  --rd-vision: #DF74F7;
+  --rd-border-cyan: #5DA1B9;
+  --rd-border-green: #4DB399;
+  --rd-border-purple: #B19BE0;
+  --rd-gradient: linear-gradient(90deg, var(--rd-turquoise), var(--rd-neon-blue), var(--rd-neon-magenta));
+}

@@ -35,6 +35,7 @@ Governance, security, standards and community describe the intended organization
 | --- | --- |
 | [Public organization profile](profile/README.md) | Landing page and development direction |
 | [Brand system](profile/BRANDING.md) | Visual and editorial guidelines |
+| [Technical Design System](design-system/) | Shared color tokens, components, preview and validation |
 | [Brand assets](profile/assets/) | Original banners, illustrations and profile artwork |
 
 ## Project status

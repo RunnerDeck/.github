@@ -1,0 +1,37 @@
+{
+  "version": "1.0.0-draft",
+  "provenance": "Owner-supplied pixel measurements; source blob ID and size confirmed; pixel values not independently recalculated.",
+  "colors": {
+    "neon-cyan": "#00EAFC",
+    "neon-green": "#00DF36",
+    "neon-blue": "#11A1F2",
+    "neon-violet": "#9243F5",
+    "turquoise": "#00CCA8",
+    "neon-magenta": "#B247F7",
+    "bg-primary": "#01060F",
+    "bg-secondary": "#07111C",
+    "panel-cyan": "#0A1926",
+    "panel-green": "#0B1925",
+    "panel-purple": "#0C1828",
+    "panel-vision": "#0E1026",
+    "text-primary": "#FFFFFF",
+    "runner": "#57FFFF",
+    "diagnostics": "#5DFFF6",
+    "ai": "#9243F5",
+    "security": "#61FFCA",
+    "notifications": "#E89EFF",
+    "vision": "#DF74F7",
+    "border-cyan": "#5DA1B9",
+    "border-green": "#4DB399",
+    "border-purple": "#B19BE0"
+  },
+  "gradient": {
+    "stops": [
+      "#00CCA8",
+      "#11A1F2",
+      "#B247F7"
+    ],
+    "angle": 90,
+    "distribution": "proposed equal spacing"
+  }
+}

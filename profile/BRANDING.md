@@ -43,3 +43,7 @@ Use descriptive alternative text and responsive image widths. Keep essential inf
 ## Change control
 
 The previous public presentation is preserved in the `backup/branding-v1.5` branches of both public repositories. Keep original artwork and avoid overwriting source assets. A GitHub branch is not a physical SSD backup; separately verify any local backup before marking it complete.
+
+## Technical design system
+
+See [RunnerDeck Design System v1.0.0-draft](../design-system/) for the portrait-derived 22 named color tokens, proposed component styles, source provenance and validation. This is a separate technical specification; the five-color direction above is historical conceptual guidance, not a measured palette. Existing public branding remains v1.6.
