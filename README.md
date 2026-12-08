@@ -7,6 +7,12 @@
 <p align="center"><strong>Governance · Security · Standards · Community</strong></p>
 <p align="center">The central home for the public organization profile and shared resources of the RunnerDeck ecosystem.</p>
 <p align="center"><strong>IN DEVELOPMENT</strong> &nbsp;·&nbsp; Windows &amp; Linux target platforms &nbsp;·&nbsp; Self-hosted GitHub Actions</p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/RunnerDeck/.github/main/profile/assets/badges/development.svg" alt="Development in progress" />
+  <img src="https://raw.githubusercontent.com/RunnerDeck/.github/main/profile/assets/badges/platforms.svg" alt="Target platforms: Windows and Linux" />
+  <img src="https://raw.githubusercontent.com/RunnerDeck/.github/main/profile/assets/badges/runners.svg" alt="Focus: self-hosted runners" />
+</p>
+
 
 <p align="center">
   <a href="https://github.com/RunnerDeck">Organization</a> &nbsp;·&nbsp;
@@ -15,19 +21,28 @@
   <a href="https://github.com/orgs/RunnerDeck/repositories">Repositories</a>
 </p>
 
+<p align="center"><a href="https://github.com/RunnerDeck/.github/blob/main/organization/README.md">Organization standards</a> · <a href="https://github.com/RunnerDeck/RunnerDeck/tree/main/docs">Product documentation</a> · <a href="https://github.com/RunnerDeck/.github/issues/new/choose">Feedback</a> · <a href="https://github.com/RunnerDeck/.github/tree/main/design-system">Design system</a></p>
+
 ---
 
 ## Organization resources
 
 | Area | Purpose |
 | --- | --- |
-| Governance | Project direction, ownership and collaboration principles |
-| Security | Responsible handling of credentials, access and sensitive information |
-| Standards | Consistent documentation, development and quality practices |
-| Community | Clear project information and constructive collaboration |
+| [Governance](organization/GOVERNANCE.md) | Project direction, ownership and collaboration principles |
+| [Security](SECURITY.md) | Responsible handling of credentials, access and sensitive information |
+| [Standards](organization/REPOSITORY-STANDARDS.md) | Consistent documentation, development and quality practices |
+| [Community](CONTRIBUTING.md) | Clear project information and constructive collaboration |
 | [Brand system v1.6](profile/BRANDING.md) | Shared visual identity, approved artwork and editorial rules |
 
-Governance, security, standards and community describe the intended organization structure; formal policies will be linked when published.
+The [organization handbook](organization/) brings together the shared working conventions, community guidance and setup log. These documents do not change GitHub permissions or imply a released product.
+
+## Repository directory
+
+| Repository | Role | Status |
+| --- | --- | --- |
+| [RunnerDeck](https://github.com/RunnerDeck/RunnerDeck) | Product information, license and development direction | In development |
+| [.github](https://github.com/RunnerDeck/.github) | Organization profile, branding, standards and feedback | Active documentation |
 
 ## Repository structure
 
@@ -37,6 +52,8 @@ Governance, security, standards and community describe the intended organization
 | [Brand system](profile/BRANDING.md) | Visual and editorial guidelines |
 | [Technical Design System](design-system/) | Shared color tokens, components, preview and validation |
 | [Brand assets](profile/assets/) | Original banners, illustrations and profile artwork |
+| [Organization handbook](organization/) | Governance, standards and setup log |
+| [Feedback templates](.github/ISSUE_TEMPLATE/) | Structured non-sensitive reports and requests |
 
 ## Project status
 

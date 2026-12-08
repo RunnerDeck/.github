@@ -8,6 +8,12 @@
 <h1 align="center">RunnerDeck</h1>
 <p align="center"><strong>Independent desktop platform for GitHub Actions self-hosted runner management.</strong></p>
 <p align="center"><strong>IN DEVELOPMENT</strong> &nbsp;·&nbsp; Windows &amp; Linux target platforms &nbsp;·&nbsp; Self-hosted GitHub Actions</p>
+<p align="center">
+  <img src="https://raw.githubusercontent.com/RunnerDeck/.github/main/profile/assets/badges/development.svg" alt="Development in progress" />
+  <img src="https://raw.githubusercontent.com/RunnerDeck/.github/main/profile/assets/badges/platforms.svg" alt="Target platforms: Windows and Linux" />
+  <img src="https://raw.githubusercontent.com/RunnerDeck/.github/main/profile/assets/badges/runners.svg" alt="Focus: self-hosted runners" />
+</p>
+
 
 <p align="center">
   <a href="https://github.com/RunnerDeck">Organization</a> &nbsp;·&nbsp;
@@ -15,6 +21,8 @@
   <a href="https://github.com/RunnerDeck/.github">Organization Hub</a> &nbsp;·&nbsp;
   <a href="https://github.com/orgs/RunnerDeck/repositories">Repositories</a>
 </p>
+
+<p align="center"><a href="https://github.com/RunnerDeck/.github/blob/main/organization/README.md">Organization standards</a> · <a href="https://github.com/RunnerDeck/RunnerDeck/tree/main/docs">Product documentation</a> · <a href="https://github.com/RunnerDeck/.github/issues/new/choose">Feedback</a> · <a href="https://github.com/RunnerDeck/.github/tree/main/design-system">Design system</a></p>
 
 ---
 
@@ -40,6 +48,8 @@ Windows and Linux desktop foundations are the current focus. AI-assisted diagnos
 | [Organization Hub](https://github.com/RunnerDeck/.github) | Organization resources and shared presentation |
 | [Brand system v1.6](https://github.com/RunnerDeck/.github/blob/main/profile/BRANDING.md) | Visual identity and editorial standards |
 | [Technical Design System](https://github.com/RunnerDeck/.github/tree/main/design-system) | Shared design tokens, component preview and validation |
+| [Organization handbook](https://github.com/RunnerDeck/.github/tree/main/organization) | Governance, standards and setup log |
+| [Feedback](https://github.com/RunnerDeck/.github/issues/new/choose) | Non-sensitive suggestions and documentation reports |
 | [GitHub Status](https://www.githubstatus.com/) · [Actions documentation](https://docs.github.com/en/actions) | Official service availability and integration guidance |
 
 <details>
