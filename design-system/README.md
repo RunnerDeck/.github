@@ -2,7 +2,7 @@
 
 **Version 1.0.0-draft** — shared technical foundation for the existing RunnerDeck branding v1.6. This is not an application release.
 
-![RunnerDeck Organization Hub](../profile/assets/runnerdeck-banner.png)
+![RunnerDeck Organization Hub](../profile/assets/neon-v1.7/org03/organization-hub-original.webp)
 
 | Resource | Purpose |
 | --- | --- |

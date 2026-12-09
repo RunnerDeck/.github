@@ -19,7 +19,8 @@ The palette is a direction for future visual assets, not a claim that existing a
 | Asset | Purpose |
 | --- | --- |
 | [Neon Developer Platform](assets/RunnerDeck%20Neon%20Developer%20Platform.png) | Organization landing-page hero; illustrative product direction |
-| [RunnerDeck banner](assets/runnerdeck-banner.png) | Shared header for the Organization Hub and public project |
+| [RunnerDeck banner](assets/runnerdeck-banner.png) | Preserved prior header and current public project header |
+| [Original Organization Hub WebP](assets/neon-v1.7/org03/organization-hub-original.webp) | Verified Organization Hub branch hero |
 
 Use descriptive alternative text and responsive image widths. Keep essential information and navigation available as real text, not only inside images. Preserve original image files when introducing new variants.
 
@@ -50,8 +51,8 @@ See [RunnerDeck Design System v1.0.0-draft](../design-system/) for the portrait-
 
 ## Neon Evolution — ORG-02
 
-Use the owner-provided Organization Hub WebP dated 2026-12-09 as visual reference: dark navy stage, saturated green/cyan/blue/violet/magenta luminous trails, dimensional server and monitor illustrations, white/cyan italic wordmark, rounded luminous frames and separate disclaimer bar. Preserve the wordmark and original files. The existing repository PNG remains the hero until the exact WebP can be transferred and verified; equivalence is not asserted. New [SVG headers and badges](assets/neon-v1.7/) are separate style derivatives, not logo replacements. Essential navigation, status and headings remain real text. Use existing 22 design tokens; the five-color table above is historical conceptual guidance.
+Use the owner-provided Organization Hub WebP dated 2026-12-09 as visual reference: dark navy stage, saturated green/cyan/blue/violet/magenta luminous trails, dimensional server and monitor illustrations, white/cyan italic wordmark, rounded luminous frames and separate disclaimer bar. Preserve the wordmark and original files. The exact owner WebP is verified and active in the Organization Hub branch preview; the prior PNG is preserved, without asserting equivalence. New [SVG headers and badges](assets/neon-v1.7/) are separate style derivatives, not logo replacements. Essential navigation, status and headings remain real text. Use existing 22 design tokens; the five-color table above is historical conceptual guidance.
 
 ## ORG-03 artwork extension
 
-Four new [neon navigation cards](assets/neon-v1.7/org03/) use the owner reference's dark surfaces, luminous multicolor rims, curved light trails and outlined icons. They complement the existing artwork without replacing it. The exact owner WebP is the intended Organization Hub hero after verified binary transfer; keep the existing PNG active until then. Card links supplement the existing text navigation.
+Four new [neon navigation cards](assets/neon-v1.7/org03/) use the owner reference's dark surfaces, luminous multicolor rims, curved light trails and outlined icons. They complement the existing artwork without replacing it. The exact owner WebP is now the Organization Hub branch hero after verified binary transfer. Card links supplement the existing text navigation.

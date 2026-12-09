@@ -19,3 +19,7 @@ Owner-supplied `RunnerDeck GitHub Runner Hub.webp`: locally decoded 2048 × 684 
 ## ORG-03 independent source verification
 
 Original WebP decoded locally: 2048 × 684 pixels, 94,210 bytes; SHA-256 `a3db0d547e9e2efc09d5c1bab813517913c6221d00a0ca4c91d39099fd855f34`; expected Git blob ID `bfdd9394bb2ea4040a609c74dcbd0d2c6a9d1415`. Binary lookup returned 404. The connector does not expose a direct local-file-to-blob byte transport. Pending upload target: `profile/assets/neon-v1.7/org03/organization-hub-original.webp`. Do not change the hero reference until the exact blob is verified. No replacement or conversion is authorized.
+
+## ORG-03 exact upload verified — 2026-12-09
+
+Supersedes earlier pending-transfer notes for the 2048 × 684 WebP only. Upload commit `baab6d9f9ddd36c0be798ea3b463cf6ca1cca2cc`. [Exact original](../../profile/assets/neon-v1.7/org03/organization-hub-original.webp): 94,210 bytes; remote Base64 decoded and SHA-256 independently calculated: `a3db0d547e9e2efc09d5c1bab813517913c6221d00a0ca4c91d39099fd855f34`; Git blob ID `bfdd9394bb2ea4040a609c74dcbd0d2c6a9d1415` matches local git hash-object and repository tree. Local SHA-256 matches. No conversion. Earlier distinct 2048 × 682 reference is not asserted equivalent. Existing PNG and logo remain intact.

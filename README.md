@@ -1,6 +1,6 @@
 <!-- RunnerDeck Organization Hub v1.7 (preview) — Neon Developer Platform -->
 <p align="center">
-  <a href="https://github.com/RunnerDeck"><img src="./profile/assets/runnerdeck-banner.png" alt="RunnerDeck — self-hosted GitHub Actions runner management" width="100%" /></a>
+  <a href="https://github.com/RunnerDeck"><img src="./profile/assets/neon-v1.7/org03/organization-hub-original.webp" alt="RunnerDeck Organization Hub — Governance, security, standards and community. Independent project, not an official GitHub product." width="100%" /></a>
 </p>
 
 <h1 align="center">Organization Hub</h1>
