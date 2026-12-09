@@ -1,5 +1,9 @@
 # RunnerDeck — Brand system v1.7 RC1 (preview)
 
+<p align="center"><img src="assets/neon-v1.7/org07/headers/branding.svg" alt="Brand system — Visual identity and editorial standards" width="100%" /></p>
+
+[Organization Hub](../README.md) · [Organization handbook](../organization/README.md) · [Brand system](../profile/BRANDING.md)
+
 **Scope:** public GitHub presentation and documentation. This is a branding version, not an application release.
 
 ## Visual identity
