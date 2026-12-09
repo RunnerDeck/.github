@@ -1,4 +1,4 @@
-<!-- RunnerDeck Organization Hub v1.6 — Neon Developer Platform -->
+<!-- RunnerDeck Organization Hub v1.7 (preview) — Neon Developer Platform -->
 <p align="center">
   <a href="https://github.com/RunnerDeck"><img src="./profile/assets/runnerdeck-banner.png" alt="RunnerDeck — self-hosted GitHub Actions runner management" width="100%" /></a>
 </p>
@@ -8,9 +8,9 @@
 <p align="center">The central home for the public organization profile and shared resources of the RunnerDeck ecosystem.</p>
 <p align="center"><strong>IN DEVELOPMENT</strong> &nbsp;·&nbsp; Windows &amp; Linux target platforms &nbsp;·&nbsp; Self-hosted GitHub Actions</p>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/RunnerDeck/.github/main/profile/assets/badges/development.svg" alt="Development in progress" />
-  <img src="https://raw.githubusercontent.com/RunnerDeck/.github/main/profile/assets/badges/platforms.svg" alt="Target platforms: Windows and Linux" />
-  <img src="https://raw.githubusercontent.com/RunnerDeck/.github/main/profile/assets/badges/runners.svg" alt="Focus: self-hosted runners" />
+  <img src="./profile/assets/neon-v1.7/development.svg" alt="Development in progress" />
+  <img src="./profile/assets/neon-v1.7/platforms.svg" alt="Target platforms: Windows and Linux" />
+  <img src="./profile/assets/neon-v1.7/runners.svg" alt="Focus: self-hosted runners" />
 </p>
 
 
@@ -27,17 +27,21 @@
 
 ## Organization resources
 
+<p align="center"><img src="./profile/assets/neon-v1.7/organization-resources.svg" alt="" width="100%" /></p>
+
 | Area | Purpose |
 | --- | --- |
 | [Governance](organization/GOVERNANCE.md) | Project direction, ownership and collaboration principles |
 | [Security](SECURITY.md) | Responsible handling of credentials, access and sensitive information |
 | [Standards](organization/REPOSITORY-STANDARDS.md) | Consistent documentation, development and quality practices |
 | [Community](CONTRIBUTING.md) | Clear project information and constructive collaboration |
-| [Brand system v1.6](profile/BRANDING.md) | Shared visual identity, approved artwork and editorial rules |
+| [Brand system v1.7 (preview)](profile/BRANDING.md) | Shared visual identity, approved artwork and editorial rules |
 
 The [organization handbook](organization/) brings together the shared working conventions, community guidance and setup log. These documents do not change GitHub permissions or imply a released product.
 
 ## Repository directory
+
+<p align="center"><img src="./profile/assets/neon-v1.7/repository-directory.svg" alt="" width="100%" /></p>
 
 | Repository | Role | Status |
 | --- | --- | --- |
@@ -45,6 +49,8 @@ The [organization handbook](organization/) brings together the shared working co
 | [.github](https://github.com/RunnerDeck/.github) | Organization profile, branding, standards and feedback | Active documentation |
 
 ## Repository structure
+
+<p align="center"><img src="./profile/assets/neon-v1.7/repository-structure.svg" alt="" width="100%" /></p>
 
 | Location | Purpose |
 | --- | --- |
@@ -57,6 +63,8 @@ The [organization handbook](organization/) brings together the shared working co
 
 ## Project status
 
+<p align="center"><img src="./profile/assets/neon-v1.7/project-status.svg" alt="" width="100%" /></p>
+
 RunnerDeck is an independent platform **in development**, targeting self-hosted GitHub Actions runner management on Windows and Linux. Planned capabilities are not claims of released or validated functionality.
 
 For current GitHub Actions service availability, consult [GitHub Status](https://www.githubstatus.com/). For integration guidance, see [GitHub Actions documentation](https://docs.github.com/en/actions).
@@ -65,4 +73,4 @@ Please do not publish access tokens, API keys, private logs or sensitive infrast
 
 ---
 
-<p align="center"><sub>Independent project · Not an official GitHub product · Organization branding v1.6</sub></p>
+<p align="center"><sub>Independent project · Not an official GitHub product · Organization branding v1.7 (preview)</sub></p>

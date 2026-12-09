@@ -7,3 +7,10 @@
   --rd-shadow: 0 8px 24px #00000066;
   --rd-focus: 2px solid var(--rd-neon-cyan);
 }
+
+/* ORG-02: luminous edges; static by default. */
+:root {
+ --rd-neon-rim:linear-gradient(115deg,var(--rd-neon-green),var(--rd-neon-cyan),var(--rd-neon-blue),var(--rd-neon-magenta));
+ --rd-neon-halo:0 0 7px #00eafc55,0 0 24px #11a1f233;
+ --rd-panel-halo:0 0 12px #00eafc35,inset 0 0 16px #11a1f214;
+}

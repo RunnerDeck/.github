@@ -11,3 +11,7 @@ These Git blob identifiers and sizes were confirmed against the repository tree 
 The separately uploaded Organization Hub WebP reference (2048 × 682, 90404 bytes, reported SHA-256 `2ae0179bbed9ab816fba845aa371db75609da2cb2e4654fd60f47d64a21f7721`) is preserved in the local original ZIP. It is not uploaded in this repository integration; the preview links the existing PNG instead. No assertion of byte or pixel equivalence is made between formats.
 
 The existing SVG artwork has its own colors and font declarations; these do not prove the raster artwork's original design variables. The supplied 22 named color tokens are not independently remeasured.
+
+## ORG-02 owner reference — 2026-12-09
+
+Owner-supplied `RunnerDeck GitHub Runner Hub.webp`: locally decoded 2048 × 684 pixels, 94,210 bytes; SHA-256 `a3db0d547e9e2efc09d5c1bab813517913c6221d00a0ca4c91d39099fd855f34`. Separate from the earlier documented WebP. Exact binary is not stored in this branch; existing PNG remains in use, without a claim of equivalence. New SVG assets are authored style derivatives, not pixel measurements or official logo replacements.

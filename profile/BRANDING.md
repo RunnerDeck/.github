@@ -1,4 +1,4 @@
-# RunnerDeck — Brand system v1.6
+# RunnerDeck — Brand system v1.7 (branch preview)
 
 **Scope:** public GitHub presentation and documentation. This is a branding version, not an application release.
 
@@ -12,7 +12,7 @@
 | Mint | `#31E6A1` | Secondary accents and highlights |
 | Text | `#F0F6FC` | Foreground on dark artwork |
 
-The palette is a direction for future visual assets, not a claim that existing artwork uses these exact values. Keep the existing logo and neon artwork intact. Use restrained glow, generous spacing and high-contrast typography; never rely on color alone for meaning. GitHub controls the page theme and typography.
+The palette is a direction for future visual assets, not a claim that existing artwork uses these exact values. Keep the existing logo and neon artwork intact. Use saturated layered neon glow on artwork, controlled luminous edges on controls, generous spacing and high-contrast typography; never rely on color alone for meaning. GitHub controls the page theme and typography.
 
 ## Approved existing artwork
 
@@ -46,4 +46,8 @@ The previous public presentation is preserved in the `backup/branding-v1.5` bran
 
 ## Technical design system
 
-See [RunnerDeck Design System v1.0.0-draft](../design-system/) for the portrait-derived 22 named color tokens, proposed component styles, source provenance and validation. This is a separate technical specification; the five-color direction above is historical conceptual guidance, not a measured palette. Existing public branding remains v1.6.
+See [RunnerDeck Design System v1.0.0-draft](../design-system/) for the portrait-derived 22 named color tokens, proposed component styles, source provenance and validation. This is a separate technical specification; the five-color direction above is historical conceptual guidance, not a measured palette. Published public branding remains v1.6 until an approved merge.
+
+## Neon Evolution — ORG-02
+
+Use the owner-provided Organization Hub WebP dated 2026-12-09 as visual reference: dark navy stage, saturated green/cyan/blue/violet/magenta luminous trails, dimensional server and monitor illustrations, white/cyan italic wordmark, rounded luminous frames and separate disclaimer bar. Preserve the wordmark and original files. The existing repository PNG remains the hero until the exact WebP can be transferred and verified; equivalence is not asserted. New [SVG headers and badges](assets/neon-v1.7/) are separate style derivatives, not logo replacements. Essential navigation, status and headings remain real text. Use existing 22 design tokens; the five-color table above is historical conceptual guidance.
