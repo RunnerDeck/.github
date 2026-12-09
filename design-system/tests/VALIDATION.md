@@ -18,3 +18,7 @@ Calculated during repository integration: 22 valid named HEX tokens, all referen
 | ai | panel-purple | 3.69:1 | FAIL — decorative only |
 
 No browser rendering, keyboard navigation session, assistive-technology test or full WCAG audit has been performed. No original pixel measurement has been repeated. The original violet token is retained for decoration; normal AI text uses the lighter notifications color. No GitHub Actions workflow is introduced by this design system.
+
+## ORG-02 static scope
+
+Branch-only assets use static SVG shapes, text, gradients and glow filters without scripts or external image references. All original contrast findings remain applicable to original solid palette values; new composited effects have not been independently contrast-tested. GitHub image rendering, browser rendering, keyboard and accessibility checks remain pending. No claim of WCAG compliance or release readiness.

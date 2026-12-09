@@ -2,6 +2,10 @@
 
 ![RunnerDeck Organization Hub](../profile/assets/runnerdeck-banner.png)
 
+<img src="../profile/assets/neon-v1.7/organization-resources.svg" alt="" width="100%" />
+
+![RunnerDeck Organization Hub](../profile/assets/runnerdeck-banner.png)
+
 **Organization setup v1.0 — 2026-12-08** · Existing public brand v1.6 · Technical design system v1.0.0-draft
 
 This handbook organizes public documentation for an independent proprietary freeware project in development. It does not announce a software release or grant rights beyond the [existing license](https://github.com/RunnerDeck/RunnerDeck/blob/main/LICENSE).

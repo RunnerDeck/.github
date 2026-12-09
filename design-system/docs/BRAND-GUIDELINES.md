@@ -9,3 +9,7 @@ The portrait-derived palette in [colors.json](../tokens/colors.json) is a suppli
 Use real text for essential content, visible keyboard focus, descriptive alternatives and status labels in addition to color. Respect reduced motion. Do not claim full WCAG compliance without runtime and assistive-technology testing. GitHub controls its own page theme; the CSS is not injected into GitHub README pages.
 
 Retain the independent-project disclaimer and distinguish planned features from verified releases. Server and Hybrid concepts are experimental and paused.
+
+## ORG-02 extension (branch preview)
+
+The 2026-12-09 owner banner is the reference for saturated multicolor rims, dark dimensional panels, flowing neon lines, luminous outlined icons and independent-project disclaimer. Strong glow belongs to decorative artwork; normal text remains solid. Never redraw or retype the official wordmark as a logo. Use separate SVG assets for GitHub Markdown and opt-in `rd-neon` CSS for standalone pages. Keep keyboard focus, forced-color fallbacks and text-based status.
