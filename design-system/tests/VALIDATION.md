@@ -30,3 +30,7 @@ An isolated HTML preview used the exact WebP and four new SVG cards, inlined as 
 ## ORG-03 transfer and activation checks
 
 Remote GitHub file bytes decoded from Base64; SHA-256 `a3db0d547e9e2efc09d5c1bab813517913c6221d00a0ca4c91d39099fd855f34` (local match), Git blob `bfdd9394bb2ea4040a609c74dcbd0d2c6a9d1415` (local match), 94,210 bytes. SHA-256 implementation self-tested with the standard abc test vector. Local Chromium preview results above apply to the exact same original binary and unchanged navigation cards, not the live GitHub page. Actual GitHub visual rendering remains a separate check.
+
+## ORG-04 checks (2026-12-09)
+
+Actual connected GitHub tab at ORG-03 activation commit contained the original WebP image element and all four ORG-03 card elements with descriptive alternative text. This confirms rendered document structure, not image decoding or pixel-level appearance. ORG-04 static checks: eight new SVGs, no scripts/event handlers/external references; all relative image and navigation paths resolve in the candidate tree; prior content retained apart from link normalization, presentation insertions and branch label. Actual ORG-04 screenshot, GitHub mobile/light/dark rendering and complete accessibility review remain pending.
