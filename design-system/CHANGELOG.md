@@ -1,5 +1,11 @@
 # Changelog
 
+## ORG-03 — artwork extension (partial)
+
+- Four neon navigation cards integrated into the Organization Hub branch preview.
+- Independently verified exact owner WebP locally; binary transfer pending.
+- Local Chromium preview passed basic desktop/mobile image loading, overflow and first-focus checks; GitHub rendering pending.
+
 ## ORG-02 — Branding v1.7 branch preview (2026-12-09)
 
 - Added neon section graphics and badges, and opt-in luminous preview CSS.

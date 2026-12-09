@@ -15,3 +15,7 @@ The existing SVG artwork has its own colors and font declarations; these do not 
 ## ORG-02 owner reference — 2026-12-09
 
 Owner-supplied `RunnerDeck GitHub Runner Hub.webp`: locally decoded 2048 × 684 pixels, 94,210 bytes; SHA-256 `a3db0d547e9e2efc09d5c1bab813517913c6221d00a0ca4c91d39099fd855f34`. Separate from the earlier documented WebP. Exact binary is not stored in this branch; existing PNG remains in use, without a claim of equivalence. New SVG assets are authored style derivatives, not pixel measurements or official logo replacements.
+
+## ORG-03 independent source verification
+
+Original WebP decoded locally: 2048 × 684 pixels, 94,210 bytes; SHA-256 `a3db0d547e9e2efc09d5c1bab813517913c6221d00a0ca4c91d39099fd855f34`; expected Git blob ID `bfdd9394bb2ea4040a609c74dcbd0d2c6a9d1415`. Binary lookup returned 404. The connector does not expose a direct local-file-to-blob byte transport. Pending upload target: `profile/assets/neon-v1.7/org03/organization-hub-original.webp`. Do not change the hero reference until the exact blob is verified. No replacement or conversion is authorized.

@@ -22,3 +22,7 @@ No browser rendering, keyboard navigation session, assistive-technology test or 
 ## ORG-02 static scope
 
 Branch-only assets use static SVG shapes, text, gradients and glow filters without scripts or external image references. All original contrast findings remain applicable to original solid palette values; new composited effects have not been independently contrast-tested. GitHub image rendering, browser rendering, keyboard and accessibility checks remain pending. No claim of WCAG compliance or release readiness.
+
+## ORG-03 local Chromium preview
+
+An isolated HTML preview used the exact WebP and four new SVG cards, inlined as data URIs for browser rendering. Desktop 1280 × 900: five images loaded, two grid columns, no horizontal overflow. Mobile 390 × 844: five images loaded, one grid column, no horizontal overflow. First navigation link received keyboard focus on both viewports. Desktop screenshot inspected. These are local preview results, not GitHub Markdown rendering, full keyboard validation or a WCAG audit. GitHub image display and exact WebP upload remain pending.

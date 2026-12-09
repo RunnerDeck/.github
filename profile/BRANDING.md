@@ -51,3 +51,7 @@ See [RunnerDeck Design System v1.0.0-draft](../design-system/) for the portrait-
 ## Neon Evolution — ORG-02
 
 Use the owner-provided Organization Hub WebP dated 2026-12-09 as visual reference: dark navy stage, saturated green/cyan/blue/violet/magenta luminous trails, dimensional server and monitor illustrations, white/cyan italic wordmark, rounded luminous frames and separate disclaimer bar. Preserve the wordmark and original files. The existing repository PNG remains the hero until the exact WebP can be transferred and verified; equivalence is not asserted. New [SVG headers and badges](assets/neon-v1.7/) are separate style derivatives, not logo replacements. Essential navigation, status and headings remain real text. Use existing 22 design tokens; the five-color table above is historical conceptual guidance.
+
+## ORG-03 artwork extension
+
+Four new [neon navigation cards](assets/neon-v1.7/org03/) use the owner reference's dark surfaces, luminous multicolor rims, curved light trails and outlined icons. They complement the existing artwork without replacing it. The exact owner WebP is the intended Organization Hub hero after verified binary transfer; keep the existing PNG active until then. Card links supplement the existing text navigation.
