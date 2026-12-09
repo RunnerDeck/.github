@@ -2,7 +2,7 @@
 
 ![RunnerDeck Organization Hub](../profile/assets/neon-v1.7/org03/organization-hub-original.webp)
 
-<img src="../profile/assets/neon-v1.7/organization-resources.svg" alt="" width="100%" />
+<img src="../profile/assets/neon-v1.7/organization-resources.svg" alt="Organization resources" width="100%" />
 
 
 **Organization setup v1.0 — 2026-12-08** · Published public brand v1.6 · Branding v1.7 branch preview · Technical design system v1.0.0-draft

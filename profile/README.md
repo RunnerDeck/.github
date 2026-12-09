@@ -33,7 +33,7 @@
   <a href="https://github.com/RunnerDeck/RunnerDeck#platform-editions"><img src="assets/neon-v1.7/org04/linux.svg" alt="Linux — Desktop target in development" width="48%" /></a>
 </p>
 
-<p align="center"><img src="assets/neon-v1.7/runner-lifecycle.svg" alt="" width="100%" /></p>
+<p align="center"><img src="assets/neon-v1.7/runner-lifecycle.svg" alt="Runner lifecycle" width="100%" /></p>
 
 RunnerDeck is in development for individual developers, home labs and teams. Its intended desktop experience brings runner administration, workflow visibility, monitoring and diagnostics together. The hero artwork illustrates the product direction, not released features.
 
@@ -64,7 +64,7 @@ Windows and Linux desktop foundations are the current focus. AI-assisted diagnos
   <a href="https://github.com/RunnerDeck/.github/issues/new/choose"><img src="assets/neon-v1.7/org04/feedback.svg" alt="Feedback — Non-sensitive suggestions" width="48%" /></a>
 </p>
 
-<p align="center"><img src="assets/neon-v1.7/explore.svg" alt="" width="100%" /></p>
+<p align="center"><img src="assets/neon-v1.7/explore.svg" alt="Explore RunnerDeck" width="100%" /></p>
 
 | Resource | Purpose |
 | --- | --- |
