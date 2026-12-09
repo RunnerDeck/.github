@@ -4,7 +4,7 @@
 
 [Organization Hub](../../README.md) · [Organization handbook](../../organization/README.md) · [Brand system](../../profile/BRANDING.md)
 
-Technical design-system version 1.0.0-draft. Complements [public branding v1.6](../../profile/BRANDING.md).
+Technical design-system version 1.0.0-draft. Complements [branding v1.7 RC1 (preview)](../../profile/BRANDING.md); published branding remains v1.6.
 
 Preserve existing original banners and logo files. The owner-supplied Organization Hub reference uses an italic white/cyan RunnerDeck wordmark, dark navy background and luminous green/cyan/blue/violet/magenta accents. Preserve the aspect ratio, disclaimer and composition. Use existing artwork rather than recreating the wordmark; its original typeface has not been identified.
 
