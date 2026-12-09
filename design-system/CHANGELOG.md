@@ -1,5 +1,11 @@
 # Changelog
 
+## ORG-07 R2 — layout refinement (RC1 preview, 2026-12-09)
+
+- Use the existing compact wide banner for the profile preview; retain the complete original portrait and alternative text in an expandable section.
+- Standardize section order, introductory hierarchy and blank-line spacing on Hub, profile and handbook; preserve semantic headings and native text tables.
+- Preserve previous card geometry, artwork, technical versions and accessibility evidence; actual visual acceptance remains open.
+
 ## ORG-07 — visual polish (RC1 preview, 2026-12-09)
 
 - Introduce 12 new 480 × 220 navigation card variants using the product card geometry; preserve original artwork and captions.

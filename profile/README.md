@@ -1,8 +1,6 @@
 <!-- RunnerDeck Organization Profile v1.7 RC1 (preview) — Neon Developer Platform -->
 <p align="center">
-  <a href="https://github.com/RunnerDeck/RunnerDeck/tree/branding/v1.7-neon-evolution">
-    <img src="assets/RunnerDeck%20Neon%20Developer%20Platform.png" alt="RunnerDeck — independent self-hosted GitHub Actions runner management platform in development. Planned areas: runner management, diagnostics and monitoring, AI diagnostics, security and credentials, settings and configuration, and notifications." width="100%" />
-  </a>
+  <a href="https://github.com/RunnerDeck/RunnerDeck/tree/branding/v1.7-neon-evolution"><img src="assets/runnerdeck-banner.png" alt="RunnerDeck — self-hosted GitHub Actions runner management" width="100%" /></a>
 </p>
 
 <h1 align="center">RunnerDeck</h1>
@@ -14,7 +12,6 @@
   <img src="assets/neon-v1.7/platforms.svg" alt="Target platforms: Windows and Linux" />
   <img src="assets/neon-v1.7/runners.svg" alt="Focus: self-hosted runners" />
 </p>
-
 
 <p align="center">
   <a href="https://github.com/RunnerDeck">Organization</a> &nbsp;·&nbsp;
@@ -29,14 +26,14 @@
 
 ## Built around the runner lifecycle
 
+<p align="center"><img src="assets/neon-v1.7/runner-lifecycle.svg" alt="Runner lifecycle" width="100%" /></p>
+
 <p align="center">
   <a href="https://github.com/RunnerDeck/RunnerDeck/tree/branding/v1.7-neon-evolution#platform-editions"><img src="assets/neon-v1.7/org07/cards/windows.svg" alt="Windows — Desktop target in development" width="48%" /></a>
   <a href="https://github.com/RunnerDeck/RunnerDeck/tree/branding/v1.7-neon-evolution#platform-editions"><img src="assets/neon-v1.7/org07/cards/linux.svg" alt="Linux — Desktop target in development" width="48%" /></a>
 </p>
 
-<p align="center"><img src="assets/neon-v1.7/runner-lifecycle.svg" alt="Runner lifecycle" width="100%" /></p>
-
-RunnerDeck is in development for individual developers, home labs and teams. Its intended desktop experience brings runner administration, workflow visibility, monitoring and diagnostics together. The hero artwork illustrates the product direction, not released features.
+RunnerDeck is in development for individual developers, home labs and teams. Its intended desktop experience brings runner administration, workflow visibility, monitoring and diagnostics together. The artwork illustrates the product direction, not released features.
 
 | Development area | Intended experience |
 | --- | --- |
@@ -49,6 +46,8 @@ RunnerDeck is in development for individual developers, home labs and teams. Its
 Windows and Linux desktop foundations are the current focus. AI-assisted diagnostics are planned; broader Server and Hybrid concepts remain experimental and paused.
 
 ## Explore RunnerDeck
+
+<p align="center"><img src="assets/neon-v1.7/explore.svg" alt="Explore RunnerDeck" width="100%" /></p>
 
 <p align="center">
   <a href="https://github.com/RunnerDeck/RunnerDeck/tree/branding/v1.7-neon-evolution"><img src="assets/neon-v1.7/org07/cards/product.svg" alt="RunnerDeck Desktop — Product vision and editions" width="48%" /></a>
@@ -65,8 +64,6 @@ Windows and Linux desktop foundations are the current focus. AI-assisted diagnos
   <a href="https://github.com/RunnerDeck/.github/issues/new/choose"><img src="assets/neon-v1.7/org07/cards/feedback.svg" alt="Feedback — Non-sensitive suggestions" width="48%" /></a>
 </p>
 
-<p align="center"><img src="assets/neon-v1.7/explore.svg" alt="Explore RunnerDeck" width="100%" /></p>
-
 | Resource | Purpose |
 | --- | --- |
 | [RunnerDeck project RC1](https://github.com/RunnerDeck/RunnerDeck/tree/branding/v1.7-neon-evolution) | Product vision, editions and development direction |
@@ -76,6 +73,19 @@ Windows and Linux desktop foundations are the current focus. AI-assisted diagnos
 | [Organization handbook](../organization/) | Governance, standards and setup log |
 | [Feedback](https://github.com/RunnerDeck/.github/issues/new/choose) | Non-sensitive suggestions and documentation reports |
 | [GitHub Status](https://www.githubstatus.com/) · [Actions documentation](https://docs.github.com/en/actions) | Official service availability and integration guidance |
+
+<details>
+<summary>Original Neon Developer Platform artwork — product vision</summary>
+
+<p align="center">
+  <a href="https://github.com/RunnerDeck/RunnerDeck/tree/branding/v1.7-neon-evolution">
+    <img src="assets/RunnerDeck%20Neon%20Developer%20Platform.png" alt="RunnerDeck — independent self-hosted GitHub Actions runner management platform in development. Planned areas: runner management, diagnostics and monitoring, AI diagnostics, security and credentials, settings and configuration, and notifications." width="100%" />
+  </a>
+</p>
+
+[View the original illustration](assets/RunnerDeck%20Neon%20Developer%20Platform.png). The illustration presents intended capabilities, not released features.
+
+</details>
 
 <details>
 <summary>Development roadmap &amp; technical information</summary>
