@@ -26,3 +26,7 @@ Branch-only assets use static SVG shapes, text, gradients and glow filters witho
 ## ORG-03 local Chromium preview
 
 An isolated HTML preview used the exact WebP and four new SVG cards, inlined as data URIs for browser rendering. Desktop 1280 × 900: five images loaded, two grid columns, no horizontal overflow. Mobile 390 × 844: five images loaded, one grid column, no horizontal overflow. First navigation link received keyboard focus on both viewports. Desktop screenshot inspected. These are local preview results, not GitHub Markdown rendering, full keyboard validation or a WCAG audit. GitHub image display and exact WebP upload remain pending.
+
+## ORG-03 transfer and activation checks
+
+Remote GitHub file bytes decoded from Base64; SHA-256 `a3db0d547e9e2efc09d5c1bab813517913c6221d00a0ca4c91d39099fd855f34` (local match), Git blob `bfdd9394bb2ea4040a609c74dcbd0d2c6a9d1415` (local match), 94,210 bytes. SHA-256 implementation self-tested with the standard abc test vector. Local Chromium preview results above apply to the exact same original binary and unchanged navigation cards, not the live GitHub page. Actual GitHub visual rendering remains a separate check.

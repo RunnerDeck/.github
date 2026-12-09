@@ -17,3 +17,7 @@ Branch `branding/v1.7-neon-evolution`, base `633593357e5f4d7126bcff1cc1015b05117
 ## ORG-03 partial checkpoint
 
 Parent `fe30999fb8e485214636398c851a69b19b850ab4`. Added four navigation SVG cards to Organization Hub; local Chromium preview with exact owner artwork passed basic image-loading, responsive and first-focus checks. Pending: upload exact WebP to the documented target path and verify its Git blob and SHA-256; only then update the hero links. Inspect the actual GitHub branch rendering; no merge to main. Existing artwork and security policy must remain unchanged.
+
+## ORG-03 activation checkpoint
+
+Upload commit `baab6d9f9ddd36c0be798ea3b463cf6ca1cca2cc` passed exact SHA-256, Git blob ID and size checks. Organization Hub root README, handbook and standalone Design System preview use the original WebP; existing portrait remains the organization profile hero, and the product repository is unchanged. Earlier pending-transfer notes are historical. Next: actual GitHub rendering and broader accessibility review. No merge to main.

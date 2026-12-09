@@ -1,5 +1,11 @@
 # Changelog
 
+## ORG-03 — original artwork activation (2026-12-09)
+
+- Verified exact owner WebP upload by SHA-256, Git blob ID and size.
+- Activated original WebP in Organization Hub, handbook and Design System preview on the development branch only; retained previous PNG, logo and profile portrait.
+- Removed a duplicate handbook banner reference, not the asset itself. Actual GitHub visual review remains separate.
+
 ## ORG-03 — artwork extension (partial)
 
 - Four neon navigation cards integrated into the Organization Hub branch preview.
