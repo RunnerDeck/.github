@@ -1,9 +1,10 @@
-<!-- RunnerDeck Organization Hub v1.7 (preview) — Neon Developer Platform -->
+<!-- RunnerDeck Organization Hub v1.7 RC1 (preview) — Neon Developer Platform -->
 <p align="center">
   <a href="https://github.com/RunnerDeck"><img src="./profile/assets/neon-v1.7/org03/organization-hub-original.webp" alt="RunnerDeck Organization Hub — Governance, security, standards and community. Independent project, not an official GitHub product." width="100%" /></a>
 </p>
 
 <h1 align="center">Organization Hub</h1>
+<p align="center"><strong>Branding v1.7 RC1 (preview)</strong> · Public branding v1.6 · Visual acceptance pending · <a href="https://github.com/RunnerDeck/RunnerDeck">Public product</a></p>
 <p align="center"><strong>Governance · Security · Standards · Community</strong></p>
 <p align="center">The central home for the public organization profile and shared resources of the RunnerDeck ecosystem.</p>
 <p align="center"><strong>IN DEVELOPMENT</strong> &nbsp;·&nbsp; Windows &amp; Linux target platforms &nbsp;·&nbsp; Self-hosted GitHub Actions</p>
@@ -16,12 +17,12 @@
 
 <p align="center">
   <a href="https://github.com/RunnerDeck">Organization</a> &nbsp;·&nbsp;
-  <a href="https://github.com/RunnerDeck/RunnerDeck">Project</a> &nbsp;·&nbsp;
+  <a href="https://github.com/RunnerDeck/RunnerDeck/tree/branding/v1.7-neon-evolution">Project RC1</a> &nbsp;·&nbsp;
   <a href="https://github.com/RunnerDeck/.github">Organization Hub</a> &nbsp;·&nbsp;
   <a href="https://github.com/orgs/RunnerDeck/repositories">Repositories</a>
 </p>
 
-<p align="center"><a href="organization/README.md">Organization standards</a> · <a href="https://github.com/RunnerDeck/RunnerDeck/tree/main/docs">Product documentation</a> · <a href="https://github.com/RunnerDeck/.github/issues/new/choose">Feedback</a> · <a href="design-system/">Design system</a></p>
+<p align="center"><a href="organization/README.md">Organization standards</a> · <a href="https://github.com/RunnerDeck/RunnerDeck/tree/branding/v1.7-neon-evolution/docs">Product documentation</a> · <a href="https://github.com/RunnerDeck/.github/issues/new/choose">Feedback</a> · <a href="design-system/">Design system</a></p>
 
 ---
 
@@ -44,14 +45,14 @@
 | [Security](SECURITY.md) | Responsible handling of credentials, access and sensitive information |
 | [Standards](organization/REPOSITORY-STANDARDS.md) | Consistent documentation, development and quality practices |
 | [Community](CONTRIBUTING.md) | Clear project information and constructive collaboration |
-| [Brand system v1.7 (preview)](profile/BRANDING.md) | Shared visual identity, approved artwork and editorial rules |
+| [Brand system v1.7 RC1 (preview)](profile/BRANDING.md) | Shared visual identity, approved artwork and editorial rules |
 
 The [organization handbook](organization/) brings together the shared working conventions, community guidance and setup log. These documents do not change GitHub permissions or imply a released product.
 
 ## Repository directory
 
 <p align="center">
-  <a href="https://github.com/RunnerDeck/RunnerDeck"><img src="./profile/assets/neon-v1.7/org04/product.svg" alt="RunnerDeck Desktop — Product vision and editions" width="48%" /></a>
+  <a href="https://github.com/RunnerDeck/RunnerDeck/tree/branding/v1.7-neon-evolution"><img src="./profile/assets/neon-v1.7/org04/product.svg" alt="RunnerDeck Desktop — Product vision and editions" width="48%" /></a>
   <a href="README.md"><img src="./profile/assets/neon-v1.7/org04/hub.svg" alt="Organization Hub — Governance and community" width="48%" /></a>
 </p>
 
@@ -66,7 +67,7 @@ The [organization handbook](organization/) brings together the shared working co
 
 <p align="center">
   <a href="design-system/"><img src="./profile/assets/neon-v1.7/org04/design.svg" alt="Design System — Neon tokens and components" width="48%" /></a>
-  <a href="https://github.com/RunnerDeck/RunnerDeck/tree/main/docs"><img src="./profile/assets/neon-v1.7/org04/docs.svg" alt="Documentation — Product guides and direction" width="48%" /></a>
+  <a href="https://github.com/RunnerDeck/RunnerDeck/tree/branding/v1.7-neon-evolution/docs"><img src="./profile/assets/neon-v1.7/org04/docs.svg" alt="Documentation — Product guides and direction" width="48%" /></a>
 </p>
 
 <p align="center"><img src="./profile/assets/neon-v1.7/repository-structure.svg" alt="Repository structure" width="100%" /></p>
@@ -83,8 +84,8 @@ The [organization handbook](organization/) brings together the shared working co
 ## Project status
 
 <p align="center">
-  <a href="https://github.com/RunnerDeck/RunnerDeck#platform-editions"><img src="./profile/assets/neon-v1.7/org04/windows.svg" alt="Windows — Desktop target in development" width="48%" /></a>
-  <a href="https://github.com/RunnerDeck/RunnerDeck#platform-editions"><img src="./profile/assets/neon-v1.7/org04/linux.svg" alt="Linux — Desktop target in development" width="48%" /></a>
+  <a href="https://github.com/RunnerDeck/RunnerDeck/tree/branding/v1.7-neon-evolution#platform-editions"><img src="./profile/assets/neon-v1.7/org04/windows.svg" alt="Windows — Desktop target in development" width="48%" /></a>
+  <a href="https://github.com/RunnerDeck/RunnerDeck/tree/branding/v1.7-neon-evolution#platform-editions"><img src="./profile/assets/neon-v1.7/org04/linux.svg" alt="Linux — Desktop target in development" width="48%" /></a>
 </p>
 
 <p align="center"><img src="./profile/assets/neon-v1.7/project-status.svg" alt="Development status" width="100%" /></p>
@@ -97,4 +98,4 @@ Please do not publish access tokens, API keys, private logs or sensitive infrast
 
 ---
 
-<p align="center"><sub>Independent project · Not an official GitHub product · Organization branding v1.7 (preview)</sub></p>
+<p align="center"><sub>Independent project · Not an official GitHub product · Organization branding v1.7 RC1 (preview)</sub></p>

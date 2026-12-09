@@ -1,11 +1,12 @@
-<!-- RunnerDeck Organization Profile v1.7 (preview) — Neon Developer Platform -->
+<!-- RunnerDeck Organization Profile v1.7 RC1 (preview) — Neon Developer Platform -->
 <p align="center">
-  <a href="https://github.com/RunnerDeck/RunnerDeck">
+  <a href="https://github.com/RunnerDeck/RunnerDeck/tree/branding/v1.7-neon-evolution">
     <img src="assets/RunnerDeck%20Neon%20Developer%20Platform.png" alt="RunnerDeck — independent self-hosted GitHub Actions runner management platform in development. Planned areas: runner management, diagnostics and monitoring, AI diagnostics, security and credentials, settings and configuration, and notifications." width="100%" />
   </a>
 </p>
 
 <h1 align="center">RunnerDeck</h1>
+<p align="center"><strong>Branding v1.7 RC1 (preview)</strong> · Public branding v1.6 · Visual acceptance pending · <a href="https://github.com/RunnerDeck/RunnerDeck">Public product</a></p>
 <p align="center"><strong>Independent desktop platform for GitHub Actions self-hosted runner management.</strong></p>
 <p align="center"><strong>IN DEVELOPMENT</strong> &nbsp;·&nbsp; Windows &amp; Linux target platforms &nbsp;·&nbsp; Self-hosted GitHub Actions</p>
 <p align="center">
@@ -17,20 +18,20 @@
 
 <p align="center">
   <a href="https://github.com/RunnerDeck">Organization</a> &nbsp;·&nbsp;
-  <a href="https://github.com/RunnerDeck/RunnerDeck">Project</a> &nbsp;·&nbsp;
+  <a href="https://github.com/RunnerDeck/RunnerDeck/tree/branding/v1.7-neon-evolution">Project RC1</a> &nbsp;·&nbsp;
   <a href="https://github.com/RunnerDeck/.github">Organization Hub</a> &nbsp;·&nbsp;
   <a href="https://github.com/orgs/RunnerDeck/repositories">Repositories</a>
 </p>
 
-<p align="center"><a href="../organization/README.md">Organization standards</a> · <a href="https://github.com/RunnerDeck/RunnerDeck/tree/main/docs">Product documentation</a> · <a href="https://github.com/RunnerDeck/.github/issues/new/choose">Feedback</a> · <a href="../design-system/">Design system</a></p>
+<p align="center"><a href="../organization/README.md">Organization standards</a> · <a href="https://github.com/RunnerDeck/RunnerDeck/tree/branding/v1.7-neon-evolution/docs">Product documentation</a> · <a href="https://github.com/RunnerDeck/.github/issues/new/choose">Feedback</a> · <a href="../design-system/">Design system</a></p>
 
 ---
 
 ## Built around the runner lifecycle
 
 <p align="center">
-  <a href="https://github.com/RunnerDeck/RunnerDeck#platform-editions"><img src="assets/neon-v1.7/org04/windows.svg" alt="Windows — Desktop target in development" width="48%" /></a>
-  <a href="https://github.com/RunnerDeck/RunnerDeck#platform-editions"><img src="assets/neon-v1.7/org04/linux.svg" alt="Linux — Desktop target in development" width="48%" /></a>
+  <a href="https://github.com/RunnerDeck/RunnerDeck/tree/branding/v1.7-neon-evolution#platform-editions"><img src="assets/neon-v1.7/org04/windows.svg" alt="Windows — Desktop target in development" width="48%" /></a>
+  <a href="https://github.com/RunnerDeck/RunnerDeck/tree/branding/v1.7-neon-evolution#platform-editions"><img src="assets/neon-v1.7/org04/linux.svg" alt="Linux — Desktop target in development" width="48%" /></a>
 </p>
 
 <p align="center"><img src="assets/neon-v1.7/runner-lifecycle.svg" alt="Runner lifecycle" width="100%" /></p>
@@ -50,17 +51,17 @@ Windows and Linux desktop foundations are the current focus. AI-assisted diagnos
 ## Explore RunnerDeck
 
 <p align="center">
-  <a href="https://github.com/RunnerDeck/RunnerDeck"><img src="assets/neon-v1.7/org04/product.svg" alt="RunnerDeck Desktop — Product vision and editions" width="48%" /></a>
+  <a href="https://github.com/RunnerDeck/RunnerDeck/tree/branding/v1.7-neon-evolution"><img src="assets/neon-v1.7/org04/product.svg" alt="RunnerDeck Desktop — Product vision and editions" width="48%" /></a>
   <a href="../README.md"><img src="assets/neon-v1.7/org04/hub.svg" alt="Organization Hub — Governance and community" width="48%" /></a>
 </p>
 
 <p align="center">
   <a href="../design-system/"><img src="assets/neon-v1.7/org04/design.svg" alt="Design System — Neon tokens and components" width="48%" /></a>
-  <a href="https://github.com/RunnerDeck/RunnerDeck/tree/main/docs"><img src="assets/neon-v1.7/org04/docs.svg" alt="Documentation — Product guides and direction" width="48%" /></a>
+  <a href="https://github.com/RunnerDeck/RunnerDeck/tree/branding/v1.7-neon-evolution/docs"><img src="assets/neon-v1.7/org04/docs.svg" alt="Documentation — Product guides and direction" width="48%" /></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/RunnerDeck/RunnerDeck/blob/main/docs/ROADMAP.md"><img src="assets/neon-v1.7/org04/roadmap.svg" alt="Development roadmap — Planned milestones" width="48%" /></a>
+  <a href="https://github.com/RunnerDeck/RunnerDeck/blob/branding/v1.7-neon-evolution/docs/ROADMAP.md"><img src="assets/neon-v1.7/org04/roadmap.svg" alt="Development roadmap — Planned milestones" width="48%" /></a>
   <a href="https://github.com/RunnerDeck/.github/issues/new/choose"><img src="assets/neon-v1.7/org04/feedback.svg" alt="Feedback — Non-sensitive suggestions" width="48%" /></a>
 </p>
 
@@ -68,9 +69,9 @@ Windows and Linux desktop foundations are the current focus. AI-assisted diagnos
 
 | Resource | Purpose |
 | --- | --- |
-| [RunnerDeck project](https://github.com/RunnerDeck/RunnerDeck) | Product vision, editions and development direction |
+| [RunnerDeck project RC1](https://github.com/RunnerDeck/RunnerDeck/tree/branding/v1.7-neon-evolution) | Product vision, editions and development direction |
 | [Organization Hub](https://github.com/RunnerDeck/.github) | Organization resources and shared presentation |
-| [Brand system v1.7 (preview)](BRANDING.md) | Visual identity and editorial standards |
+| [Brand system v1.7 RC1 (preview)](BRANDING.md) | Visual identity and editorial standards |
 | [Technical Design System](../design-system/) | Shared design tokens, component preview and validation |
 | [Organization handbook](../organization/) | Governance, standards and setup log |
 | [Feedback](https://github.com/RunnerDeck/.github/issues/new/choose) | Non-sensitive suggestions and documentation reports |
@@ -123,6 +124,6 @@ The roadmap is directional, not a release schedule. No dates or completion claim
 
 ---
 
-<p align="center"><sub>Independent project · Not an official GitHub product · Organization branding v1.7 (preview)</sub></p>
+<p align="center"><sub>Independent project · Not an official GitHub product · Organization branding v1.7 RC1 (preview)</sub></p>
 
 Please do not share access tokens, API keys, private logs or sensitive infrastructure details in public issues.

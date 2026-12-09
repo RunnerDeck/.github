@@ -5,7 +5,7 @@
 <img src="../profile/assets/neon-v1.7/organization-resources.svg" alt="Organization resources" width="100%" />
 
 
-**Organization setup v1.0 — 2026-12-08** · Published public brand v1.6 · Branding v1.7 branch preview · Technical design system v1.0.0-draft
+**Organization setup v1.0 — 2026-12-08** · Published public brand v1.6 · Branding v1.7 RC1 (preview; visual acceptance pending) · Technical design system v1.0.0-draft
 
 This handbook organizes public documentation for an independent proprietary freeware project in development. It does not announce a software release or grant rights beyond the [existing license](https://github.com/RunnerDeck/RunnerDeck/blob/main/LICENSE).
 
@@ -21,7 +21,7 @@ This handbook organizes public documentation for an independent proprietary free
 
 | Repository | Responsibility |
 | --- | --- |
-| [RunnerDeck](https://github.com/RunnerDeck/RunnerDeck) | Public product presentation, licensing, roadmap and documentation |
+| [RunnerDeck](https://github.com/RunnerDeck/RunnerDeck) · [RC1 preview](https://github.com/RunnerDeck/RunnerDeck/tree/branding/v1.7-neon-evolution) | Public product presentation, licensing, roadmap and documentation |
 | [.github](https://github.com/RunnerDeck/.github) | Organization profile, shared brand assets, design system, standards and public feedback |
 
 | Resource | Purpose |
