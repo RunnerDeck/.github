@@ -1,5 +1,11 @@
 # Changelog
 
+## ORG-06 — Branding v1.7 RC1 (preview, 2026-12-09)
+
+- Synchronize candidate labels and companion-branch navigation; retain public branding v1.6 until authorized publication.
+- Record seven verified accessibility retests at the previous exact checkpoint, preserve all artwork and design tokens, and keep the final visual matrix open.
+- Technical Design System remains 1.0.0-draft; no software release, tag or merge.
+
 ## ORG-04 — organization presentation (2026-12-09)
 
 - Confirmed ORG-03 original WebP and four navigation cards in the live GitHub document structure.

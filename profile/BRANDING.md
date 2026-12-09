@@ -1,4 +1,4 @@
-# RunnerDeck — Brand system v1.7 (branch preview)
+# RunnerDeck — Brand system v1.7 RC1 (preview)
 
 **Scope:** public GitHub presentation and documentation. This is a branding version, not an application release.
 
@@ -60,3 +60,7 @@ Four new [neon navigation cards](assets/neon-v1.7/org03/) use the owner referenc
 ## ORG-04 organization presentation
 
 The existing portrait remains the public profile hero; the verified original WebP remains the Organization Hub and handbook hero. [Eight supplementary neon navigation cards](assets/neon-v1.7/org04/) share the original artwork's dark surfaces, saturated luminous rims, curved light trails and icon framing. They are illustrative static graphics, not telemetry. Text links and development-status labels remain available. Internal documentation links are relative to the branch; public product and issue destinations remain canonical. No replacement of logos or artwork.
+
+## ORG-06 RC1 review conventions
+
+Branding v1.7 RC1 is a candidate for public presentation only; public branding remains v1.6 until an authorized merge. Technical Design System remains 1.0.0-draft and the desktop application remains in development. Candidate cross-repository navigation uses the companion branding branch for preview destinations; canonical public identity, security, license and feedback routes remain available. Normalize RC1-specific destinations and labels to public main routes only in a separately authorized publication preparation step. Preserve all original artwork, fixed product artwork pins, accessible image alternatives and independent-project disclaimers. Visual acceptance is pending.

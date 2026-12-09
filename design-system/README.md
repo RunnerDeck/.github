@@ -1,6 +1,6 @@
 # RunnerDeck Design System
 
-**Version 1.0.0-draft** — shared technical foundation for the existing RunnerDeck branding v1.6. This is not an application release.
+**Version 1.0.0-draft** — shared technical foundation for RunnerDeck branding v1.7 RC1 (preview); published branding remains v1.6. Visual acceptance pending. This is not an application release.
 
 ![RunnerDeck Organization Hub](../profile/assets/neon-v1.7/org03/organization-hub-original.webp)
 
@@ -13,6 +13,7 @@
 | [Components](components/runnerdeck.css) | Reusable panel, grid, button and focus styles |
 | [Preview HTML](templates/preview.html) | Download/clone this repository and open locally; GitHub displays source |
 | [Validation](tests/VALIDATION.md) | Static checks and contrast calculations |
+| [ORG-06 joint acceptance](tests/ORG-06-RELEASE-READINESS.md) | RC1 evidence and open release gates |
 | [Continuation log](docs/CONTINUE.md) | Current state and next steps |
 | [Changelog](CHANGELOG.md) | Version history |
 
