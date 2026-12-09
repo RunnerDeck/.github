@@ -56,3 +56,7 @@ Use the owner-provided Organization Hub WebP dated 2026-12-09 as visual referenc
 ## ORG-03 artwork extension
 
 Four new [neon navigation cards](assets/neon-v1.7/org03/) use the owner reference's dark surfaces, luminous multicolor rims, curved light trails and outlined icons. They complement the existing artwork without replacing it. The exact owner WebP is now the Organization Hub branch hero after verified binary transfer. Card links supplement the existing text navigation.
+
+## ORG-04 organization presentation
+
+The existing portrait remains the public profile hero; the verified original WebP remains the Organization Hub and handbook hero. [Eight supplementary neon navigation cards](assets/neon-v1.7/org04/) share the original artwork's dark surfaces, saturated luminous rims, curved light trails and icon framing. They are illustrative static graphics, not telemetry. Text links and development-status labels remain available. Internal documentation links are relative to the branch; public product and issue destinations remain canonical. No replacement of logos or artwork.

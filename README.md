@@ -21,11 +21,13 @@
   <a href="https://github.com/orgs/RunnerDeck/repositories">Repositories</a>
 </p>
 
-<p align="center"><a href="https://github.com/RunnerDeck/.github/blob/main/organization/README.md">Organization standards</a> · <a href="https://github.com/RunnerDeck/RunnerDeck/tree/main/docs">Product documentation</a> · <a href="https://github.com/RunnerDeck/.github/issues/new/choose">Feedback</a> · <a href="https://github.com/RunnerDeck/.github/tree/main/design-system">Design system</a></p>
+<p align="center"><a href="organization/README.md">Organization standards</a> · <a href="https://github.com/RunnerDeck/RunnerDeck/tree/main/docs">Product documentation</a> · <a href="https://github.com/RunnerDeck/.github/issues/new/choose">Feedback</a> · <a href="design-system/">Design system</a></p>
 
 ---
 
 ## Organization resources
+
+<p align="center"><img src="./profile/assets/neon-v1.7/organization-resources.svg" alt="" width="100%" /></p>
 
 <p align="center">
   <a href="organization/GOVERNANCE.md"><img src="./profile/assets/neon-v1.7/org03/governance.svg" alt="Governance — Project direction" width="48%" /></a>
@@ -35,8 +37,6 @@
   <a href="organization/REPOSITORY-STANDARDS.md"><img src="./profile/assets/neon-v1.7/org03/standards.svg" alt="Standards — Shared quality practices" width="48%" /></a>
   <a href="CONTRIBUTING.md"><img src="./profile/assets/neon-v1.7/org03/community.svg" alt="Community — Feedback and resources" width="48%" /></a>
 </p>
-
-<p align="center"><img src="./profile/assets/neon-v1.7/organization-resources.svg" alt="" width="100%" /></p>
 
 | Area | Purpose |
 | --- | --- |
@@ -50,6 +50,11 @@ The [organization handbook](organization/) brings together the shared working co
 
 ## Repository directory
 
+<p align="center">
+  <a href="https://github.com/RunnerDeck/RunnerDeck"><img src="./profile/assets/neon-v1.7/org04/product.svg" alt="RunnerDeck Desktop — Product vision and editions" width="48%" /></a>
+  <a href="README.md"><img src="./profile/assets/neon-v1.7/org04/hub.svg" alt="Organization Hub — Governance and community" width="48%" /></a>
+</p>
+
 <p align="center"><img src="./profile/assets/neon-v1.7/repository-directory.svg" alt="" width="100%" /></p>
 
 | Repository | Role | Status |
@@ -58,6 +63,11 @@ The [organization handbook](organization/) brings together the shared working co
 | [.github](https://github.com/RunnerDeck/.github) | Organization profile, branding, standards and feedback | Active documentation |
 
 ## Repository structure
+
+<p align="center">
+  <a href="design-system/"><img src="./profile/assets/neon-v1.7/org04/design.svg" alt="Design System — Neon tokens and components" width="48%" /></a>
+  <a href="https://github.com/RunnerDeck/RunnerDeck/tree/main/docs"><img src="./profile/assets/neon-v1.7/org04/docs.svg" alt="Documentation — Product guides and direction" width="48%" /></a>
+</p>
 
 <p align="center"><img src="./profile/assets/neon-v1.7/repository-structure.svg" alt="" width="100%" /></p>
 
@@ -71,6 +81,11 @@ The [organization handbook](organization/) brings together the shared working co
 | [Feedback templates](.github/ISSUE_TEMPLATE/) | Structured non-sensitive reports and requests |
 
 ## Project status
+
+<p align="center">
+  <a href="https://github.com/RunnerDeck/RunnerDeck#platform-editions"><img src="./profile/assets/neon-v1.7/org04/windows.svg" alt="Windows — Desktop target in development" width="48%" /></a>
+  <a href="https://github.com/RunnerDeck/RunnerDeck#platform-editions"><img src="./profile/assets/neon-v1.7/org04/linux.svg" alt="Linux — Desktop target in development" width="48%" /></a>
+</p>
 
 <p align="center"><img src="./profile/assets/neon-v1.7/project-status.svg" alt="" width="100%" /></p>
 

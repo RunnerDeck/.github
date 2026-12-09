@@ -1,5 +1,11 @@
 # Changelog
 
+## ORG-04 — organization presentation (2026-12-09)
+
+- Confirmed ORG-03 original WebP and four navigation cards in the live GitHub document structure.
+- Added eight separate neon navigation cards to Hub, profile and handbook; retained portrait, original WebP, prior assets, documentation and policy.
+- Normalized branch-local documentation destinations; public product and feedback links remain canonical. Visual screenshot review remains pending.
+
 ## ORG-03 — original artwork activation (2026-12-09)
 
 - Verified exact owner WebP upload by SHA-256, Git blob ID and size.

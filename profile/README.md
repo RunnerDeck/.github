@@ -1,7 +1,7 @@
 <!-- RunnerDeck Organization Profile v1.7 (preview) — Neon Developer Platform -->
 <p align="center">
   <a href="https://github.com/RunnerDeck/RunnerDeck">
-    <img src="https://raw.githubusercontent.com/RunnerDeck/.github/main/profile/assets/RunnerDeck%20Neon%20Developer%20Platform.png" alt="RunnerDeck — independent self-hosted GitHub Actions runner management platform in development. Planned areas: runner management, diagnostics and monitoring, AI diagnostics, security and credentials, settings and configuration, and notifications." width="100%" />
+    <img src="assets/RunnerDeck%20Neon%20Developer%20Platform.png" alt="RunnerDeck — independent self-hosted GitHub Actions runner management platform in development. Planned areas: runner management, diagnostics and monitoring, AI diagnostics, security and credentials, settings and configuration, and notifications." width="100%" />
   </a>
 </p>
 
@@ -22,11 +22,16 @@
   <a href="https://github.com/orgs/RunnerDeck/repositories">Repositories</a>
 </p>
 
-<p align="center"><a href="https://github.com/RunnerDeck/.github/blob/main/organization/README.md">Organization standards</a> · <a href="https://github.com/RunnerDeck/RunnerDeck/tree/main/docs">Product documentation</a> · <a href="https://github.com/RunnerDeck/.github/issues/new/choose">Feedback</a> · <a href="https://github.com/RunnerDeck/.github/tree/main/design-system">Design system</a></p>
+<p align="center"><a href="../organization/README.md">Organization standards</a> · <a href="https://github.com/RunnerDeck/RunnerDeck/tree/main/docs">Product documentation</a> · <a href="https://github.com/RunnerDeck/.github/issues/new/choose">Feedback</a> · <a href="../design-system/">Design system</a></p>
 
 ---
 
 ## Built around the runner lifecycle
+
+<p align="center">
+  <a href="https://github.com/RunnerDeck/RunnerDeck#platform-editions"><img src="assets/neon-v1.7/org04/windows.svg" alt="Windows — Desktop target in development" width="48%" /></a>
+  <a href="https://github.com/RunnerDeck/RunnerDeck#platform-editions"><img src="assets/neon-v1.7/org04/linux.svg" alt="Linux — Desktop target in development" width="48%" /></a>
+</p>
 
 <p align="center"><img src="assets/neon-v1.7/runner-lifecycle.svg" alt="" width="100%" /></p>
 
@@ -44,15 +49,30 @@ Windows and Linux desktop foundations are the current focus. AI-assisted diagnos
 
 ## Explore RunnerDeck
 
+<p align="center">
+  <a href="https://github.com/RunnerDeck/RunnerDeck"><img src="assets/neon-v1.7/org04/product.svg" alt="RunnerDeck Desktop — Product vision and editions" width="48%" /></a>
+  <a href="../README.md"><img src="assets/neon-v1.7/org04/hub.svg" alt="Organization Hub — Governance and community" width="48%" /></a>
+</p>
+
+<p align="center">
+  <a href="../design-system/"><img src="assets/neon-v1.7/org04/design.svg" alt="Design System — Neon tokens and components" width="48%" /></a>
+  <a href="https://github.com/RunnerDeck/RunnerDeck/tree/main/docs"><img src="assets/neon-v1.7/org04/docs.svg" alt="Documentation — Product guides and direction" width="48%" /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/RunnerDeck/RunnerDeck/blob/main/docs/ROADMAP.md"><img src="assets/neon-v1.7/org04/roadmap.svg" alt="Development roadmap — Planned milestones" width="48%" /></a>
+  <a href="https://github.com/RunnerDeck/.github/issues/new/choose"><img src="assets/neon-v1.7/org04/feedback.svg" alt="Feedback — Non-sensitive suggestions" width="48%" /></a>
+</p>
+
 <p align="center"><img src="assets/neon-v1.7/explore.svg" alt="" width="100%" /></p>
 
 | Resource | Purpose |
 | --- | --- |
 | [RunnerDeck project](https://github.com/RunnerDeck/RunnerDeck) | Product vision, editions and development direction |
 | [Organization Hub](https://github.com/RunnerDeck/.github) | Organization resources and shared presentation |
-| [Brand system v1.7 (preview)](https://github.com/RunnerDeck/.github/blob/main/profile/BRANDING.md) | Visual identity and editorial standards |
-| [Technical Design System](https://github.com/RunnerDeck/.github/tree/main/design-system) | Shared design tokens, component preview and validation |
-| [Organization handbook](https://github.com/RunnerDeck/.github/tree/main/organization) | Governance, standards and setup log |
+| [Brand system v1.7 (preview)](BRANDING.md) | Visual identity and editorial standards |
+| [Technical Design System](../design-system/) | Shared design tokens, component preview and validation |
+| [Organization handbook](../organization/) | Governance, standards and setup log |
 | [Feedback](https://github.com/RunnerDeck/.github/issues/new/choose) | Non-sensitive suggestions and documentation reports |
 | [GitHub Status](https://www.githubstatus.com/) · [Actions documentation](https://docs.github.com/en/actions) | Official service availability and integration guidance |
 

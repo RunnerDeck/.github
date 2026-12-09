@@ -21,3 +21,7 @@ Parent `fe30999fb8e485214636398c851a69b19b850ab4`. Added four navigation SVG car
 ## ORG-03 activation checkpoint
 
 Upload commit `baab6d9f9ddd36c0be798ea3b463cf6ca1cca2cc` passed exact SHA-256, Git blob ID and size checks. Organization Hub root README, handbook and standalone Design System preview use the original WebP; existing portrait remains the organization profile hero, and the product repository is unchanged. Earlier pending-transfer notes are historical. Next: actual GitHub rendering and broader accessibility review. No merge to main.
+
+## ORG-04 checkpoint
+
+Parent `21490ca301ab882578c6833be9155f71b5d40798`. Actual GitHub browser page structure read at parent: confirmed exact WebP image element and four ORG-03 navigation cards. Browser tool provides text/markup, not pixels; full visual screenshot review remains pending. Added eight matching organization navigation cards and integrated them in the root, organization profile and handbook. No merge to main. Next: review actual organization presentation at this checkpoint, then ORG-05 product repository presentation in its own authorized branch; ORG-06 visual validation and release review. Preserve all prior artwork and security policy.
