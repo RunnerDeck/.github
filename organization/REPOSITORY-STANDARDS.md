@@ -1,5 +1,9 @@
 # Repository standards
 
+<p align="center"><img src="../profile/assets/neon-v1.7/org07/headers/standards.svg" alt="Repository standards — Documentation and quality practices" width="100%" /></p>
+
+[Organization Hub](../README.md) · [Organization handbook](../organization/README.md) · [Brand system](../profile/BRANDING.md)
+
 ## Naming and scope
 
 Use RunnerDeck casing in product-facing text. Prefer short descriptive names for future repositories, but create a new repository only when a distinct lifecycle, access boundary or distribution purpose justifies it. Do not create empty repositories merely to make the organization look larger.

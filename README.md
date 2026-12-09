@@ -31,12 +31,12 @@
 <p align="center"><img src="./profile/assets/neon-v1.7/organization-resources.svg" alt="Organization resources" width="100%" /></p>
 
 <p align="center">
-  <a href="organization/GOVERNANCE.md"><img src="./profile/assets/neon-v1.7/org03/governance.svg" alt="Governance — Project direction" width="48%" /></a>
-  <a href="SECURITY.md"><img src="./profile/assets/neon-v1.7/org03/security.svg" alt="Security — Responsible reporting" width="48%" /></a>
+  <a href="organization/GOVERNANCE.md"><img src="./profile/assets/neon-v1.7/org07/cards/governance.svg" alt="Governance — Project direction" width="48%" /></a>
+  <a href="SECURITY.md"><img src="./profile/assets/neon-v1.7/org07/cards/security.svg" alt="Security — Responsible reporting" width="48%" /></a>
 </p>
 <p align="center">
-  <a href="organization/REPOSITORY-STANDARDS.md"><img src="./profile/assets/neon-v1.7/org03/standards.svg" alt="Standards — Shared quality practices" width="48%" /></a>
-  <a href="CONTRIBUTING.md"><img src="./profile/assets/neon-v1.7/org03/community.svg" alt="Community — Feedback and resources" width="48%" /></a>
+  <a href="organization/REPOSITORY-STANDARDS.md"><img src="./profile/assets/neon-v1.7/org07/cards/standards.svg" alt="Standards — Shared quality practices" width="48%" /></a>
+  <a href="CONTRIBUTING.md"><img src="./profile/assets/neon-v1.7/org07/cards/community.svg" alt="Community — Feedback and resources" width="48%" /></a>
 </p>
 
 | Area | Purpose |
@@ -52,8 +52,8 @@ The [organization handbook](organization/) brings together the shared working co
 ## Repository directory
 
 <p align="center">
-  <a href="https://github.com/RunnerDeck/RunnerDeck/tree/branding/v1.7-neon-evolution"><img src="./profile/assets/neon-v1.7/org04/product.svg" alt="RunnerDeck Desktop — Product vision and editions" width="48%" /></a>
-  <a href="README.md"><img src="./profile/assets/neon-v1.7/org04/hub.svg" alt="Organization Hub — Governance and community" width="48%" /></a>
+  <a href="https://github.com/RunnerDeck/RunnerDeck/tree/branding/v1.7-neon-evolution"><img src="./profile/assets/neon-v1.7/org07/cards/product.svg" alt="RunnerDeck Desktop — Product vision and editions" width="48%" /></a>
+  <a href="README.md"><img src="./profile/assets/neon-v1.7/org07/cards/hub.svg" alt="Organization Hub — Governance and community" width="48%" /></a>
 </p>
 
 <p align="center"><img src="./profile/assets/neon-v1.7/repository-directory.svg" alt="Repository directory" width="100%" /></p>
@@ -66,8 +66,8 @@ The [organization handbook](organization/) brings together the shared working co
 ## Repository structure
 
 <p align="center">
-  <a href="design-system/"><img src="./profile/assets/neon-v1.7/org04/design.svg" alt="Design System — Neon tokens and components" width="48%" /></a>
-  <a href="https://github.com/RunnerDeck/RunnerDeck/tree/branding/v1.7-neon-evolution/docs"><img src="./profile/assets/neon-v1.7/org04/docs.svg" alt="Documentation — Product guides and direction" width="48%" /></a>
+  <a href="design-system/"><img src="./profile/assets/neon-v1.7/org07/cards/design.svg" alt="Design System — Neon tokens and components" width="48%" /></a>
+  <a href="https://github.com/RunnerDeck/RunnerDeck/tree/branding/v1.7-neon-evolution/docs"><img src="./profile/assets/neon-v1.7/org07/cards/docs.svg" alt="Documentation — Product guides and direction" width="48%" /></a>
 </p>
 
 <p align="center"><img src="./profile/assets/neon-v1.7/repository-structure.svg" alt="Repository structure" width="100%" /></p>
@@ -84,8 +84,8 @@ The [organization handbook](organization/) brings together the shared working co
 ## Project status
 
 <p align="center">
-  <a href="https://github.com/RunnerDeck/RunnerDeck/tree/branding/v1.7-neon-evolution#platform-editions"><img src="./profile/assets/neon-v1.7/org04/windows.svg" alt="Windows — Desktop target in development" width="48%" /></a>
-  <a href="https://github.com/RunnerDeck/RunnerDeck/tree/branding/v1.7-neon-evolution#platform-editions"><img src="./profile/assets/neon-v1.7/org04/linux.svg" alt="Linux — Desktop target in development" width="48%" /></a>
+  <a href="https://github.com/RunnerDeck/RunnerDeck/tree/branding/v1.7-neon-evolution#platform-editions"><img src="./profile/assets/neon-v1.7/org07/cards/windows.svg" alt="Windows — Desktop target in development" width="48%" /></a>
+  <a href="https://github.com/RunnerDeck/RunnerDeck/tree/branding/v1.7-neon-evolution#platform-editions"><img src="./profile/assets/neon-v1.7/org07/cards/linux.svg" alt="Linux — Desktop target in development" width="48%" /></a>
 </p>
 
 <p align="center"><img src="./profile/assets/neon-v1.7/project-status.svg" alt="Development status" width="100%" /></p>

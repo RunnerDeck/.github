@@ -1,5 +1,9 @@
 # Support and feedback
 
+<p align="center"><img src="profile/assets/neon-v1.7/org07/headers/support.svg" alt="Support and feedback — Product guidance and official resources" width="100%" /></p>
+
+[Organization Hub](README.md) · [Organization handbook](organization/README.md) · [Brand system](profile/BRANDING.md)
+
 RunnerDeck is in development; no downloadable production build is asserted.
 
 - Product direction: [RunnerDeck](https://github.com/RunnerDeck/RunnerDeck).

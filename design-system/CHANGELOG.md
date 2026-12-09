@@ -1,5 +1,11 @@
 # Changelog
 
+## ORG-07 — visual polish (RC1 preview, 2026-12-09)
+
+- Introduce 12 new 480 × 220 navigation card variants using the product card geometry; preserve original artwork and captions.
+- Introduce 10 matching 1000 × 112 documentation headers and additive navigation on public resource pages. Preserve substantive documentation and policy text.
+- Keep RC1 preview labels, technical version, historical accessibility evidence and all unproven visual gates open.
+
 ## ORG-06 — Branding v1.7 RC1 (preview, 2026-12-09)
 
 - Synchronize candidate labels and companion-branch navigation; retain public branding v1.6 until authorized publication.

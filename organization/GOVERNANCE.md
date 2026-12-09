@@ -1,5 +1,9 @@
 # Governance
 
+<p align="center"><img src="../profile/assets/neon-v1.7/org07/headers/governance.svg" alt="Governance — Project direction and responsibilities" width="100%" /></p>
+
+[Organization Hub](../README.md) · [Organization handbook](../organization/README.md) · [Brand system](../profile/BRANDING.md)
+
 **Scope:** public RunnerDeck organization documentation. Proposed working conventions, not a change to GitHub access rights or legal ownership.
 
 - Repository owner/authorized maintainers decide scope, access, release approval and branding. No additional team or role is assumed to exist.

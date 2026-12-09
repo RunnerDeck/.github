@@ -1,5 +1,9 @@
 # RunnerDeck Design System
 
+<p align="center"><img src="../profile/assets/neon-v1.7/org07/headers/design.svg" alt="Technical Design System — Shared tokens, components and validation" width="100%" /></p>
+
+[Organization Hub](../README.md) · [Organization handbook](../organization/README.md) · [Brand system](../profile/BRANDING.md)
+
 **Version 1.0.0-draft** — shared technical foundation for RunnerDeck branding v1.7 RC1 (preview); published branding remains v1.6. Visual acceptance pending. This is not an application release.
 
 ![RunnerDeck Organization Hub](../profile/assets/neon-v1.7/org03/organization-hub-original.webp)

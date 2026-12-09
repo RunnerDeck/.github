@@ -1,5 +1,9 @@
 # RunnerDeck brand guidelines
 
+<p align="center"><img src="../../profile/assets/neon-v1.7/org07/headers/guidelines.svg" alt="Brand guidelines — Neon identity and accessible presentation" width="100%" /></p>
+
+[Organization Hub](../../README.md) · [Organization handbook](../../organization/README.md) · [Brand system](../../profile/BRANDING.md)
+
 Technical design-system version 1.0.0-draft. Complements [public branding v1.6](../../profile/BRANDING.md).
 
 Preserve existing original banners and logo files. The owner-supplied Organization Hub reference uses an italic white/cyan RunnerDeck wordmark, dark navy background and luminous green/cyan/blue/violet/magenta accents. Preserve the aspect ratio, disclaimer and composition. Use existing artwork rather than recreating the wordmark; its original typeface has not been identified.

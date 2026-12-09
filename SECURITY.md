@@ -1,5 +1,9 @@
 # RunnerDeck security guidance
 
+<p align="center"><img src="profile/assets/neon-v1.7/org07/headers/security.svg" alt="Security — Responsible disclosure and safe handling" width="100%" /></p>
+
+[Organization Hub](README.md) · [Organization handbook](organization/README.md) · [Brand system](profile/BRANDING.md)
+
 RunnerDeck is in development. No supported production release is asserted by this policy.
 
 ## Reporting security concerns
