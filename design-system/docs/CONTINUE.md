@@ -33,3 +33,7 @@ Review inputs: organization `8a3f35cabd7dcd3e1ec2cbf5e041c068352902a2`, product 
 ## ORG-07 visual polish checkpoint (2026-12-09)
 
 Organization input: `0ba1fb1cf407249908a95e4945be7adf21660843`; product input: `e2a949f66b168caf8e09137bad137fc98e254a9fb146035ec742bba091906aba`. New 480 × 220 card variants and matching document headers are separate files. Original graphics, policy wording and substantive text are preserved. Product should pin its shared card references to the organization ORG-07 commit, with the original hero and badge pins retained. See [joint acceptance](../tests/ORG-06-RELEASE-READINESS.md) for the open visual gates. No publication or merge authorized.
+
+## ORG-07 R2 layout refinement checkpoint (2026-12-09)
+
+Inputs: organization `5260c6fc1c13cee28d456b7068b360b8145c1499`, product `145d5706de8b0361f6e313c5a87ebe614828ebb07008d31eeeaa6d426b4ee6fa`. Organization Hub and profile section strips precede their cards; handbook introduction precedes its resource strip. The compact profile hero reuses the existing wide banner and retains the complete original portrait in an expandable section. Preserve original artwork, all substantive documentation, seven historical accessibility PASS results and the twenty verified card geometries. Browser tabs observed before R2 still pointed to old RC1 commits, so fresh pixel acceptance remains OPEN. Next: review current candidate previews and screenshots, then finish the existing ten visual gates. No merge or publication authorized.

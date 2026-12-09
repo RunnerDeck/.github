@@ -22,8 +22,8 @@ The palette is a direction for future visual assets, not a claim that existing a
 
 | Asset | Purpose |
 | --- | --- |
-| [Neon Developer Platform](assets/RunnerDeck%20Neon%20Developer%20Platform.png) | Organization landing-page hero; illustrative product direction |
-| [RunnerDeck banner](assets/runnerdeck-banner.png) | Preserved prior header and current public project header |
+| [Neon Developer Platform](assets/RunnerDeck%20Neon%20Developer%20Platform.png) | Original profile illustration; retained in an expandable product-vision section in the R2 preview |
+| [RunnerDeck banner](assets/runnerdeck-banner.png) | Preserved prior header, current public project header and compact R2 profile hero |
 | [Original Organization Hub WebP](assets/neon-v1.7/org03/organization-hub-original.webp) | Verified Organization Hub branch hero |
 
 Use descriptive alternative text and responsive image widths. Keep essential information and navigation available as real text, not only inside images. Preserve original image files when introducing new variants.
@@ -68,3 +68,7 @@ The existing portrait remains the public profile hero; the verified original Web
 ## ORG-06 RC1 review conventions
 
 Branding v1.7 RC1 is a candidate for public presentation only; public branding remains v1.6 until an authorized merge. Technical Design System remains 1.0.0-draft and the desktop application remains in development. Candidate cross-repository navigation uses the companion branding branch for preview destinations; canonical public identity, security, license and feedback routes remain available. Normalize RC1-specific destinations and labels to public main routes only in a separately authorized publication preparation step. Preserve all original artwork, fixed product artwork pins, accessible image alternatives and independent-project disclaimers. Visual acceptance is pending.
+
+## ORG-07 R2 layout refinement
+
+The ORG-04 description above is historical. The compact organization profile preview uses the existing wide RunnerDeck banner; the full original Neon Developer Platform illustration and its descriptive alternative are retained under an expandable product-vision section. The Organization Hub and handbook retain the exact original WebP. Use consistent section order: semantic text heading, existing neon section strip, equal-size navigation cards, then readable documentation. Keep meaningful text headings, accessible alternatives, native Markdown tables and status qualifiers. Do not remove semantic headings merely because artwork also contains text. GitHub controls actual typography, responsive behavior and table sizing; the final visual gates remain open.

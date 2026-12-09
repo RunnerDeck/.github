@@ -14,7 +14,6 @@
   <img src="./profile/assets/neon-v1.7/runners.svg" alt="Focus: self-hosted runners" />
 </p>
 
-
 <p align="center">
   <a href="https://github.com/RunnerDeck">Organization</a> &nbsp;·&nbsp;
   <a href="https://github.com/RunnerDeck/RunnerDeck/tree/branding/v1.7-neon-evolution">Project RC1</a> &nbsp;·&nbsp;
@@ -51,12 +50,12 @@ The [organization handbook](organization/) brings together the shared working co
 
 ## Repository directory
 
+<p align="center"><img src="./profile/assets/neon-v1.7/repository-directory.svg" alt="Repository directory" width="100%" /></p>
+
 <p align="center">
   <a href="https://github.com/RunnerDeck/RunnerDeck/tree/branding/v1.7-neon-evolution"><img src="./profile/assets/neon-v1.7/org07/cards/product.svg" alt="RunnerDeck Desktop — Product vision and editions" width="48%" /></a>
   <a href="README.md"><img src="./profile/assets/neon-v1.7/org07/cards/hub.svg" alt="Organization Hub — Governance and community" width="48%" /></a>
 </p>
-
-<p align="center"><img src="./profile/assets/neon-v1.7/repository-directory.svg" alt="Repository directory" width="100%" /></p>
 
 | Repository | Role | Status |
 | --- | --- | --- |
@@ -65,12 +64,12 @@ The [organization handbook](organization/) brings together the shared working co
 
 ## Repository structure
 
+<p align="center"><img src="./profile/assets/neon-v1.7/repository-structure.svg" alt="Repository structure" width="100%" /></p>
+
 <p align="center">
   <a href="design-system/"><img src="./profile/assets/neon-v1.7/org07/cards/design.svg" alt="Design System — Neon tokens and components" width="48%" /></a>
   <a href="https://github.com/RunnerDeck/RunnerDeck/tree/branding/v1.7-neon-evolution/docs"><img src="./profile/assets/neon-v1.7/org07/cards/docs.svg" alt="Documentation — Product guides and direction" width="48%" /></a>
 </p>
-
-<p align="center"><img src="./profile/assets/neon-v1.7/repository-structure.svg" alt="Repository structure" width="100%" /></p>
 
 | Location | Purpose |
 | --- | --- |
@@ -83,12 +82,12 @@ The [organization handbook](organization/) brings together the shared working co
 
 ## Project status
 
+<p align="center"><img src="./profile/assets/neon-v1.7/project-status.svg" alt="Development status" width="100%" /></p>
+
 <p align="center">
   <a href="https://github.com/RunnerDeck/RunnerDeck/tree/branding/v1.7-neon-evolution#platform-editions"><img src="./profile/assets/neon-v1.7/org07/cards/windows.svg" alt="Windows — Desktop target in development" width="48%" /></a>
   <a href="https://github.com/RunnerDeck/RunnerDeck/tree/branding/v1.7-neon-evolution#platform-editions"><img src="./profile/assets/neon-v1.7/org07/cards/linux.svg" alt="Linux — Desktop target in development" width="48%" /></a>
 </p>
-
-<p align="center"><img src="./profile/assets/neon-v1.7/project-status.svg" alt="Development status" width="100%" /></p>
 
 RunnerDeck is an independent platform **in development**, targeting self-hosted GitHub Actions runner management on Windows and Linux. Planned capabilities are not claims of released or validated functionality.
 

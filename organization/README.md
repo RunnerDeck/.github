@@ -2,12 +2,13 @@
 
 ![RunnerDeck Organization Hub](../profile/assets/neon-v1.7/org03/organization-hub-original.webp)
 
-<img src="../profile/assets/neon-v1.7/organization-resources.svg" alt="Organization resources" width="100%" />
-
-
 **Organization setup v1.0 — 2026-12-08** · Published public brand v1.6 · Branding v1.7 RC1 (preview; visual acceptance pending) · Technical design system v1.0.0-draft
 
 This handbook organizes public documentation for an independent proprietary freeware project in development. It does not announce a software release or grant rights beyond the [existing license](https://github.com/RunnerDeck/RunnerDeck/blob/main/LICENSE).
+
+## Organization resources
+
+<p align="center"><img src="../profile/assets/neon-v1.7/organization-resources.svg" alt="Organization resources" width="100%" /></p>
 
 <p align="center">
   <a href="../README.md"><img src="../profile/assets/neon-v1.7/org07/cards/hub.svg" alt="Organization Hub — Governance and community" width="48%" /></a>
