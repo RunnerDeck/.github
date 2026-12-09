@@ -13,3 +13,7 @@ Resume request: “Continue RunnerDeck Design System from RunnerDeck/.github/des
 ## ORG-02 branch checkpoint
 
 Branch `branding/v1.7-neon-evolution`, base `633593357e5f4d7126bcff1cc1015b05117de625`. Added neon SVG section graphics/badges, branch presentation updates and opt-in preview styles. Preserve old assets, security files and technical version. Next: verify exact WebP transfer, actual GitHub rendering and standalone browser/keyboard/mobile/accessibility checks; then review artwork and public product presentation separately. No merge or release authorized.
+
+## ORG-03 partial checkpoint
+
+Parent `fe30999fb8e485214636398c851a69b19b850ab4`. Added four navigation SVG cards to Organization Hub; local Chromium preview with exact owner artwork passed basic image-loading, responsive and first-focus checks. Pending: upload exact WebP to the documented target path and verify its Git blob and SHA-256; only then update the hero links. Inspect the actual GitHub branch rendering; no merge to main. Existing artwork and security policy must remain unchanged.

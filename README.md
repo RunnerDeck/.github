@@ -27,6 +27,15 @@
 
 ## Organization resources
 
+<p align="center">
+  <a href="organization/GOVERNANCE.md"><img src="./profile/assets/neon-v1.7/org03/governance.svg" alt="Governance — Project direction" width="48%" /></a>
+  <a href="SECURITY.md"><img src="./profile/assets/neon-v1.7/org03/security.svg" alt="Security — Responsible reporting" width="48%" /></a>
+</p>
+<p align="center">
+  <a href="organization/REPOSITORY-STANDARDS.md"><img src="./profile/assets/neon-v1.7/org03/standards.svg" alt="Standards — Shared quality practices" width="48%" /></a>
+  <a href="CONTRIBUTING.md"><img src="./profile/assets/neon-v1.7/org03/community.svg" alt="Community — Feedback and resources" width="48%" /></a>
+</p>
+
 <p align="center"><img src="./profile/assets/neon-v1.7/organization-resources.svg" alt="" width="100%" /></p>
 
 | Area | Purpose |
