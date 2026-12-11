@@ -1,8 +1,6 @@
 # RunnerDeck security guidance
 
-<p align="center"><img src="profile/assets/neon-v1.7/org07/headers/security.svg" alt="Security — Responsible disclosure and safe handling" width="100%" /></p>
-
-[Organization Hub](README.md) · [Organization handbook](organization/README.md) · [Brand system](profile/BRANDING.md)
+<p align="center"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/560936d8147d967762e7aaef5311d844ecaeabcb/profile/assets/neon-v1.7/org07/headers/security.svg" alt="Security — Responsible disclosure and safe handling" width="100%" /></p>
 
 RunnerDeck is in development. No supported production release is asserted by this policy.
 
@@ -16,4 +14,13 @@ Revoke or rotate exposed credentials using the relevant provider; do not assume 
 
 For GitHub platform incidents, consult [GitHub Status](https://www.githubstatus.com/) and [GitHub security documentation](https://docs.github.com/en/code-security). Those resources do not report the status of individual RunnerDeck runners.
 
-See [repository standards](organization/REPOSITORY-STANDARDS.md) for change and release safeguards.
+See [repository standards](https://github.com/RunnerDeck/.github/blob/main/organization/REPOSITORY-STANDARDS.md) for change and release safeguards.
+
+---
+
+<p align="center">
+  <a href="https://github.com/RunnerDeck/.github/blob/main/SECURITY.md#reporting-security-concerns"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/560936d8147d967762e7aaef5311d844ecaeabcb/profile/assets/neon-v1.7/org07/cards/security.svg" alt="Security — Responsible reporting" width="48%" /></a>
+  <a href="https://github.com/RunnerDeck/.github/blob/main/organization/REPOSITORY-STANDARDS.md"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/560936d8147d967762e7aaef5311d844ecaeabcb/profile/assets/neon-v1.7/org07/cards/standards.svg" alt="Standards — Shared quality practices" width="48%" /></a>
+</p>
+
+[Organization Hub](https://github.com/RunnerDeck/.github/blob/main/README.md) · [Organization handbook](https://github.com/RunnerDeck/.github/blob/main/organization/README.md) · [Brand system](https://github.com/RunnerDeck/.github/blob/main/profile/BRANDING.md)
