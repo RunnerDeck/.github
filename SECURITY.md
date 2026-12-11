@@ -1,6 +1,6 @@
 # RunnerDeck security guidance
 
-<p align="center"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/560936d8147d967762e7aaef5311d844ecaeabcb/profile/assets/neon-v1.7/org07/headers/security.svg" alt="Security — Responsible disclosure and safe handling" width="100%" /></p>
+<p align="center"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/433e67f8aa023ab962dfaef72829aabb7a0c3232/profile/assets/neon-v1.7/pub03-r1/headers/security.svg" alt="Security — Responsible disclosure and safe handling" width="480" /></p>
 
 RunnerDeck is in development. No supported production release is asserted by this policy.
 
@@ -19,8 +19,10 @@ See [repository standards](https://github.com/RunnerDeck/.github/blob/main/organ
 ---
 
 <p align="center">
-  <a href="https://github.com/RunnerDeck/.github/blob/main/SECURITY.md#reporting-security-concerns"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/560936d8147d967762e7aaef5311d844ecaeabcb/profile/assets/neon-v1.7/org07/cards/security.svg" alt="Security — Responsible reporting" width="48%" /></a>
-  <a href="https://github.com/RunnerDeck/.github/blob/main/organization/REPOSITORY-STANDARDS.md"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/560936d8147d967762e7aaef5311d844ecaeabcb/profile/assets/neon-v1.7/org07/cards/standards.svg" alt="Standards — Shared quality practices" width="48%" /></a>
+  <a href="https://github.com/RunnerDeck/.github/blob/main/SECURITY.md#reporting-security-concerns"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/433e67f8aa023ab962dfaef72829aabb7a0c3232/profile/assets/neon-v1.7/pub03-r1/cards/security.svg" alt="Security — Responsible reporting" width="480" /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/RunnerDeck/.github/blob/main/organization/REPOSITORY-STANDARDS.md"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/433e67f8aa023ab962dfaef72829aabb7a0c3232/profile/assets/neon-v1.7/pub03-r1/cards/standards.svg" alt="Standards — Shared quality practices" width="480" /></a>
 </p>
 
 [Organization Hub](https://github.com/RunnerDeck/.github/blob/main/README.md) · [Organization handbook](https://github.com/RunnerDeck/.github/blob/main/organization/README.md) · [Brand system](https://github.com/RunnerDeck/.github/blob/main/profile/BRANDING.md)

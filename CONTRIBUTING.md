@@ -1,6 +1,6 @@
 # Contributing to RunnerDeck
 
-<p align="center"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/560936d8147d967762e7aaef5311d844ecaeabcb/profile/assets/neon-v1.7/org07/headers/community.svg" alt="Contributing — Constructive feedback and collaboration" width="100%" /></p>
+<p align="center"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/433e67f8aa023ab962dfaef72829aabb7a0c3232/profile/assets/neon-v1.7/pub03-r1/headers/community.svg" alt="Contributing — Constructive feedback and collaboration" width="480" /></p>
 
 Thank you for helping improve RunnerDeck. This independent project is in development and is proprietary freeware, not an open-source source-code project. Public feedback is welcome; code submission or redistribution is not authorized by this guide.
 
@@ -13,8 +13,10 @@ See the [community guidelines](https://github.com/RunnerDeck/.github/blob/main/C
 ---
 
 <p align="center">
-  <a href="https://github.com/RunnerDeck/.github/issues/new/choose"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/560936d8147d967762e7aaef5311d844ecaeabcb/profile/assets/neon-v1.7/org07/cards/feedback.svg" alt="Feedback — Non-sensitive suggestions" width="48%" /></a>
-  <a href="https://github.com/RunnerDeck/.github/blob/main/organization/REPOSITORY-STANDARDS.md"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/560936d8147d967762e7aaef5311d844ecaeabcb/profile/assets/neon-v1.7/org07/cards/standards.svg" alt="Standards — Shared quality practices" width="48%" /></a>
+  <a href="https://github.com/RunnerDeck/.github/issues/new/choose"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/433e67f8aa023ab962dfaef72829aabb7a0c3232/profile/assets/neon-v1.7/pub03-r1/cards/feedback.svg" alt="Feedback — Non-sensitive suggestions" width="480" /></a>
+</p>
+<p align="center">
+  <a href="https://github.com/RunnerDeck/.github/blob/main/organization/REPOSITORY-STANDARDS.md"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/433e67f8aa023ab962dfaef72829aabb7a0c3232/profile/assets/neon-v1.7/pub03-r1/cards/standards.svg" alt="Standards — Shared quality practices" width="480" /></a>
 </p>
 
 [Organization Hub](https://github.com/RunnerDeck/.github/blob/main/README.md) · [Organization handbook](https://github.com/RunnerDeck/.github/blob/main/organization/README.md) · [Brand system](https://github.com/RunnerDeck/.github/blob/main/profile/BRANDING.md)
