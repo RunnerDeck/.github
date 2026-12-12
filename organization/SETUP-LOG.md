@@ -1,3 +1,17 @@
+# Public presentation history
+
+## 12 December 2026 · Neon v1.8
+
+The [organization update](https://github.com/RunnerDeck/.github/commit/4d10e1126209ce98e7583233acbd85d85ae03e0d) and [product update](https://github.com/RunnerDeck/RunnerDeck/pull/8) published the GitHub presentation. The desktop application remains in development for Windows and Linux. Server and Hybrid remain experimental and paused.
+
+The public desktop check covered 54 cards across five navigation pages. The [manifest](../profile/assets/neon-v1.8/manifest.json) records the verified artwork. Formal visual acceptance, mobile review, dark mode and assistive technology testing remain open.
+
+RunnerDeck uses its GitHub organization as its public home. The [Hub](../README.md) handles non-sensitive feedback. The [product Security tab](https://github.com/RunnerDeck/RunnerDeck/security) displayed a private reporting option during review. No report was submitted.
+
+## Earlier setup record
+
+The original 8 December observations below describe that date only.
+
 # Organization setup and handover
 
 Setup version 1.0 — 2026-12-08.

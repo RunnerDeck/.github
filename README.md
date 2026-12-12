@@ -18,6 +18,7 @@
 
 <p align="center"><a href="design-system/"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/d5f24db9a600f200e2e8d167c9657d47031f0006/profile/assets/neon-v1.8/cards/design.svg" alt="Design System — Neon tokens and components" width="44%" /></a> <a href="profile/BRANDING.md"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/d5f24db9a600f200e2e8d167c9657d47031f0006/profile/assets/neon-v1.8/cards/brand.svg" alt="Brand Identity — Artwork and editorial rules" width="44%" /></a></p>
 
+<a name="product-direction-and-technical-reference"></a>
 <p align="center"><a href="https://github.com/RunnerDeck/RunnerDeck/tree/main/docs"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/d5f24db9a600f200e2e8d167c9657d47031f0006/profile/assets/neon-v1.8/cards/docs.svg" alt="Documentation — Product guides and direction" width="44%" /></a> <a href="organization/README.md#product-direction-and-technical-reference"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/d5f24db9a600f200e2e8d167c9657d47031f0006/profile/assets/neon-v1.8/cards/reference.svg" alt="Project Reference — Technology and milestones" width="44%" /></a></p>
 
 <a name="project-status"></a>
@@ -26,11 +27,10 @@
 <p align="center"><a href="https://github.com/RunnerDeck/RunnerDeck/blob/main/docs/README.md#windows"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/d5f24db9a600f200e2e8d167c9657d47031f0006/profile/assets/neon-v1.8/cards/windows.svg" alt="Windows — Desktop target in development" width="44%" /></a> <a href="https://github.com/RunnerDeck/RunnerDeck/blob/main/docs/README.md#linux"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/d5f24db9a600f200e2e8d167c9657d47031f0006/profile/assets/neon-v1.8/cards/linux.svg" alt="Linux — Desktop target in development" width="44%" /></a></p>
 
 <a name="repository-structure"></a>
-<a name="product-direction-and-technical-reference"></a>
-<p align="center"><a href="organization/README.md#product-direction-and-technical-reference">Technical reference</a> · <a href="profile/assets/">Artwork</a> · <a href=".github/ISSUE_TEMPLATE/">Templates</a> · <a href="https://github.com/orgs/RunnerDeck/repositories">Repositories</a></p>
+<p align="center"><a href="profile/assets/">Artwork</a> · <a href=".github/ISSUE_TEMPLATE/">Templates</a> · <a href="https://github.com/orgs/RunnerDeck/repositories">Repositories</a></p>
 
 ---
 
-<p align="center"><sub>Independent project · Proprietary freeware · Design v1.8 · Limited acceptance · Visual review pending</sub></p>
+<p align="center"><sub>Independent project · Proprietary freeware · Neon v1.8 · Limited visual acceptance</sub></p>
 
-<p align="center"><sub>Keep credentials, API keys, private logs and infrastructure details out of public issues.</sub></p>
+<p align="center"><sub>Keep credentials, API keys, private logs and infrastructure details out of public issues. For product vulnerabilities, use <a href="https://github.com/RunnerDeck/RunnerDeck/security">Report a vulnerability</a> on the product Security tab.</sub></p>

@@ -2,7 +2,7 @@
 
 [Organization Hub](../../README.md) · [Organization handbook](../../organization/README.md) · [Brand system](../../profile/BRANDING.md)
 
-Technical design-system version 1.0.0-draft. Complements [branding v1.7](../../profile/BRANDING.md); publication and visual acceptance remain pending.
+Technical specification 1.0.0-draft supports the [published Neon v1.8 identity](../../profile/BRANDING.md). Use the [asset manifest](../../profile/assets/neon-v1.8/manifest.json) to check filenames and hashes. Formal visual acceptance remains open.
 
 Preserve existing original banners and logo files. The owner-supplied Organization Hub reference uses an italic white/cyan RunnerDeck wordmark, dark navy background and luminous green/cyan/blue/violet/magenta accents. Preserve the aspect ratio, disclaimer and composition. Use existing artwork rather than recreating the wordmark; its original typeface has not been identified.
 
@@ -12,12 +12,12 @@ Use real text for essential content, visible keyboard focus, descriptive alterna
 
 Retain the independent-project disclaimer and distinguish planned features from verified releases. Server and Hybrid concepts are experimental and paused.
 
-## ORG-02 extension (branch preview)
+## Historical ORG-02 preview
 
 The 2026-12-09 owner banner is the reference for saturated multicolor rims, dark dimensional panels, flowing neon lines, luminous outlined icons and independent-project disclaimer. Strong glow belongs to decorative artwork; normal text remains solid. Never redraw or retype the official wordmark as a logo. Use separate SVG assets for GitHub Markdown and opt-in `rd-neon` CSS for standalone pages. Keep keyboard focus, forced-color fallbacks and text-based status.
 
 ---
 
-<p align="center"><sub>Independent project · Proprietary freeware · Design v1.8 · Limited acceptance · Visual review pending</sub></p>
+<p align="center"><sub>Independent project · Proprietary freeware · Neon v1.8 · Limited visual acceptance</sub></p>
 
 <p align="center"><sub>Keep credentials, API keys, private logs and infrastructure details out of public issues. <a href="https://github.com/RunnerDeck/.github/blob/main/SECURITY.md">Security guidance</a></sub></p>
