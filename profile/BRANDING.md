@@ -72,3 +72,13 @@ Branding v1.7 RC1 is a candidate for public presentation only; public branding r
 ## ORG-07 R2 layout refinement
 
 The ORG-04 description above is historical. The compact organization profile preview uses the existing wide RunnerDeck banner; the full original Neon Developer Platform illustration and its descriptive alternative are retained under an expandable product-vision section. The Organization Hub and handbook retain the exact original WebP. Use consistent section order: semantic text heading, existing neon section strip, equal-size navigation cards, then readable documentation. Keep meaningful text headings, accessible alternatives, native Markdown tables and status qualifiers. Do not remove semantic headings merely because artwork also contains text. GitHub controls actual typography, responsive behavior and table sizing; the final visual gates remain open.
+
+## Original Neon Developer Platform artwork
+
+<p align="center">
+  <a href="https://github.com/RunnerDeck/RunnerDeck">
+    <img src="https://raw.githubusercontent.com/RunnerDeck/.github/f9ad489ace9b84869a63cb2ddf424d6e9aa38442/profile/assets/RunnerDeck%20Neon%20Developer%20Platform.png" alt="RunnerDeck — independent self-hosted GitHub Actions runner management platform in development. Planned areas: runner management, diagnostics and monitoring, AI diagnostics, security and credentials, settings and configuration, and notifications." width="100%" />
+  </a>
+</p>
+
+[View the original illustration](https://github.com/RunnerDeck/.github/blob/main/profile/assets/RunnerDeck%20Neon%20Developer%20Platform.png). The illustration presents intended capabilities, not released features.

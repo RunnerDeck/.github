@@ -93,6 +93,62 @@ RunnerDeck is an independent platform **in development**, targeting self-hosted 
 
 For current GitHub Actions service availability, consult [GitHub Status](https://www.githubstatus.com/). For integration guidance, see [GitHub Actions documentation](https://docs.github.com/en/actions).
 
+## Product direction and technical reference
+
+The detailed public profile content is retained here behind the Organization Hub navigation. For current product information, see the [product documentation](https://github.com/RunnerDeck/RunnerDeck/tree/main/docs), [development roadmap](https://github.com/RunnerDeck/RunnerDeck/blob/main/docs/ROADMAP.md) and [technical direction](https://github.com/RunnerDeck/RunnerDeck/blob/main/docs/ARCHITECTURE.md).
+
+RunnerDeck is in development for individual developers, home labs and teams. Its intended desktop experience brings runner administration, workflow visibility, monitoring and diagnostics together. The artwork illustrates the product direction, not released features.
+
+| Development area | Intended experience |
+| --- | --- |
+| Runner management | Configure, organize and monitor runner lifecycles |
+| GitHub Actions | Inspect workflows, jobs and execution logs |
+| Diagnostics | Investigate connectivity, dependencies and host health |
+| Security & credentials | Protect access and keep optional integrations user-controlled |
+| Settings & notifications | Configure preferences and actionable alerts |
+
+Windows and Linux desktop foundations are the current focus. AI-assisted diagnostics are planned; broader Server and Hybrid concepts remain experimental and paused.
+
+### Development focus
+
+| Area | Intended capabilities and Stage |
+| --- | --- |
+| Native desktop foundation | **Intended capabilities:** Responsive, accessible desktop experience · **Stage:** Current focus |
+| Runner management | **Intended capabilities:** Runner configuration, lifecycle and health visibility · **Stage:** Core goal |
+| GitHub Actions integration | **Intended capabilities:** Workflow and job visibility · **Stage:** Core goal |
+| Windows and Linux | **Intended capabilities:** Native environments and WSL where applicable · **Stage:** Target platforms |
+| Standard diagnostics | **Intended capabilities:** Connectivity, dependency and log analysis · **Stage:** Planned |
+| AI-assisted diagnostics | **Intended capabilities:** Optional local and online AI-assisted troubleshooting · **Stage:** Planned |
+| Security and credentials | **Intended capabilities:** Protected credential handling and permissions · **Stage:** Planned |
+| Settings and notifications | **Intended capabilities:** Preferences, alerts and integrations · **Stage:** Planned |
+
+### GitHub Actions service status
+
+Visit the [official GitHub Status page](https://www.githubstatus.com/) for current GitHub Actions availability and incident details. This reports **GitHub's service status**, not the availability of individual RunnerDeck runners or their jobs. No live runner or service status is embedded in this profile.
+
+### Technical direction
+
+| Layer | Technology / target |
+| --- | --- |
+| Desktop application | C++ and wxWidgets |
+| Build system | CMake |
+| Windows toolchain | MSVC |
+| Linux toolchain | GCC |
+| CI/CD | GitHub Actions with self-hosted runners |
+
+These technology targets remain subject to dependency verification, implementation and testing.
+
+### Development roadmap
+
+| Horizon | Focus |
+| --- | --- |
+| 1 — Foundation | Native dependencies, build environment, application foundation |
+| 2 — Core desktop | Runner lifecycle, GitHub integration and workflow visibility |
+| 3 — Diagnostics and usability | Standard diagnostics, credentials, settings and notifications |
+| 4 — Validation and maturity | Cross-platform testing, documentation, release preparation; evaluate AI-assisted diagnostics and optional extensions |
+
+The roadmap is directional, not a release schedule. No dates or completion claims are implied.
+
 Please do not publish access tokens, API keys, private logs or sensitive infrastructure details.
 
 ---
