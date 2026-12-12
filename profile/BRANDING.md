@@ -1,6 +1,6 @@
 # RunnerDeck — Brand system v1.7
 
-<p align="center"><img src="assets/neon-v1.7/final02/headers/branding.svg" alt="Brand system — Visual identity and editorial standards" width="480" /></p>
+<p align="center"><img src="assets/neon-v1.7/org07/headers/branding.svg" alt="Brand system — Visual identity and editorial standards" width="100%" /></p>
 
 [Organization Hub](../README.md) · [Organization handbook](../organization/README.md) · [Brand system](../profile/BRANDING.md)
 
