@@ -1,6 +1,4 @@
-# RunnerDeck brand guidelines
-
-<p align="center"><img src="../../profile/assets/neon-v1.7/org07/headers/guidelines.svg" alt="Brand guidelines — Neon identity and accessible presentation" width="100%" /></p>
+<h1 align="center"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/d5f24db9a600f200e2e8d167c9657d47031f0006/profile/assets/neon-v1.8/banners/guidelines.png" alt="RunnerDeck — Brand Guidelines" width="100%" /></h1>
 
 [Organization Hub](../../README.md) · [Organization handbook](../../organization/README.md) · [Brand system](../../profile/BRANDING.md)
 
@@ -17,3 +15,9 @@ Retain the independent-project disclaimer and distinguish planned features from 
 ## ORG-02 extension (branch preview)
 
 The 2026-12-09 owner banner is the reference for saturated multicolor rims, dark dimensional panels, flowing neon lines, luminous outlined icons and independent-project disclaimer. Strong glow belongs to decorative artwork; normal text remains solid. Never redraw or retype the official wordmark as a logo. Use separate SVG assets for GitHub Markdown and opt-in `rd-neon` CSS for standalone pages. Keep keyboard focus, forced-color fallbacks and text-based status.
+
+---
+
+<p align="center"><sub>Independent project · Proprietary freeware · Design v1.8 · Limited acceptance · Visual review pending</sub></p>
+
+<p align="center"><sub>Keep credentials, API keys, private logs and infrastructure details out of public issues. <a href="https://github.com/RunnerDeck/.github/blob/main/SECURITY.md">Security guidance</a></sub></p>

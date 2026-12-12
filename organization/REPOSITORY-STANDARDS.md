@@ -1,6 +1,4 @@
-# Repository standards
-
-<p align="center"><img src="../profile/assets/neon-v1.7/org07/headers/standards.svg" alt="Repository standards — Documentation and quality practices" width="100%" /></p>
+<h1 align="center"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/d5f24db9a600f200e2e8d167c9657d47031f0006/profile/assets/neon-v1.8/banners/standards.png" alt="RunnerDeck — Repository Standards" width="100%" /></h1>
 
 [Organization Hub](../README.md) · [Organization handbook](../organization/README.md) · [Brand system](../profile/BRANDING.md)
 
@@ -23,3 +21,9 @@ Never commit credentials, private logs or unauthorized source. Use approved dist
 ## Definition of done
 
 Scope satisfied; relevant files and links checked; appropriate tests run or explicitly deferred; existing assets and license preserved; no unintended public disclosure; changes traceable to a commit or pull request.
+
+---
+
+<p align="center"><sub>Independent project · Proprietary freeware · Design v1.8 · Limited acceptance · Visual review pending</sub></p>
+
+<p align="center"><sub>Keep credentials, API keys, private logs and infrastructure details out of public issues. <a href="https://github.com/RunnerDeck/.github/blob/main/SECURITY.md">Security guidance</a></sub></p>

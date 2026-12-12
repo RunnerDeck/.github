@@ -1,6 +1,4 @@
-# Governance
-
-<p align="center"><img src="../profile/assets/neon-v1.7/org07/headers/governance.svg" alt="Governance — Project direction and responsibilities" width="100%" /></p>
+<h1 align="center"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/d5f24db9a600f200e2e8d167c9657d47031f0006/profile/assets/neon-v1.8/banners/governance.png" alt="RunnerDeck — Governance" width="100%" /></h1>
 
 [Organization Hub](../README.md) · [Organization handbook](../organization/README.md) · [Brand system](../profile/BRANDING.md)
 
@@ -14,3 +12,9 @@
 - Keep experimental Server and Hybrid concepts explicitly paused unless the owner changes their status.
 
 Repository permissions and branch rules remain authoritative. No new teams, privileges or release commitments are created by this document.
+
+---
+
+<p align="center"><sub>Independent project · Proprietary freeware · Design v1.8 · Limited acceptance · Visual review pending</sub></p>
+
+<p align="center"><sub>Keep credentials, API keys, private logs and infrastructure details out of public issues. <a href="https://github.com/RunnerDeck/.github/blob/main/SECURITY.md">Security guidance</a></sub></p>

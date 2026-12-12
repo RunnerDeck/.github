@@ -1,24 +1,15 @@
-# RunnerDeck organization handbook
+<h1 align="center"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/d5f24db9a600f200e2e8d167c9657d47031f0006/profile/assets/neon-v1.8/banners/handbook.png" alt="RunnerDeck — Organization Handbook" width="100%" /></h1>
 
-![RunnerDeck Organization Hub](../profile/assets/neon-v1.7/org03/organization-hub-original.webp)
-
-**Organization setup v1.0 — 2026-12-08** · Branding v1.7 · Visual acceptance pending · Technical design system v1.0.0-draft
+**Organization setup v1.0 — 2026-12-08** · Technical design system v1.0.0-draft
 
 This handbook organizes public documentation for an independent proprietary freeware project in development. It does not announce a software release or grant rights beyond the [existing license](https://github.com/RunnerDeck/RunnerDeck/blob/main/LICENSE).
 
-## Organization resources
+<a name="organization-resources"></a>
+<h2 align="center"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/d5f24db9a600f200e2e8d167c9657d47031f0006/profile/assets/neon-v1.8/headers/resources.svg" alt="Project resources" width="100%" /></h2>
 
-<p align="center"><img src="../profile/assets/neon-v1.7/organization-resources.svg" alt="Organization resources" width="100%" /></p>
+<p align="center"><a href="../README.md"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/d5f24db9a600f200e2e8d167c9657d47031f0006/profile/assets/neon-v1.8/cards/hub.svg" alt="Organization Hub — Governance and community" width="44%" /></a> <a href="../design-system/"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/d5f24db9a600f200e2e8d167c9657d47031f0006/profile/assets/neon-v1.8/cards/design.svg" alt="Design System — Neon tokens and components" width="44%" /></a></p>
 
-<p align="center">
-  <a href="../README.md"><img src="../profile/assets/neon-v1.7/org07/cards/hub.svg" alt="Organization Hub — Governance and community" width="44%" /></a>
-  <a href="../design-system/"><img src="../profile/assets/neon-v1.7/org07/cards/design.svg" alt="Design System — Neon tokens and components" width="44%" /></a>
-</p>
-
-<p align="center">
-  <a href="DEVELOPMENT-PROCESS.md"><img src="../profile/assets/neon-v1.7/org07/cards/roadmap.svg" alt="Development roadmap — Planned milestones" width="44%" /></a>
-  <a href="https://github.com/RunnerDeck/.github/issues/new/choose"><img src="../profile/assets/neon-v1.7/org07/cards/feedback.svg" alt="Feedback — Non-sensitive suggestions" width="44%" /></a>
-</p>
+<p align="center"><a href="DEVELOPMENT-PROCESS.md"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/d5f24db9a600f200e2e8d167c9657d47031f0006/profile/assets/neon-v1.8/cards/process.svg" alt="Development Process — From issue to review" width="44%" /></a> <a href="https://github.com/RunnerDeck/.github/issues/new/choose"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/d5f24db9a600f200e2e8d167c9657d47031f0006/profile/assets/neon-v1.8/cards/feedback.svg" alt="Feedback — Non-sensitive suggestions" width="44%" /></a></p>
 
 | Repository | Responsibility |
 | --- | --- |
@@ -38,3 +29,68 @@ This handbook organizes public documentation for an independent proprietary free
 | [Design system](../design-system/) | Central visual design tokens and components |
 
 Use the [Organization Hub issue tracker](https://github.com/RunnerDeck/.github/issues/new/choose) for non-sensitive feedback. Product source code and release infrastructure are not established by this handbook.
+
+## Product direction and technical reference
+
+The detailed public profile content is retained here behind the Organization Hub navigation. For current product information, see the [product documentation](https://github.com/RunnerDeck/RunnerDeck/tree/main/docs), [development roadmap](https://github.com/RunnerDeck/RunnerDeck/blob/main/docs/ROADMAP.md) and [technical direction](https://github.com/RunnerDeck/RunnerDeck/blob/main/docs/ARCHITECTURE.md).
+
+RunnerDeck is in development for individual developers, home labs and teams. Its intended desktop experience brings runner administration, workflow visibility, monitoring and diagnostics together. The artwork illustrates the product direction, not released features.
+
+| Development area | Intended experience |
+| --- | --- |
+| Runner management | Configure, organize and monitor runner lifecycles |
+| GitHub Actions | Inspect workflows, jobs and execution logs |
+| Diagnostics | Investigate connectivity, dependencies and host health |
+| Security & credentials | Protect access and keep optional integrations user-controlled |
+| Settings & notifications | Configure preferences and actionable alerts |
+
+Windows and Linux desktop foundations are the current focus. AI-assisted diagnostics are planned; broader Server and Hybrid concepts remain experimental and paused.
+
+### Development focus
+
+| Area | Intended capabilities and Stage |
+| --- | --- |
+| Native desktop foundation | **Intended capabilities:** Responsive, accessible desktop experience · **Stage:** Current focus |
+| Runner management | **Intended capabilities:** Runner configuration, lifecycle and health visibility · **Stage:** Core goal |
+| GitHub Actions integration | **Intended capabilities:** Workflow and job visibility · **Stage:** Core goal |
+| Windows and Linux | **Intended capabilities:** Native environments and WSL where applicable · **Stage:** Target platforms |
+| Standard diagnostics | **Intended capabilities:** Connectivity, dependency and log analysis · **Stage:** Planned |
+| AI-assisted diagnostics | **Intended capabilities:** Optional local and online AI-assisted troubleshooting · **Stage:** Planned |
+| Security and credentials | **Intended capabilities:** Protected credential handling and permissions · **Stage:** Planned |
+| Settings and notifications | **Intended capabilities:** Preferences, alerts and integrations · **Stage:** Planned |
+
+### GitHub Actions service status
+
+Visit the [official GitHub Status page](https://www.githubstatus.com/) for current GitHub Actions availability and incident details. This reports **GitHub's service status**, not the availability of individual RunnerDeck runners or their jobs. No live runner or service status is embedded in this profile.
+
+### Technical direction
+
+| Layer | Technology / target |
+| --- | --- |
+| Desktop application | C++ and wxWidgets |
+| Build system | CMake |
+| Windows toolchain | MSVC |
+| Linux toolchain | GCC |
+| CI/CD | GitHub Actions with self-hosted runners |
+
+These technology targets remain subject to dependency verification, implementation and testing.
+
+### Development roadmap
+
+| Horizon | Focus |
+| --- | --- |
+| 1 — Foundation | Native dependencies, build environment, application foundation |
+| 2 — Core desktop | Runner lifecycle, GitHub integration and workflow visibility |
+| 3 — Diagnostics and usability | Standard diagnostics, credentials, settings and notifications |
+| 4 — Validation and maturity | Cross-platform testing, documentation, release preparation; evaluate AI-assisted diagnostics and optional extensions |
+
+The roadmap is directional, not a release schedule. No dates or completion claims are implied.
+
+
+[GitHub Actions documentation](https://docs.github.com/en/actions) · [Organization profile](../profile/README.md) · [Brand assets](../profile/assets/) · [Feedback templates](../.github/ISSUE_TEMPLATE/)
+
+---
+
+<p align="center"><sub>Independent project · Proprietary freeware · Design v1.8 · Limited acceptance · Visual review pending</sub></p>
+
+<p align="center"><sub>Keep credentials, API keys, private logs and infrastructure details out of public issues. <a href="https://github.com/RunnerDeck/.github/blob/main/SECURITY.md">Security guidance</a></sub></p>

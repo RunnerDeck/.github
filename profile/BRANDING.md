@@ -1,6 +1,8 @@
-# RunnerDeck — Brand system v1.7
+<h1 align="center"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/d5f24db9a600f200e2e8d167c9657d47031f0006/profile/assets/neon-v1.8/banners/brand.png" alt="RunnerDeck — Brand Identity" width="100%" /></h1>
 
-<p align="center"><img src="assets/neon-v1.7/org07/headers/branding.svg" alt="Brand system — Visual identity and editorial standards" width="100%" /></p>
+## Unified Neon v1.8
+
+Use the [asset manifest](assets/neon-v1.8/manifest.json) for the candidate artwork. Pair 44% cards under a compact section header. Use a single 3:1 banner and meaningful link alternatives. Reserve cyan `#00EAFC` for emphasis, green `#00DF36` for accents, blue `#11A1F2` for edges, violet `#9243F5` for light trails and turquoise `#00CCA8` for dividers. Earlier palettes and review notes below document previous versions.
 
 [Organization Hub](../README.md) · [Organization handbook](../organization/README.md) · [Brand system](../profile/BRANDING.md)
 
@@ -23,7 +25,7 @@ The palette is a direction for future visual assets, not a claim that existing a
 | Asset | Purpose |
 | --- | --- |
 | [Neon Developer Platform](assets/RunnerDeck%20Neon%20Developer%20Platform.png) | Original profile illustration; retained in an expandable product-vision section in the R2 preview |
-| [RunnerDeck banner](assets/runnerdeck-banner.png) | Preserved prior header, current public project header and compact R2 profile hero |
+| [RunnerDeck banner](assets/runnerdeck-banner.png) | Preserved prior header, v1.7 public project header and compact R2 profile hero |
 | [Original Organization Hub WebP](assets/neon-v1.7/org03/organization-hub-original.webp) | Verified Organization Hub branch hero |
 
 Use descriptive alternative text and responsive image widths. Keep essential information and navigation available as real text, not only inside images. Preserve original image files when introducing new variants.
@@ -82,3 +84,9 @@ The ORG-04 description above is historical. The compact organization profile pre
 </p>
 
 [View the original illustration](https://github.com/RunnerDeck/.github/blob/main/profile/assets/RunnerDeck%20Neon%20Developer%20Platform.png). The illustration presents intended capabilities, not released features.
+
+---
+
+<p align="center"><sub>Independent project · Proprietary freeware · Design v1.8 · Limited acceptance · Visual review pending</sub></p>
+
+<p align="center"><sub>Keep credentials, API keys, private logs and infrastructure details out of public issues. <a href="https://github.com/RunnerDeck/.github/blob/main/SECURITY.md">Security guidance</a></sub></p>
