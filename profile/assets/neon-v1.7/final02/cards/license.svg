@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="225" viewBox="0 0 480 225" role="img" aria-labelledby="t d">
+<title id="t">Freeware License</title><desc id="d">Proprietary freeware terms</desc>
+<defs><linearGradient id="rim"><stop stop-color="#00DF36"/><stop offset=".37" stop-color="#00EAFC"/><stop offset=".7" stop-color="#11A1F2"/><stop offset="1" stop-color="#B247F7"/></linearGradient><linearGradient id="surface" x2="0%" y2="100%"><stop stop-color="#152338"/><stop offset="1" stop-color="#01060F"/></linearGradient><filter id="glow" x="-60%" y="-70%" width="220%" height="240%"><feGaussianBlur stdDeviation="3.5"/></filter><clipPath id="decoration-zone"><rect x="22" y="199" width="436" height="14"/></clipPath></defs>
+<rect x="10" y="10" width="460" height="205" rx="23" fill="none" stroke="url(#rim)" stroke-width="5" filter="url(#glow)"/>
+<rect x="10" y="10" width="460" height="205" rx="23" fill="url(#surface)" stroke="url(#rim)" stroke-width="2"/>
+<g transform="translate(60 1) scale(.75)"><rect x="196" y="20" width="88" height="88" rx="19" fill="#07111C" stroke="#00DF36" stroke-width="5" filter="url(#glow)"/><rect x="196" y="20" width="88" height="88" rx="19" fill="#07111C" stroke="#00DF36" stroke-width="2"/><g transform="translate(208 32)" fill="none" stroke="#00DF36" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5h30l12 12v41H12zM42 5v12h12M21 27h24M21 35h24M21 43h14"/><circle cx="45" cy="48" r="7"/><path d="m41 48 3 3 5-6"/></g></g>
+<g font-family="system-ui,Segoe UI,Arial,sans-serif" text-anchor="middle">
+<text x="240" y="116" font-size="32" font-weight="700" fill="#FFFFFF">Freeware License</text>
+<text x="240" y="151" font-size="28" fill="#D6F4FA">Proprietary freeware</text>
+<text x="240" y="183" font-size="28" fill="#D6F4FA">terms</text>
+</g><g clip-path="url(#decoration-zone)" fill="none" stroke-linecap="round">
+<path d="M22 205 Q130 211 240 206 T458 205" stroke="url(#rim)" stroke-width="4" opacity=".8" filter="url(#glow)"/>
+<path d="M22 205 Q130 211 240 206 T458 205" stroke="url(#rim)" stroke-width="1.5"/>
+<path d="M215 208h50" stroke="#00DF36" stroke-width="3"/>
+</g></svg>

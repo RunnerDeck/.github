@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="200" viewBox="0 0 480 200" role="img" aria-labelledby="t d">
+<title id="t">Contributing</title><desc id="d">Constructive feedback and collaboration</desc>
+<defs><linearGradient id="rim"><stop stop-color="#00DF36"/><stop offset=".4" stop-color="#00EAFC"/><stop offset=".72" stop-color="#11A1F2"/><stop offset="1" stop-color="#B247F7"/></linearGradient><linearGradient id="surface" x2="0%" y2="100%"><stop stop-color="#152338"/><stop offset="1" stop-color="#01060F"/></linearGradient><filter id="halo" x="-50%" y="-100%" width="200%" height="300%"><feGaussianBlur stdDeviation="3"/></filter><clipPath id="decoration-zone"><rect x="22" y="176" width="436" height="12"/></clipPath></defs>
+<rect x="10" y="10" width="460" height="180" rx="23" fill="none" stroke="url(#rim)" stroke-width="5" filter="url(#halo)"/>
+<rect x="10" y="10" width="460" height="180" rx="23" fill="url(#surface)" stroke="url(#rim)" stroke-width="2"/>
+<g transform="translate(202.95 0.25) scale(.65)"><rect x="20" y="18" width="74" height="74" rx="15" fill="#07111C" stroke="#B247F7" stroke-width="4" filter="url(#halo)"/><rect x="20" y="18" width="74" height="74" rx="15" fill="#07111C" stroke="#B247F7" stroke-width="2"/><g transform="translate(31 29)" fill="none" stroke="#B247F7" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 38v-9q0-9 12-9t12 9v9zM30 24q14-5 16 8v6H34M18 7a6 6 0 1 0 0 12 6 6 0 0 0 0-12M36 8a6 6 0 1 0 0 12"/></g></g>
+<g font-family="system-ui,Segoe UI,Arial,sans-serif" text-anchor="middle">
+<text x="240" y="95" font-size="32" font-weight="700" fill="#FFFFFF">Contributing</text>
+<text x="240" y="128" font-size="28" fill="#D6F4FA">Constructive feedback</text>
+<text x="240" y="160" font-size="28" fill="#D6F4FA">and collaboration</text>
+</g><g clip-path="url(#decoration-zone)" fill="none" stroke-linecap="round">
+<path d="M22 180 Q130 186 240 181 T458 180" stroke="url(#rim)" stroke-width="4" opacity=".8" filter="url(#halo)"/>
+<path d="M22 180 Q130 186 240 181 T458 180" stroke="url(#rim)" stroke-width="1.5"/>
+<path d="M215 183h50" stroke="#B247F7" stroke-width="3"/>
+</g></svg>
