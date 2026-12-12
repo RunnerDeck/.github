@@ -305,6 +305,11 @@
     "sha256": "4faab156961e72265a8cb9270fe7ba7034e7e8397f8d5de74b483c4be231623b"
   },
   {
+    "path": "headers/subtitle-panel.png",
+    "bytes": 304136,
+    "sha256": "d4293ffbe5afab328e3e0c97e3735201c2d567351fec6f87d5916d2f54919ed9"
+  },
+  {
     "path": "headers/subtitle.png",
     "bytes": 526831,
     "sha256": "c83c1b7ced6b746c6064f364cc6e73d312f1ad0ae1b96a1cd2a091bba045fa29"
