@@ -1,7 +1,7 @@
 <a name="runnerdeck"></a>
 <h1 align="center"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/d5f24db9a600f200e2e8d167c9657d47031f0006/profile/assets/neon-v1.8/banners/profile.png" alt="RunnerDeck — Developer Platform" width="100%" /></h1>
 
-<p align="center"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/d5f24db9a600f200e2e8d167c9657d47031f0006/profile/assets/neon-v1.8/headers/subtitle.png" alt="Desktop platform in development for GitHub Actions self-hosted runners on Windows and Linux" width="78%" /></p>
+<p align="center"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/b1cc4a3b1312a3dd7357e8806c723765ebfda3a9/profile/assets/neon-v1.8/headers/subtitle-panel.png" alt="Desktop platform in development for GitHub Actions self-hosted runners on Windows and Linux" width="78%" /></p>
 
 <a name="built-around-the-runner-lifecycle"></a>
 <h2 align="center"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/d5f24db9a600f200e2e8d167c9657d47031f0006/profile/assets/neon-v1.8/headers/platforms.svg" alt="Desktop targets" width="100%" /></h2>
@@ -17,7 +17,7 @@
 
 <p align="center"><a href="https://github.com/RunnerDeck/RunnerDeck/blob/main/docs/ROADMAP.md"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/d5f24db9a600f200e2e8d167c9657d47031f0006/profile/assets/neon-v1.8/cards/roadmap.svg" alt="Development roadmap — Planned milestones" width="44%" /></a> <a href="https://github.com/RunnerDeck/.github/issues/new/choose"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/d5f24db9a600f200e2e8d167c9657d47031f0006/profile/assets/neon-v1.8/cards/feedback.svg" alt="Feedback — Non-sensitive suggestions" width="44%" /></a></p>
 
-<p align="center"><a href="https://github.com/orgs/RunnerDeck/repositories">Repositories</a> · <a href="https://github.com/RunnerDeck/.github/blob/main/profile/BRANDING.md#original-neon-developer-platform-artwork">Original artwork</a> · <a href="../organization/README.md#product-direction-and-technical-reference">Technical reference</a></p>
+<p align="center"><a href="https://github.com/orgs/RunnerDeck/repositories">Repositories</a> · <a href="https://github.com/RunnerDeck/.github/blob/main/profile/BRANDING.md#original-neon-developer-platform-artwork">Original artwork</a> · <a href="https://github.com/RunnerDeck/.github/blob/b1cc4a3b1312a3dd7357e8806c723765ebfda3a9/organization/README.md#product-direction-and-technical-reference">Technical reference</a></p>
 
 ---
 
