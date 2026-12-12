@@ -1,6 +1,6 @@
 <h1 align="center"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/f70f985cc0e1ef38f2c58df9145a96f966234004/profile/assets/neon-v1.8/banners/handbook.png" alt="RunnerDeck — Organization Handbook" width="100%" /></h1>
 
-**Organization setup v1.0 — 2026-12-08** · Technical design system v1.0.0-draft
+**Public organization handbook** · [Publication history](SETUP-LOG.md)
 
 This handbook organizes public documentation for an independent proprietary freeware project in development. It does not announce a software release or grant rights beyond the [existing license](https://github.com/RunnerDeck/RunnerDeck/blob/main/LICENSE).
 
@@ -32,7 +32,7 @@ Use the [Organization Hub issue tracker](https://github.com/RunnerDeck/.github/i
 
 ## Product direction and technical reference
 
-The detailed public profile content is retained here behind the Organization Hub navigation. For current product information, see the [product documentation](https://github.com/RunnerDeck/RunnerDeck/tree/main/docs), [development roadmap](https://github.com/RunnerDeck/RunnerDeck/blob/main/docs/ROADMAP.md) and [technical direction](https://github.com/RunnerDeck/RunnerDeck/blob/main/docs/ARCHITECTURE.md).
+For current product information, see the [product documentation](https://github.com/RunnerDeck/RunnerDeck/tree/main/docs), [development roadmap](https://github.com/RunnerDeck/RunnerDeck/blob/main/docs/ROADMAP.md) and [technical direction](https://github.com/RunnerDeck/RunnerDeck/blob/main/docs/ARCHITECTURE.md).
 
 RunnerDeck is in development for individual developers, home labs and teams. Its intended desktop experience brings runner administration, workflow visibility, monitoring and diagnostics together. The artwork illustrates the product direction, not released features.
 
@@ -91,6 +91,6 @@ The roadmap is directional, not a release schedule. No dates or completion claim
 
 ---
 
-<p align="center"><sub>Independent project · Proprietary freeware · Design v1.8 · Limited acceptance · Visual review pending</sub></p>
+<p align="center"><sub>Independent project · Proprietary freeware · Neon v1.8 · Limited visual acceptance</sub></p>
 
 <p align="center"><sub>Keep credentials, API keys, private logs and infrastructure details out of public issues. <a href="https://github.com/RunnerDeck/.github/blob/main/SECURITY.md">Security guidance</a></sub></p>

@@ -2,31 +2,23 @@
 
 ## Unified Neon v1.8
 
-Use the [asset manifest](assets/neon-v1.8/manifest.json) for the candidate artwork. Pair 44% cards under a compact section header. Use a single 3:1 banner and meaningful link alternatives. Reserve cyan `#00EAFC` for emphasis, green `#00DF36` for accents, blue `#11A1F2` for edges, violet `#9243F5` for light trails and turquoise `#00CCA8` for dividers. Earlier palettes and review notes below document previous versions.
+Use the [asset manifest](assets/neon-v1.8/manifest.json) for the published artwork. Pair 44% cards under a compact section header. Use a single 3:1 banner and meaningful link alternatives. Reserve cyan `#00EAFC` for emphasis, green `#00DF36` for accents, blue `#11A1F2` for edges, violet `#9243F5` for light trails and turquoise `#00CCA8` for dividers. Earlier palettes and review notes below document previous versions.
 
-[Organization Hub](../README.md) · [Organization handbook](../organization/README.md) · [Brand system](../profile/BRANDING.md)
+[Organization Hub](../README.md) · [Organization handbook](../organization/README.md) · [Design system](../design-system/)
 
 **Scope:** public GitHub presentation and documentation. This is a branding version, not an application release.
 
 ## Visual identity
 
-| Token | Color and Usage |
-| --- | --- |
-| Obsidian | **Color:** `#080D16` · **Usage:** Artwork backgrounds |
-| Surface | **Color:** `#152338` · **Usage:** Panels and secondary surfaces |
-| Neon Blue | **Color:** `#18A9FF` · **Usage:** Primary accents and highlights |
-| Mint | **Color:** `#31E6A1` · **Usage:** Secondary accents and highlights |
-| Text | **Color:** `#F0F6FC` · **Usage:** Foreground on dark artwork |
-
-The palette is a direction for future visual assets, not a claim that existing artwork uses these exact values. Keep the existing logo and neon artwork intact. Use saturated layered neon glow on artwork, controlled luminous edges on controls, generous spacing and high-contrast typography; never rely on color alone for meaning. GitHub controls the page theme and typography.
+The [organization profile](https://github.com/RunnerDeck) is the project home. Host public documentation, artwork, feedback and future release information in the RunnerDeck GitHub organization. Keep page links current and pin shared images to verified commits.
 
 ## Approved existing artwork
 
 | Asset | Purpose |
 | --- | --- |
-| [Neon Developer Platform](assets/RunnerDeck%20Neon%20Developer%20Platform.png) | Original profile illustration; retained in an expandable product-vision section in the R2 preview |
-| [RunnerDeck banner](assets/runnerdeck-banner.png) | Preserved prior header, v1.7 public project header and compact R2 profile hero |
-| [Original Organization Hub WebP](assets/neon-v1.7/org03/organization-hub-original.webp) | Verified Organization Hub branch hero |
+| [Neon Developer Platform](assets/RunnerDeck%20Neon%20Developer%20Platform.png) | Original profile illustration, preserved below |
+| [RunnerDeck banner](assets/runnerdeck-banner.png) | Historical v1.7 header |
+| [Original Organization Hub WebP](assets/neon-v1.7/org03/organization-hub-original.webp) | Original reference for the current banner family |
 
 Use descriptive alternative text and responsive image widths. Keep essential information and navigation available as real text, not only inside images. Preserve original image files when introducing new variants.
 
@@ -42,7 +34,7 @@ Use descriptive alternative text and responsive image widths. Keep essential inf
 
 ## Page hierarchy
 
-1. Existing banner or hero, followed by a readable title and project descriptor.
+1. One banner with a descriptive heading and meaningful alternative text.
 2. Consistent navigation: [Organization](https://github.com/RunnerDeck), [Project](https://github.com/RunnerDeck/RunnerDeck), [Organization Hub](https://github.com/RunnerDeck/.github), [Repositories](https://github.com/orgs/RunnerDeck/repositories).
 3. Content organized by purpose; detailed roadmaps and technical notes below the introduction.
 4. Official GitHub Status and documentation links where relevant, independent-project disclaimer and public-security guidance.
@@ -53,7 +45,34 @@ The previous public presentation is preserved in the `backup/branding-v1.5` bran
 
 ## Technical design system
 
-See [RunnerDeck Design System v1.0.0-draft](../design-system/) for the portrait-derived 22 named color tokens, proposed component styles, source provenance and validation. This is a separate technical specification; the five-color direction above is historical conceptual guidance, not a measured palette. The v1.7 candidate is not yet published; visual acceptance and publication authorization remain pending.
+See [RunnerDeck Design System v1.0.0-draft](../design-system/) for the portrait-derived 22 named color tokens, proposed component styles, source provenance and validation. The technical specification and the public artwork have independent version numbers.
+
+## Original Neon Developer Platform artwork
+
+<p align="center">
+  <a href="https://github.com/RunnerDeck/RunnerDeck">
+    <img src="https://raw.githubusercontent.com/RunnerDeck/.github/f9ad489ace9b84869a63cb2ddf424d6e9aa38442/profile/assets/RunnerDeck%20Neon%20Developer%20Platform.png" alt="RunnerDeck — independent self-hosted GitHub Actions runner management platform in development. Planned areas: runner management, diagnostics and monitoring, AI diagnostics, security and credentials, settings and configuration, and notifications." width="100%" />
+  </a>
+</p>
+
+[View the original illustration](https://github.com/RunnerDeck/.github/blob/main/profile/assets/RunnerDeck%20Neon%20Developer%20Platform.png). The illustration presents intended capabilities, not released features.
+
+<details>
+<summary>Historical design notes through v1.7</summary>
+
+These notes describe earlier versions. Their publication and review states refer to their original checkpoints.
+
+## Early palette
+
+| Token | Color and Usage |
+| --- | --- |
+| Obsidian | **Color:** `#080D16` · **Usage:** Artwork backgrounds |
+| Surface | **Color:** `#152338` · **Usage:** Panels and secondary surfaces |
+| Neon Blue | **Color:** `#18A9FF` · **Usage:** Primary accents and highlights |
+| Mint | **Color:** `#31E6A1` · **Usage:** Secondary accents and highlights |
+| Text | **Color:** `#F0F6FC` · **Usage:** Foreground on dark artwork |
+
+The palette is a direction for future visual assets, not a claim that existing artwork uses these exact values. Keep the existing logo and neon artwork intact. Use saturated layered neon glow on artwork, controlled luminous edges on controls, generous spacing and high-contrast typography; never rely on color alone for meaning. GitHub controls the page theme and typography.
 
 ## Neon Evolution — ORG-02
 
@@ -75,18 +94,10 @@ Branding v1.7 RC1 is a candidate for public presentation only; public branding r
 
 The ORG-04 description above is historical. The compact organization profile preview uses the existing wide RunnerDeck banner; the full original Neon Developer Platform illustration and its descriptive alternative are retained under an expandable product-vision section. The Organization Hub and handbook retain the exact original WebP. Use consistent section order: semantic text heading, existing neon section strip, equal-size navigation cards, then readable documentation. Keep meaningful text headings, accessible alternatives, native Markdown tables and status qualifiers. Do not remove semantic headings merely because artwork also contains text. GitHub controls actual typography, responsive behavior and table sizing; the final visual gates remain open.
 
-## Original Neon Developer Platform artwork
-
-<p align="center">
-  <a href="https://github.com/RunnerDeck/RunnerDeck">
-    <img src="https://raw.githubusercontent.com/RunnerDeck/.github/f9ad489ace9b84869a63cb2ddf424d6e9aa38442/profile/assets/RunnerDeck%20Neon%20Developer%20Platform.png" alt="RunnerDeck — independent self-hosted GitHub Actions runner management platform in development. Planned areas: runner management, diagnostics and monitoring, AI diagnostics, security and credentials, settings and configuration, and notifications." width="100%" />
-  </a>
-</p>
-
-[View the original illustration](https://github.com/RunnerDeck/.github/blob/main/profile/assets/RunnerDeck%20Neon%20Developer%20Platform.png). The illustration presents intended capabilities, not released features.
+</details>
 
 ---
 
-<p align="center"><sub>Independent project · Proprietary freeware · Design v1.8 · Limited acceptance · Visual review pending</sub></p>
+<p align="center"><sub>Independent project · Proprietary freeware · Neon v1.8 · Limited visual acceptance</sub></p>
 
 <p align="center"><sub>Keep credentials, API keys, private logs and infrastructure details out of public issues. <a href="https://github.com/RunnerDeck/.github/blob/main/SECURITY.md">Security guidance</a></sub></p>

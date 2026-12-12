@@ -17,10 +17,10 @@
 
 <p align="center"><a href="https://github.com/RunnerDeck/RunnerDeck/blob/main/docs/ROADMAP.md"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/d5f24db9a600f200e2e8d167c9657d47031f0006/profile/assets/neon-v1.8/cards/roadmap.svg" alt="Development roadmap — Planned milestones" width="44%" /></a> <a href="https://github.com/RunnerDeck/.github/issues/new/choose"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/d5f24db9a600f200e2e8d167c9657d47031f0006/profile/assets/neon-v1.8/cards/feedback.svg" alt="Feedback — Non-sensitive suggestions" width="44%" /></a></p>
 
-<p align="center"><a href="https://github.com/orgs/RunnerDeck/repositories">Repositories</a> · <a href="https://github.com/RunnerDeck/.github/blob/main/profile/BRANDING.md#original-neon-developer-platform-artwork">Original artwork</a> · <a href="https://github.com/RunnerDeck/.github/blob/b1cc4a3b1312a3dd7357e8806c723765ebfda3a9/organization/README.md#product-direction-and-technical-reference">Technical reference</a></p>
+<p align="center"><a href="https://github.com/orgs/RunnerDeck/repositories">Repositories</a> · <a href="https://github.com/RunnerDeck/.github/blob/main/profile/BRANDING.md#original-neon-developer-platform-artwork">Original artwork</a> · <a href="https://github.com/RunnerDeck/.github/blob/main/organization/README.md#product-direction-and-technical-reference">Technical reference</a></p>
 
 ---
 
-<p align="center"><sub>Independent project · Proprietary freeware · Design v1.8 · Limited acceptance · Visual review pending</sub></p>
+<p align="center"><sub>Independent project · Proprietary freeware · Neon v1.8 · Limited visual acceptance</sub></p>
 
 <p align="center"><sub>Keep credentials, API keys, private logs and infrastructure details out of public issues. <a href="https://github.com/RunnerDeck/.github/blob/main/SECURITY.md">Security guidance</a></sub></p>

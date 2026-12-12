@@ -1,3 +1,11 @@
+# Design system handover
+
+Use the [current design system](../README.md) and [publication history](../../organization/SETUP-LOG.md) for the live presentation. Neon v1.8 is published. The component specification remains at 1.0.0-draft. Formal visual acceptance is still open.
+
+## Historical checkpoints
+
+The versions, tasks and verdicts below describe prior work.
+
 # Continue RunnerDeck
 
 Current technical version: 1.0.0-draft. Public branding: v1.6.
