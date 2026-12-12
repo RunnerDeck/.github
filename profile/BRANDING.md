@@ -1,25 +1,30 @@
-# RunnerDeck — Brand system v1.6
+# RunnerDeck — Brand system v1.7
+
+<p align="center"><img src="assets/neon-v1.7/final02/headers/branding.svg" alt="Brand system — Visual identity and editorial standards" width="480" /></p>
+
+[Organization Hub](../README.md) · [Organization handbook](../organization/README.md) · [Brand system](../profile/BRANDING.md)
 
 **Scope:** public GitHub presentation and documentation. This is a branding version, not an application release.
 
 ## Visual identity
 
-| Token | Color | Usage |
-| --- | --- | --- |
-| Obsidian | `#080D16` | Artwork backgrounds |
-| Surface | `#152338` | Panels and secondary surfaces |
-| Neon Blue | `#18A9FF` | Primary accents and highlights |
-| Mint | `#31E6A1` | Secondary accents and highlights |
-| Text | `#F0F6FC` | Foreground on dark artwork |
+| Token | Color and Usage |
+| --- | --- |
+| Obsidian | **Color:** `#080D16` · **Usage:** Artwork backgrounds |
+| Surface | **Color:** `#152338` · **Usage:** Panels and secondary surfaces |
+| Neon Blue | **Color:** `#18A9FF` · **Usage:** Primary accents and highlights |
+| Mint | **Color:** `#31E6A1` · **Usage:** Secondary accents and highlights |
+| Text | **Color:** `#F0F6FC` · **Usage:** Foreground on dark artwork |
 
-The palette is a direction for future visual assets, not a claim that existing artwork uses these exact values. Keep the existing logo and neon artwork intact. Use restrained glow, generous spacing and high-contrast typography; never rely on color alone for meaning. GitHub controls the page theme and typography.
+The palette is a direction for future visual assets, not a claim that existing artwork uses these exact values. Keep the existing logo and neon artwork intact. Use saturated layered neon glow on artwork, controlled luminous edges on controls, generous spacing and high-contrast typography; never rely on color alone for meaning. GitHub controls the page theme and typography.
 
 ## Approved existing artwork
 
 | Asset | Purpose |
 | --- | --- |
-| [Neon Developer Platform](assets/RunnerDeck%20Neon%20Developer%20Platform.png) | Organization landing-page hero; illustrative product direction |
-| [RunnerDeck banner](assets/runnerdeck-banner.png) | Shared header for the Organization Hub and public project |
+| [Neon Developer Platform](assets/RunnerDeck%20Neon%20Developer%20Platform.png) | Original profile illustration; retained in an expandable product-vision section in the R2 preview |
+| [RunnerDeck banner](assets/runnerdeck-banner.png) | Preserved prior header, current public project header and compact R2 profile hero |
+| [Original Organization Hub WebP](assets/neon-v1.7/org03/organization-hub-original.webp) | Verified Organization Hub branch hero |
 
 Use descriptive alternative text and responsive image widths. Keep essential information and navigation available as real text, not only inside images. Preserve original image files when introducing new variants.
 
@@ -46,4 +51,24 @@ The previous public presentation is preserved in the `backup/branding-v1.5` bran
 
 ## Technical design system
 
-See [RunnerDeck Design System v1.0.0-draft](../design-system/) for the portrait-derived 22 named color tokens, proposed component styles, source provenance and validation. This is a separate technical specification; the five-color direction above is historical conceptual guidance, not a measured palette. Existing public branding remains v1.6.
+See [RunnerDeck Design System v1.0.0-draft](../design-system/) for the portrait-derived 22 named color tokens, proposed component styles, source provenance and validation. This is a separate technical specification; the five-color direction above is historical conceptual guidance, not a measured palette. The v1.7 candidate is not yet published; visual acceptance and publication authorization remain pending.
+
+## Neon Evolution — ORG-02
+
+Use the owner-provided Organization Hub WebP dated 2026-12-09 as visual reference: dark navy stage, saturated green/cyan/blue/violet/magenta luminous trails, dimensional server and monitor illustrations, white/cyan italic wordmark, rounded luminous frames and separate disclaimer bar. Preserve the wordmark and original files. The exact owner WebP is verified and active in the Organization Hub branch preview; the prior PNG is preserved, without asserting equivalence. New [SVG headers and badges](assets/neon-v1.7/) are separate style derivatives, not logo replacements. Essential navigation, status and headings remain real text. Use existing 22 design tokens; the five-color table above is historical conceptual guidance.
+
+## ORG-03 artwork extension
+
+Four new [neon navigation cards](assets/neon-v1.7/org03/) use the owner reference's dark surfaces, luminous multicolor rims, curved light trails and outlined icons. They complement the existing artwork without replacing it. The exact owner WebP is now the Organization Hub branch hero after verified binary transfer. Card links supplement the existing text navigation.
+
+## ORG-04 organization presentation
+
+The existing portrait remains the public profile hero; the verified original WebP remains the Organization Hub and handbook hero. [Eight supplementary neon navigation cards](assets/neon-v1.7/org04/) share the original artwork's dark surfaces, saturated luminous rims, curved light trails and icon framing. They are illustrative static graphics, not telemetry. Text links and development-status labels remain available. Internal documentation links are relative to the branch; public product and issue destinations remain canonical. No replacement of logos or artwork.
+
+## ORG-06 RC1 review conventions
+
+Branding v1.7 RC1 is a candidate for public presentation only; public branding remains v1.6 until an authorized merge. Technical Design System remains 1.0.0-draft and the desktop application remains in development. Candidate cross-repository navigation uses the companion branding branch for preview destinations; canonical public identity, security, license and feedback routes remain available. Normalize RC1-specific destinations and labels to public main routes only in a separately authorized publication preparation step. Preserve all original artwork, fixed product artwork pins, accessible image alternatives and independent-project disclaimers. Visual acceptance is pending.
+
+## ORG-07 R2 layout refinement
+
+The ORG-04 description above is historical. The compact organization profile preview uses the existing wide RunnerDeck banner; the full original Neon Developer Platform illustration and its descriptive alternative are retained under an expandable product-vision section. The Organization Hub and handbook retain the exact original WebP. Use consistent section order: semantic text heading, existing neon section strip, equal-size navigation cards, then readable documentation. Keep meaningful text headings, accessible alternatives, native Markdown tables and status qualifiers. Do not remove semantic headings merely because artwork also contains text. GitHub controls actual typography, responsive behavior and table sizing; the final visual gates remain open.
