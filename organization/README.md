@@ -11,17 +11,13 @@ This handbook organizes public documentation for an independent proprietary free
 <p align="center"><img src="../profile/assets/neon-v1.7/organization-resources.svg" alt="Organization resources" width="100%" /></p>
 
 <p align="center">
-  <a href="../README.md"><img src="../profile/assets/neon-v1.7/pub03-r1/cards/hub.svg" alt="Organization Hub — Governance and community" width="480" /></a>
-</p>
-<p align="center">
-  <a href="../design-system/"><img src="../profile/assets/neon-v1.7/final02/cards/design.svg" alt="Design System — Neon tokens and components" width="480" /></a>
+  <a href="../README.md"><img src="../profile/assets/neon-v1.7/org07/cards/hub.svg" alt="Organization Hub — Governance and community" width="44%" /></a>
+  <a href="../design-system/"><img src="../profile/assets/neon-v1.7/org07/cards/design.svg" alt="Design System — Neon tokens and components" width="44%" /></a>
 </p>
 
 <p align="center">
-  <a href="DEVELOPMENT-PROCESS.md"><img src="../profile/assets/neon-v1.7/final02/cards/roadmap.svg" alt="Development roadmap — Planned milestones" width="480" /></a>
-</p>
-<p align="center">
-  <a href="https://github.com/RunnerDeck/.github/issues/new/choose"><img src="../profile/assets/neon-v1.7/pub03-r1/cards/feedback.svg" alt="Feedback — Non-sensitive suggestions" width="480" /></a>
+  <a href="DEVELOPMENT-PROCESS.md"><img src="../profile/assets/neon-v1.7/org07/cards/roadmap.svg" alt="Development roadmap — Planned milestones" width="44%" /></a>
+  <a href="https://github.com/RunnerDeck/.github/issues/new/choose"><img src="../profile/assets/neon-v1.7/org07/cards/feedback.svg" alt="Feedback — Non-sensitive suggestions" width="44%" /></a>
 </p>
 
 | Repository | Responsibility |

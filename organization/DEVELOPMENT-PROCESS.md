@@ -1,6 +1,6 @@
 # Development process
 
-<p align="center"><img src="../profile/assets/neon-v1.7/final02/headers/process.svg" alt="Development process — Scope, validation and review" width="480" /></p>
+<p align="center"><img src="../profile/assets/neon-v1.7/org07/headers/process.svg" alt="Development process — Scope, validation and review" width="100%" /></p>
 
 [Organization Hub](../README.md) · [Organization handbook](../organization/README.md) · [Brand system](../profile/BRANDING.md)
 

@@ -1,6 +1,6 @@
 # RunnerDeck Design System
 
-<p align="center"><img src="../profile/assets/neon-v1.7/final02/headers/design.svg" alt="Technical Design System — Shared tokens, components and validation" width="480" /></p>
+<p align="center"><img src="../profile/assets/neon-v1.7/org07/headers/design.svg" alt="Technical Design System — Shared tokens, components and validation" width="100%" /></p>
 
 [Organization Hub](../README.md) · [Organization handbook](../organization/README.md) · [Brand system](../profile/BRANDING.md)
 

@@ -29,10 +29,8 @@
 <p align="center"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/f9ad489ace9b84869a63cb2ddf424d6e9aa38442/profile/assets/neon-v1.7/runner-lifecycle.svg" alt="Runner lifecycle" width="100%" /></p>
 
 <p align="center">
-  <a href="https://github.com/RunnerDeck/RunnerDeck#platform-editions"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/f9ad489ace9b84869a63cb2ddf424d6e9aa38442/profile/assets/neon-v1.7/final02/cards/windows.svg" alt="Windows — Desktop target in development" width="480" /></a>
-</p>
-<p align="center">
-  <a href="https://github.com/RunnerDeck/RunnerDeck#platform-editions"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/f9ad489ace9b84869a63cb2ddf424d6e9aa38442/profile/assets/neon-v1.7/final02/cards/linux.svg" alt="Linux — Desktop target in development" width="480" /></a>
+  <a href="https://github.com/RunnerDeck/RunnerDeck#platform-editions"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/f9ad489ace9b84869a63cb2ddf424d6e9aa38442/profile/assets/neon-v1.7/org07/cards/windows.svg" alt="Windows — Desktop target in development" width="44%" /></a>
+  <a href="https://github.com/RunnerDeck/RunnerDeck#platform-editions"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/f9ad489ace9b84869a63cb2ddf424d6e9aa38442/profile/assets/neon-v1.7/org07/cards/linux.svg" alt="Linux — Desktop target in development" width="44%" /></a>
 </p>
 
 RunnerDeck is in development for individual developers, home labs and teams. Its intended desktop experience brings runner administration, workflow visibility, monitoring and diagnostics together. The artwork illustrates the product direction, not released features.
@@ -52,24 +50,18 @@ Windows and Linux desktop foundations are the current focus. AI-assisted diagnos
 <p align="center"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/f9ad489ace9b84869a63cb2ddf424d6e9aa38442/profile/assets/neon-v1.7/explore.svg" alt="Explore RunnerDeck" width="100%" /></p>
 
 <p align="center">
-  <a href="https://github.com/RunnerDeck/RunnerDeck"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/f9ad489ace9b84869a63cb2ddf424d6e9aa38442/profile/assets/neon-v1.7/final02/cards/product.svg" alt="RunnerDeck Desktop — Product vision and editions" width="480" /></a>
-</p>
-<p align="center">
-  <a href="https://github.com/RunnerDeck/.github"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/f9ad489ace9b84869a63cb2ddf424d6e9aa38442/profile/assets/neon-v1.7/pub03-r1/cards/hub.svg" alt="Organization Hub — Governance and community" width="480" /></a>
+  <a href="https://github.com/RunnerDeck/RunnerDeck"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/f9ad489ace9b84869a63cb2ddf424d6e9aa38442/profile/assets/neon-v1.7/org07/cards/product.svg" alt="RunnerDeck Desktop — Product vision and editions" width="44%" /></a>
+  <a href="https://github.com/RunnerDeck/.github"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/f9ad489ace9b84869a63cb2ddf424d6e9aa38442/profile/assets/neon-v1.7/org07/cards/hub.svg" alt="Organization Hub — Governance and community" width="44%" /></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/RunnerDeck/.github/tree/main/design-system"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/f9ad489ace9b84869a63cb2ddf424d6e9aa38442/profile/assets/neon-v1.7/final02/cards/design.svg" alt="Design System — Neon tokens and components" width="480" /></a>
-</p>
-<p align="center">
-  <a href="https://github.com/RunnerDeck/RunnerDeck/tree/main/docs"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/f9ad489ace9b84869a63cb2ddf424d6e9aa38442/profile/assets/neon-v1.7/final02/cards/docs.svg" alt="Documentation — Product guides and direction" width="480" /></a>
+  <a href="https://github.com/RunnerDeck/.github/tree/main/design-system"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/f9ad489ace9b84869a63cb2ddf424d6e9aa38442/profile/assets/neon-v1.7/org07/cards/design.svg" alt="Design System — Neon tokens and components" width="44%" /></a>
+  <a href="https://github.com/RunnerDeck/RunnerDeck/tree/main/docs"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/f9ad489ace9b84869a63cb2ddf424d6e9aa38442/profile/assets/neon-v1.7/org07/cards/docs.svg" alt="Documentation — Product guides and direction" width="44%" /></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/RunnerDeck/RunnerDeck/blob/main/docs/ROADMAP.md"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/f9ad489ace9b84869a63cb2ddf424d6e9aa38442/profile/assets/neon-v1.7/final02/cards/roadmap.svg" alt="Development roadmap — Planned milestones" width="480" /></a>
-</p>
-<p align="center">
-  <a href="https://github.com/RunnerDeck/.github/issues/new/choose"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/f9ad489ace9b84869a63cb2ddf424d6e9aa38442/profile/assets/neon-v1.7/pub03-r1/cards/feedback.svg" alt="Feedback — Non-sensitive suggestions" width="480" /></a>
+  <a href="https://github.com/RunnerDeck/RunnerDeck/blob/main/docs/ROADMAP.md"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/f9ad489ace9b84869a63cb2ddf424d6e9aa38442/profile/assets/neon-v1.7/org07/cards/roadmap.svg" alt="Development roadmap — Planned milestones" width="44%" /></a>
+  <a href="https://github.com/RunnerDeck/.github/issues/new/choose"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/f9ad489ace9b84869a63cb2ddf424d6e9aa38442/profile/assets/neon-v1.7/org07/cards/feedback.svg" alt="Feedback — Non-sensitive suggestions" width="44%" /></a>
 </p>
 
 | Resource | Purpose |

@@ -1,6 +1,6 @@
 # RunnerDeck brand guidelines
 
-<p align="center"><img src="../../profile/assets/neon-v1.7/final02/headers/guidelines.svg" alt="Brand guidelines — Neon identity and accessible presentation" width="480" /></p>
+<p align="center"><img src="../../profile/assets/neon-v1.7/org07/headers/guidelines.svg" alt="Brand guidelines — Neon identity and accessible presentation" width="100%" /></p>
 
 [Organization Hub](../../README.md) · [Organization handbook](../../organization/README.md) · [Brand system](../../profile/BRANDING.md)
 

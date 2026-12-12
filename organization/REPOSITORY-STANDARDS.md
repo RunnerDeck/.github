@@ -1,6 +1,6 @@
 # Repository standards
 
-<p align="center"><img src="../profile/assets/neon-v1.7/final02/headers/standards.svg" alt="Repository standards — Documentation and quality practices" width="480" /></p>
+<p align="center"><img src="../profile/assets/neon-v1.7/org07/headers/standards.svg" alt="Repository standards — Documentation and quality practices" width="100%" /></p>
 
 [Organization Hub](../README.md) · [Organization handbook](../organization/README.md) · [Brand system](../profile/BRANDING.md)
 
