@@ -1,12 +1,9 @@
-# RunnerDeck Design System
-
-<p align="center"><img src="../profile/assets/neon-v1.7/org07/headers/design.svg" alt="Technical Design System — Shared tokens, components and validation" width="100%" /></p>
+<h1 align="center"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/d5f24db9a600f200e2e8d167c9657d47031f0006/profile/assets/neon-v1.8/banners/design.png" alt="RunnerDeck — Design System" width="100%" /></h1>
 
 [Organization Hub](../README.md) · [Organization handbook](../organization/README.md) · [Brand system](../profile/BRANDING.md)
 
 **Version 1.0.0-draft** — shared technical foundation for RunnerDeck branding v1.7. Visual acceptance and publication pending. This is not an application release.
 
-![RunnerDeck Organization Hub](../profile/assets/neon-v1.7/org03/organization-hub-original.webp)
 
 | Resource | Purpose |
 | --- | --- |
@@ -23,8 +20,13 @@
 
 Keep this directory and the existing profile assets together. Import `components/runnerdeck.css` to use the standalone preview styling; scope or adapt it when embedding in an application. No build, external fonts or network dependencies. Native desktop implementation (C++/wxWidgets) remains separate.
 
-Independent project. Not an official GitHub product.
 
 ## ORG-02 branch preview
 
 The standalone template activates the optional `rd-neon` class: layered neon edges, gradient separators, dark dimensional surfaces and matching section artwork. Existing 22 tokens remain unchanged. GitHub Markdown uses separate static SVG graphics, not injected CSS. [Visual assets](../profile/assets/neon-v1.7/).
+
+---
+
+<p align="center"><sub>Independent project · Proprietary freeware · Design v1.8 · Limited acceptance · Visual review pending</sub></p>
+
+<p align="center"><sub>Keep credentials, API keys, private logs and infrastructure details out of public issues. <a href="https://github.com/RunnerDeck/.github/blob/main/SECURITY.md">Security guidance</a></sub></p>
