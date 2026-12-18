@@ -45,8 +45,8 @@ Visit the [official GitHub Status page](https://www.githubstatus.com/) for curre
 
 | Layer | Technology / target |
 | --- | --- |
-| Desktop application | C++ and wxWidgets |
-| Build system | CMake |
+| Desktop application | Rust and Slint |
+| Build system | Cargo |
 | Windows toolchain | MSVC |
 | Linux toolchain | GCC |
 | CI/CD | GitHub Actions with self-hosted runners |
