@@ -20,7 +20,7 @@ The public GitHub pages use static banners, badges and cards. The standalone com
 | [Continuation log](docs/CONTINUE.md) | Current state and next steps |
 | [Changelog](CHANGELOG.md) | Version history |
 
-Keep this directory and the existing profile assets together. Import `components/runnerdeck.css` to use the standalone preview styling; scope or adapt it when embedding in an application. No build, external fonts or network dependencies. Native desktop implementation (C++/wxWidgets) remains separate.
+Keep this directory and the existing profile assets together. Import `components/runnerdeck.css` to use the standalone preview styling; scope or adapt it when embedding in an application. No build, external fonts or network dependencies. Native desktop implementation (Rust and Slint) remains separate.
 
 
 ## Historical ORG-02 preview
