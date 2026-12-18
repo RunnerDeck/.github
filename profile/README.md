@@ -3,6 +3,8 @@
 
 <p align="center"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/b1cc4a3b1312a3dd7357e8806c723765ebfda3a9/profile/assets/neon-v1.8/headers/subtitle-panel.png" alt="Desktop platform in development for GitHub Actions self-hosted runners on Windows and Linux" width="78%" /></p>
 
+<p align="center">The Rust desktop app is in development for Windows and Linux. Follow the <a href="https://github.com/RunnerDeck/RunnerDeck">product repository</a> for current information and future releases.</p>
+
 <a name="built-around-the-runner-lifecycle"></a>
 <h2 align="center"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/d5f24db9a600f200e2e8d167c9657d47031f0006/profile/assets/neon-v1.8/headers/platforms.svg" alt="Desktop targets" width="100%" /></h2>
 
