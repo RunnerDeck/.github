@@ -44,7 +44,7 @@ RunnerDeck is in development for individual developers, home labs and teams. Its
 | Security & credentials | Protect access and keep optional integrations user-controlled |
 | Settings & notifications | Configure preferences and actionable alerts |
 
-Windows and Linux desktop foundations are the current focus. AI-assisted diagnostics are planned; broader Server and Hybrid concepts remain experimental and paused.
+The Rust desktop foundation for Windows and Linux is the current focus. AI-assisted diagnostics are planned; broader Server and Hybrid concepts remain experimental and paused.
 
 ### Development focus
 
@@ -67,10 +67,10 @@ Visit the [official GitHub Status page](https://www.githubstatus.com/) for curre
 
 | Layer | Technology / target |
 | --- | --- |
-| Desktop application | C++ and wxWidgets |
-| Build system | CMake |
-| Windows toolchain | MSVC |
-| Linux toolchain | GCC |
+| Desktop application | Rust; Slint is being evaluated for the user interface |
+| Build system | Cargo |
+| Windows toolchain | Rust Windows x64 target with the MSVC linker |
+| Linux toolchain | Rust Linux x64; system dependencies and desktop compatibility verified separately |
 | CI/CD | GitHub Actions with self-hosted runners |
 
 These technology targets remain subject to dependency verification, implementation and testing.
