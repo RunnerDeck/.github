@@ -1,6 +1,6 @@
 # Support and feedback
 
-<p align="center"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/f70f985cc0e1ef38f2c58df9145a96f966234004/profile/assets/neon-v1.8/banners/support.png" alt="Support and feedback — Product guidance and official resources" width="100%" /></p>
+<p align="center"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/d5035549fae221bb6cc36149da6234bf5ec3ede4c20aa93830c0ad13b708b29f/profile/assets/neon-v1.8/banners/support.png" alt="Support and feedback — Product guidance and official resources" width="100%" /></p>
 
 RunnerDeck is in development; no downloadable production build is asserted.
 
@@ -14,8 +14,8 @@ Include platform, relevant version if available, expected behavior and observed 
 ---
 
 <p align="center">
-  <a href="https://github.com/RunnerDeck/.github/blob/main/README.md"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/f70f985cc0e1ef38f2c58df9145a96f966234004/profile/assets/neon-v1.8/cards/hub.svg" alt="Organization Hub — Governance and community" width="44%" /></a>
-  <a href="https://github.com/RunnerDeck/.github/issues/new/choose"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/f70f985cc0e1ef38f2c58df9145a96f966234004/profile/assets/neon-v1.8/cards/feedback.svg" alt="Feedback — Non-sensitive suggestions" width="44%" /></a>
+  <a href="https://github.com/RunnerDeck/.github/blob/main/README.md"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/d5035549fae221bb6cc36149da6234bf5ec3ede4c20aa93830c0ad13b708b29f/profile/assets/neon-v1.8/cards/hub.svg" alt="Organization Hub — Governance and community" width="44%" /></a>
+  <a href="https://github.com/RunnerDeck/.github/issues/new/choose"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/d5035549fae221bb6cc36149da6234bf5ec3ede4c20aa93830c0ad13b708b29f/profile/assets/neon-v1.8/cards/feedback.svg" alt="Feedback — Non-sensitive suggestions" width="44%" /></a>
 </p>
 
 [Organization Hub](https://github.com/RunnerDeck/.github/blob/main/README.md) · [Organization handbook](https://github.com/RunnerDeck/.github/blob/main/organization/README.md) · [Brand system](https://github.com/RunnerDeck/.github/blob/main/profile/BRANDING.md)

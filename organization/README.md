@@ -1,15 +1,15 @@
-<h1 align="center"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/f70f985cc0e1ef38f2c58df9145a96f966234004/profile/assets/neon-v1.8/banners/handbook.png" alt="RunnerDeck — Organization Handbook" width="100%" /></h1>
+<h1 align="center"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/d5035549fae221bb6cc36149da6234bf5ec3ede4c20aa93830c0ad13b708b29f/profile/assets/neon-v1.8/banners/handbook.png" alt="RunnerDeck — Organization Handbook" width="100%" /></h1>
 
 **Public organization handbook** · [Publication history](SETUP-LOG.md)
 
 This handbook organizes public documentation for an independent proprietary freeware project in development. It does not announce a software release or grant rights beyond the [existing license](https://github.com/RunnerDeck/RunnerDeck/blob/main/LICENSE).
 
 <a name="organization-resources"></a>
-<h2 align="center"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/d5f24db9a600f200e2e8d167c9657d47031f0006/profile/assets/neon-v1.8/headers/resources.svg" alt="Project resources" width="100%" /></h2>
+<h2 align="center"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/01ab48fd5d77847424e4e5bca77d20bf5468e88b8a607e3c2d6f2848ca4e87df/profile/assets/neon-v1.8/headers/resources.svg" alt="Project resources" width="100%" /></h2>
 
-<p align="center"><a href="../README.md"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/d5f24db9a600f200e2e8d167c9657d47031f0006/profile/assets/neon-v1.8/cards/hub.svg" alt="Organization Hub — Governance and community" width="44%" /></a> <a href="../design-system/"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/d5f24db9a600f200e2e8d167c9657d47031f0006/profile/assets/neon-v1.8/cards/design.svg" alt="Design System — Neon tokens and components" width="44%" /></a></p>
+<p align="center"><a href="../README.md"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/01ab48fd5d77847424e4e5bca77d20bf5468e88b8a607e3c2d6f2848ca4e87df/profile/assets/neon-v1.8/cards/hub.svg" alt="Organization Hub — Governance and community" width="44%" /></a> <a href="../design-system/"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/01ab48fd5d77847424e4e5bca77d20bf5468e88b8a607e3c2d6f2848ca4e87df/profile/assets/neon-v1.8/cards/design.svg" alt="Design System — Neon tokens and components" width="44%" /></a></p>
 
-<p align="center"><a href="DEVELOPMENT-PROCESS.md"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/d5f24db9a600f200e2e8d167c9657d47031f0006/profile/assets/neon-v1.8/cards/process.svg" alt="Development Process — From issue to review" width="44%" /></a> <a href="https://github.com/RunnerDeck/.github/issues/new/choose"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/d5f24db9a600f200e2e8d167c9657d47031f0006/profile/assets/neon-v1.8/cards/feedback.svg" alt="Feedback — Non-sensitive suggestions" width="44%" /></a></p>
+<p align="center"><a href="DEVELOPMENT-PROCESS.md"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/01ab48fd5d77847424e4e5bca77d20bf5468e88b8a607e3c2d6f2848ca4e87df/profile/assets/neon-v1.8/cards/process.svg" alt="Development Process — From issue to review" width="44%" /></a> <a href="https://github.com/RunnerDeck/.github/issues/new/choose"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/01ab48fd5d77847424e4e5bca77d20bf5468e88b8a607e3c2d6f2848ca4e87df/profile/assets/neon-v1.8/cards/feedback.svg" alt="Feedback — Non-sensitive suggestions" width="44%" /></a></p>
 
 | Repository | Responsibility |
 | --- | --- |

@@ -1,4 +1,4 @@
-<h1 align="center"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/f70f985cc0e1ef38f2c58df9145a96f966234004/profile/assets/neon-v1.8/banners/brand.png" alt="RunnerDeck — Brand Identity" width="100%" /></h1>
+<h1 align="center"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/d5035549fae221bb6cc36149da6234bf5ec3ede4c20aa93830c0ad13b708b29f/profile/assets/neon-v1.8/banners/brand.png" alt="RunnerDeck — Brand Identity" width="100%" /></h1>
 
 ## Unified Neon v1.8
 
@@ -51,7 +51,7 @@ See [RunnerDeck Design System v1.0.0-draft](../design-system/) for the portrait-
 
 <p align="center">
   <a href="https://github.com/RunnerDeck/RunnerDeck">
-    <img src="https://raw.githubusercontent.com/RunnerDeck/.github/f9ad489ace9b84869a63cb2ddf424d6e9aa38442/profile/assets/RunnerDeck%20Neon%20Developer%20Platform.png" alt="RunnerDeck — independent self-hosted GitHub Actions runner management platform in development. Planned areas: runner management, diagnostics and monitoring, AI diagnostics, security and credentials, settings and configuration, and notifications." width="100%" />
+    <img src="https://raw.githubusercontent.com/RunnerDeck/.github/988b3aeacc63128fb93c601b21c63b99ac3d9116dd49e6bcb0afb5bd13f0f1cf/profile/assets/RunnerDeck%20Neon%20Developer%20Platform.png" alt="RunnerDeck — independent self-hosted GitHub Actions runner management platform in development. Planned areas: runner management, diagnostics and monitoring, AI diagnostics, security and credentials, settings and configuration, and notifications." width="100%" />
   </a>
 </p>
 
