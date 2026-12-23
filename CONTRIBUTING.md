@@ -1,6 +1,6 @@
 # Contributing to RunnerDeck
 
-<p align="center"><img src="https://raw.githubusercontent.com/RunnerNerve/.github/848477c747b8edca189d08ffc99eb1a38374293d9be31e2658e2d05eff0f9810/profile/assets/neon-v1.9-runnernerve/banners/community.png" alt="Contributing — Constructive feedback and collaboration" width="100%" /></p>
+<p align="center"><img src="https://raw.githubusercontent.com/RunnerNerve/.github/172373f577eefe28b11544a05f4cb08ee57febf7847cd2b98a7e92536dd1527b/profile/assets/neon-v1.8/banners/community.png" alt="Contributing — Constructive feedback and collaboration" width="100%" /></p>
 
 Thank you for helping improve RunnerDeck. This independent project is in development and is proprietary freeware, not an open-source source-code project. Public feedback is welcome; code submission or redistribution is not authorized by this guide.
 
@@ -13,8 +13,8 @@ See the [community guidelines](https://github.com/RunnerNerve/.github/blob/main/
 ---
 
 <p align="center">
-  <a href="https://github.com/RunnerNerve/.github/issues/new/choose"><img src="https://raw.githubusercontent.com/RunnerNerve/.github/848477c747b8edca189d08ffc99eb1a38374293d9be31e2658e2d05eff0f9810/profile/assets/neon-v1.9-runnernerve/cards/feedback.svg" alt="Feedback — Non-sensitive suggestions" width="44%" /></a>
-  <a href="https://github.com/RunnerNerve/.github/blob/main/organization/REPOSITORY-STANDARDS.md"><img src="https://raw.githubusercontent.com/RunnerNerve/.github/848477c747b8edca189d08ffc99eb1a38374293d9be31e2658e2d05eff0f9810/profile/assets/neon-v1.9-runnernerve/cards/standards.svg" alt="Standards — Shared quality practices" width="44%" /></a>
+  <a href="https://github.com/RunnerNerve/.github/issues/new/choose"><img src="https://raw.githubusercontent.com/RunnerNerve/.github/172373f577eefe28b11544a05f4cb08ee57febf7847cd2b98a7e92536dd1527b/profile/assets/neon-v1.8/cards/feedback.svg" alt="Feedback — Non-sensitive suggestions" width="44%" /></a>
+  <a href="https://github.com/RunnerNerve/.github/blob/main/organization/REPOSITORY-STANDARDS.md"><img src="https://raw.githubusercontent.com/RunnerNerve/.github/172373f577eefe28b11544a05f4cb08ee57febf7847cd2b98a7e92536dd1527b/profile/assets/neon-v1.8/cards/standards.svg" alt="Standards — Shared quality practices" width="44%" /></a>
 </p>
 
 [Organization Hub](https://github.com/RunnerNerve/.github/blob/main/README.md) · [Organization handbook](https://github.com/RunnerNerve/.github/blob/main/organization/README.md) · [Brand system](https://github.com/RunnerNerve/.github/blob/main/profile/BRANDING.md)

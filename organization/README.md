@@ -1,15 +1,15 @@
-<h1 align="center"><img src="https://raw.githubusercontent.com/RunnerNerve/.github/848477c747b8edca189d08ffc99eb1a38374293d9be31e2658e2d05eff0f9810/profile/assets/neon-v1.9-runnernerve/banners/handbook.png" alt="RunnerNerve — Organization Handbook" width="100%" /></h1>
+<h1 align="center"><img src="https://raw.githubusercontent.com/RunnerNerve/.github/172373f577eefe28b11544a05f4cb08ee57febf7847cd2b98a7e92536dd1527b/profile/assets/neon-v1.8/banners/handbook.png" alt="RunnerNerve — Organization Handbook" width="100%" /></h1>
 
 **Public organization handbook** · [Publication history](SETUP-LOG.md)
 
 This handbook organizes public documentation for an independent proprietary freeware project in development. It does not announce a software release or grant rights beyond the [existing license](https://github.com/RunnerNerve/RunnerNerve/blob/main/LICENSE).
 
 <a name="organization-resources"></a>
-<h2 align="center"><img src="https://raw.githubusercontent.com/RunnerNerve/.github/848477c747b8edca189d08ffc99eb1a38374293d9be31e2658e2d05eff0f9810/profile/assets/neon-v1.9-runnernerve/headers/resources.svg" alt="Project resources" width="100%" /></h2>
+<h2 align="center"><img src="https://raw.githubusercontent.com/RunnerNerve/.github/172373f577eefe28b11544a05f4cb08ee57febf7847cd2b98a7e92536dd1527b/profile/assets/neon-v1.8/headers/resources.svg" alt="Project resources" width="100%" /></h2>
 
-<p align="center"><a href="../README.md"><img src="https://raw.githubusercontent.com/RunnerNerve/.github/848477c747b8edca189d08ffc99eb1a38374293d9be31e2658e2d05eff0f9810/profile/assets/neon-v1.9-runnernerve/cards/hub.svg" alt="Organization Hub — Governance and community" width="44%" /></a> <a href="../design-system/"><img src="https://raw.githubusercontent.com/RunnerNerve/.github/848477c747b8edca189d08ffc99eb1a38374293d9be31e2658e2d05eff0f9810/profile/assets/neon-v1.9-runnernerve/cards/design.svg" alt="Design System — Neon tokens and components" width="44%" /></a></p>
+<p align="center"><a href="../README.md"><img src="https://raw.githubusercontent.com/RunnerNerve/.github/172373f577eefe28b11544a05f4cb08ee57febf7847cd2b98a7e92536dd1527b/profile/assets/neon-v1.8/cards/hub.svg" alt="Organization Hub — Governance and community" width="44%" /></a> <a href="../design-system/"><img src="https://raw.githubusercontent.com/RunnerNerve/.github/172373f577eefe28b11544a05f4cb08ee57febf7847cd2b98a7e92536dd1527b/profile/assets/neon-v1.8/cards/design.svg" alt="Design System — Neon tokens and components" width="44%" /></a></p>
 
-<p align="center"><a href="DEVELOPMENT-PROCESS.md"><img src="https://raw.githubusercontent.com/RunnerNerve/.github/848477c747b8edca189d08ffc99eb1a38374293d9be31e2658e2d05eff0f9810/profile/assets/neon-v1.9-runnernerve/cards/process.svg" alt="Development Process — From issue to review" width="44%" /></a> <a href="https://github.com/RunnerNerve/.github/issues/new/choose"><img src="https://raw.githubusercontent.com/RunnerNerve/.github/848477c747b8edca189d08ffc99eb1a38374293d9be31e2658e2d05eff0f9810/profile/assets/neon-v1.9-runnernerve/cards/feedback.svg" alt="Feedback — Non-sensitive suggestions" width="44%" /></a></p>
+<p align="center"><a href="DEVELOPMENT-PROCESS.md"><img src="https://raw.githubusercontent.com/RunnerNerve/.github/172373f577eefe28b11544a05f4cb08ee57febf7847cd2b98a7e92536dd1527b/profile/assets/neon-v1.8/cards/process.svg" alt="Development Process — From issue to review" width="44%" /></a> <a href="https://github.com/RunnerNerve/.github/issues/new/choose"><img src="https://raw.githubusercontent.com/RunnerNerve/.github/172373f577eefe28b11544a05f4cb08ee57febf7847cd2b98a7e92536dd1527b/profile/assets/neon-v1.8/cards/feedback.svg" alt="Feedback — Non-sensitive suggestions" width="44%" /></a></p>
 
 | Repository | Responsibility |
 | --- | --- |
@@ -91,6 +91,6 @@ The roadmap is directional, not a release schedule. No dates or completion claim
 
 ---
 
-<p align="center"><sub>Independent project · Proprietary freeware · Neon v1.9 RunnerNerve · Limited visual acceptance</sub></p>
+<p align="center"><sub>Independent project · Proprietary freeware · Neon v1.8 · Limited visual acceptance</sub></p>
 
 <p align="center"><sub>Keep credentials, API keys, private logs and infrastructure details out of public issues. <a href="https://github.com/RunnerNerve/.github/blob/main/SECURITY.md">Security guidance</a></sub></p>

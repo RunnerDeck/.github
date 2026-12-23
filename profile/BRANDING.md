@@ -1,8 +1,10 @@
-<h1 align="center"><img src="https://raw.githubusercontent.com/RunnerNerve/.github/848477c747b8edca189d08ffc99eb1a38374293d9be31e2658e2d05eff0f9810/profile/assets/neon-v1.9-runnernerve/banners/brand.png" alt="RunnerNerve — Brand Identity" width="100%" /></h1>
+<h1 align="center"><img src="https://raw.githubusercontent.com/RunnerNerve/.github/172373f577eefe28b11544a05f4cb08ee57febf7847cd2b98a7e92536dd1527b/profile/assets/neon-v1.8/banners/brand.png" alt="RunnerNerve — Brand Identity" width="100%" /></h1>
 
-## Unified Neon v1.9 RunnerNerve
+## Unified Neon v1.8
 
-Use the [asset manifest](https://github.com/RunnerNerve/.github/blob/848477c747b8edca189d08ffc99eb1a38374293d9be31e2658e2d05eff0f9810/profile/assets/neon-v1.9-runnernerve/manifest.json) for the published artwork. Pair 44% cards under a compact section header. Use a single 3:1 banner and meaningful link alternatives. Reserve cyan `#00EAFC` for emphasis, green `#00DF36` for accents, blue `#11A1F2` for edges, violet `#9243F5` for light trails and turquoise `#00CCA8` for dividers. Earlier palettes and review notes below document previous versions.
+The existing artwork is retained unchanged while a name-only wordmark update is prepared. Some artwork temporarily displays the former project name, RunnerDeck; RunnerNerve is the current project name.
+
+Use the [asset manifest](https://github.com/RunnerNerve/.github/blob/172373f577eefe28b11544a05f4cb08ee57febf7847cd2b98a7e92536dd1527b/profile/assets/neon-v1.8/manifest.json) for the published artwork. Pair 44% cards under a compact section header. Use a single 3:1 banner and meaningful link alternatives. Reserve cyan `#00EAFC` for emphasis, green `#00DF36` for accents, blue `#11A1F2` for edges, violet `#9243F5` for light trails and turquoise `#00CCA8` for dividers. Earlier palettes and review notes below document previous versions.
 
 [Organization Hub](../README.md) · [Organization handbook](../organization/README.md) · [Design system](../design-system/)
 
@@ -98,6 +100,6 @@ The ORG-04 description above is historical. The compact organization profile pre
 
 ---
 
-<p align="center"><sub>Independent project · Proprietary freeware · Neon v1.9 RunnerNerve · Limited visual acceptance</sub></p>
+<p align="center"><sub>Independent project · Proprietary freeware · Neon v1.8 · Limited visual acceptance</sub></p>
 
 <p align="center"><sub>Keep credentials, API keys, private logs and infrastructure details out of public issues. <a href="https://github.com/RunnerNerve/.github/blob/main/SECURITY.md">Security guidance</a></sub></p>

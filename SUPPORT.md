@@ -1,6 +1,6 @@
 # Support and feedback
 
-<p align="center"><img src="https://raw.githubusercontent.com/RunnerNerve/.github/848477c747b8edca189d08ffc99eb1a38374293d9be31e2658e2d05eff0f9810/profile/assets/neon-v1.9-runnernerve/banners/support.png" alt="Support and feedback — Product guidance and official resources" width="100%" /></p>
+<p align="center"><img src="https://raw.githubusercontent.com/RunnerNerve/.github/172373f577eefe28b11544a05f4cb08ee57febf7847cd2b98a7e92536dd1527b/profile/assets/neon-v1.8/banners/support.png" alt="Support and feedback — Product guidance and official resources" width="100%" /></p>
 
 RunnerDeck is in development; no downloadable production build is asserted.
 
@@ -14,8 +14,8 @@ Include platform, relevant version if available, expected behavior and observed 
 ---
 
 <p align="center">
-  <a href="https://github.com/RunnerNerve/.github/blob/main/README.md"><img src="https://raw.githubusercontent.com/RunnerNerve/.github/848477c747b8edca189d08ffc99eb1a38374293d9be31e2658e2d05eff0f9810/profile/assets/neon-v1.9-runnernerve/cards/hub.svg" alt="Organization Hub — Governance and community" width="44%" /></a>
-  <a href="https://github.com/RunnerNerve/.github/issues/new/choose"><img src="https://raw.githubusercontent.com/RunnerNerve/.github/848477c747b8edca189d08ffc99eb1a38374293d9be31e2658e2d05eff0f9810/profile/assets/neon-v1.9-runnernerve/cards/feedback.svg" alt="Feedback — Non-sensitive suggestions" width="44%" /></a>
+  <a href="https://github.com/RunnerNerve/.github/blob/main/README.md"><img src="https://raw.githubusercontent.com/RunnerNerve/.github/172373f577eefe28b11544a05f4cb08ee57febf7847cd2b98a7e92536dd1527b/profile/assets/neon-v1.8/cards/hub.svg" alt="Organization Hub — Governance and community" width="44%" /></a>
+  <a href="https://github.com/RunnerNerve/.github/issues/new/choose"><img src="https://raw.githubusercontent.com/RunnerNerve/.github/172373f577eefe28b11544a05f4cb08ee57febf7847cd2b98a7e92536dd1527b/profile/assets/neon-v1.8/cards/feedback.svg" alt="Feedback — Non-sensitive suggestions" width="44%" /></a>
 </p>
 
 [Organization Hub](https://github.com/RunnerNerve/.github/blob/main/README.md) · [Organization handbook](https://github.com/RunnerNerve/.github/blob/main/organization/README.md) · [Brand system](https://github.com/RunnerNerve/.github/blob/main/profile/BRANDING.md)
