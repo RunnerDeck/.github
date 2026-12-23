@@ -1,20 +1,20 @@
-<h1 align="center"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/d5035549fae221bb6cc36149da6234bf5ec3ede4c20aa93830c0ad13b708b29f/profile/assets/neon-v1.8/banners/handbook.png" alt="RunnerDeck — Organization Handbook" width="100%" /></h1>
+<h1 align="center"><img src="https://raw.githubusercontent.com/RunnerNerve/.github/172373f577eefe28b11544a05f4cb08ee57febf7847cd2b98a7e92536dd1527b/profile/assets/neon-v1.8/banners/handbook.png" alt="RunnerNerve — Organization Handbook" width="100%" /></h1>
 
 **Public organization handbook** · [Publication history](SETUP-LOG.md)
 
-This handbook organizes public documentation for an independent proprietary freeware project in development. It does not announce a software release or grant rights beyond the [existing license](https://github.com/RunnerDeck/RunnerDeck/blob/main/LICENSE).
+This handbook organizes public documentation for an independent proprietary freeware project in development. It does not announce a software release or grant rights beyond the [existing license](https://github.com/RunnerNerve/RunnerNerve/blob/main/LICENSE).
 
 <a name="organization-resources"></a>
-<h2 align="center"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/01ab48fd5d77847424e4e5bca77d20bf5468e88b8a607e3c2d6f2848ca4e87df/profile/assets/neon-v1.8/headers/resources.svg" alt="Project resources" width="100%" /></h2>
+<h2 align="center"><img src="https://raw.githubusercontent.com/RunnerNerve/.github/172373f577eefe28b11544a05f4cb08ee57febf7847cd2b98a7e92536dd1527b/profile/assets/neon-v1.8/headers/resources.svg" alt="Project resources" width="100%" /></h2>
 
-<p align="center"><a href="../README.md"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/01ab48fd5d77847424e4e5bca77d20bf5468e88b8a607e3c2d6f2848ca4e87df/profile/assets/neon-v1.8/cards/hub.svg" alt="Organization Hub — Governance and community" width="44%" /></a> <a href="../design-system/"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/01ab48fd5d77847424e4e5bca77d20bf5468e88b8a607e3c2d6f2848ca4e87df/profile/assets/neon-v1.8/cards/design.svg" alt="Design System — Neon tokens and components" width="44%" /></a></p>
+<p align="center"><a href="../README.md"><img src="https://raw.githubusercontent.com/RunnerNerve/.github/172373f577eefe28b11544a05f4cb08ee57febf7847cd2b98a7e92536dd1527b/profile/assets/neon-v1.8/cards/hub.svg" alt="Organization Hub — Governance and community" width="44%" /></a> <a href="../design-system/"><img src="https://raw.githubusercontent.com/RunnerNerve/.github/172373f577eefe28b11544a05f4cb08ee57febf7847cd2b98a7e92536dd1527b/profile/assets/neon-v1.8/cards/design.svg" alt="Design System — Neon tokens and components" width="44%" /></a></p>
 
-<p align="center"><a href="DEVELOPMENT-PROCESS.md"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/01ab48fd5d77847424e4e5bca77d20bf5468e88b8a607e3c2d6f2848ca4e87df/profile/assets/neon-v1.8/cards/process.svg" alt="Development Process — From issue to review" width="44%" /></a> <a href="https://github.com/RunnerDeck/.github/issues/new/choose"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/01ab48fd5d77847424e4e5bca77d20bf5468e88b8a607e3c2d6f2848ca4e87df/profile/assets/neon-v1.8/cards/feedback.svg" alt="Feedback — Non-sensitive suggestions" width="44%" /></a></p>
+<p align="center"><a href="DEVELOPMENT-PROCESS.md"><img src="https://raw.githubusercontent.com/RunnerNerve/.github/172373f577eefe28b11544a05f4cb08ee57febf7847cd2b98a7e92536dd1527b/profile/assets/neon-v1.8/cards/process.svg" alt="Development Process — From issue to review" width="44%" /></a> <a href="https://github.com/RunnerNerve/.github/issues/new/choose"><img src="https://raw.githubusercontent.com/RunnerNerve/.github/172373f577eefe28b11544a05f4cb08ee57febf7847cd2b98a7e92536dd1527b/profile/assets/neon-v1.8/cards/feedback.svg" alt="Feedback — Non-sensitive suggestions" width="44%" /></a></p>
 
 | Repository | Responsibility |
 | --- | --- |
-| [RunnerDeck](https://github.com/RunnerDeck/RunnerDeck) | Public product presentation, licensing, roadmap and documentation |
-| [.github](https://github.com/RunnerDeck/.github) | Organization profile, shared brand assets, design system, standards and public feedback |
+| [RunnerDeck](https://github.com/RunnerNerve/RunnerNerve) | Public product presentation, licensing, roadmap and documentation |
+| [.github](https://github.com/RunnerNerve/.github) | Organization profile, shared brand assets, design system, standards and public feedback |
 
 | Resource | Purpose |
 | --- | --- |
@@ -28,11 +28,11 @@ This handbook organizes public documentation for an independent proprietary free
 | [Setup and handover](SETUP-LOG.md) | Implemented versus pending organization configuration |
 | [Design system](../design-system/) | Central visual design tokens and components |
 
-Use the [Organization Hub issue tracker](https://github.com/RunnerDeck/.github/issues/new/choose) for non-sensitive feedback. Product source code and release infrastructure are not established by this handbook.
+Use the [Organization Hub issue tracker](https://github.com/RunnerNerve/.github/issues/new/choose) for non-sensitive feedback. Product source code and release infrastructure are not established by this handbook.
 
 ## Product direction and technical reference
 
-For current product information, see the [product documentation](https://github.com/RunnerDeck/RunnerDeck/tree/main/docs), [development roadmap](https://github.com/RunnerDeck/RunnerDeck/blob/main/docs/ROADMAP.md) and [technical direction](https://github.com/RunnerDeck/RunnerDeck/blob/main/docs/ARCHITECTURE.md).
+For current product information, see the [product documentation](https://github.com/RunnerNerve/RunnerNerve/tree/main/docs), [development roadmap](https://github.com/RunnerNerve/RunnerNerve/blob/main/docs/ROADMAP.md) and [technical direction](https://github.com/RunnerNerve/RunnerNerve/blob/main/docs/ARCHITECTURE.md).
 
 RunnerDeck is in development for individual developers, home labs and teams. Its intended desktop experience brings runner administration, workflow visibility, monitoring and diagnostics together. The artwork illustrates the product direction, not released features.
 
@@ -93,4 +93,4 @@ The roadmap is directional, not a release schedule. No dates or completion claim
 
 <p align="center"><sub>Independent project · Proprietary freeware · Neon v1.8 · Limited visual acceptance</sub></p>
 
-<p align="center"><sub>Keep credentials, API keys, private logs and infrastructure details out of public issues. <a href="https://github.com/RunnerDeck/.github/blob/main/SECURITY.md">Security guidance</a></sub></p>
+<p align="center"><sub>Keep credentials, API keys, private logs and infrastructure details out of public issues. <a href="https://github.com/RunnerNerve/.github/blob/main/SECURITY.md">Security guidance</a></sub></p>
