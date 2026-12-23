@@ -1,6 +1,6 @@
 ---
 name: Bug report
-about: Report a non-sensitive problem with an available RunnerDeck build or public documentation
+about: Report a non-sensitive problem with an available RunnerNerve build or public documentation
 title: "[Bug] "
 ---
 <!-- Never include tokens, credentials, private logs, hostnames or vulnerability details. See SECURITY.md for sensitive issues. -->
@@ -8,7 +8,7 @@ title: "[Bug] "
 ## Summary
 
 ## Environment
-- RunnerDeck version (if available):
+- RunnerNerve version (if available):
 - Operating system and version:
 - Affected component:
 

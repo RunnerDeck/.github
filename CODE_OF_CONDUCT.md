@@ -1,4 +1,4 @@
-# RunnerDeck community guidelines
+# RunnerNerve community guidelines
 
 <p align="center"><img src="https://raw.githubusercontent.com/RunnerNerve/.github/6b28cea29a63dc4e98f08647b6027428acc0ed0d2e374e6f7b2ff19b6a269ebf/profile/assets/neon-v1.8/banners/conduct.png" alt="Community guidelines — Respectful and constructive participation" width="100%" /></p>
 

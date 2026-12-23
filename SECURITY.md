@@ -1,8 +1,8 @@
-# RunnerDeck security guidance
+# RunnerNerve security guidance
 
 <p align="center"><img src="https://raw.githubusercontent.com/RunnerNerve/.github/6b28cea29a63dc4e98f08647b6027428acc0ed0d2e374e6f7b2ff19b6a269ebf/profile/assets/neon-v1.8/banners/security.png" alt="Security — Responsible disclosure and safe handling" width="100%" /></p>
 
-RunnerDeck is in development. No supported production release is asserted by this policy.
+RunnerNerve is in development. No supported production release is asserted by this policy.
 
 ## Reporting security concerns
 
@@ -12,7 +12,7 @@ Do not report vulnerabilities, exploit details, credentials or private logs thro
 
 Revoke or rotate exposed credentials using the relevant provider; do not assume deleting a public file removes it from history. Redact logs, hostnames, tokens and identifying data before sharing. Future runner controls should use least privilege, explicit authorization and auditable actions.
 
-For GitHub platform incidents, consult [GitHub Status](https://www.githubstatus.com/) and [GitHub security documentation](https://docs.github.com/en/code-security). Those resources do not report the status of individual RunnerDeck runners.
+For GitHub platform incidents, consult [GitHub Status](https://www.githubstatus.com/) and [GitHub security documentation](https://docs.github.com/en/code-security). Those resources do not report the status of individual RunnerNerve runners.
 
 See [repository standards](https://github.com/RunnerNerve/.github/blob/main/organization/REPOSITORY-STANDARDS.md) for change and release safeguards.
 

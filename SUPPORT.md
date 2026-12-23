@@ -2,9 +2,9 @@
 
 <p align="center"><img src="https://raw.githubusercontent.com/RunnerNerve/.github/6b28cea29a63dc4e98f08647b6027428acc0ed0d2e374e6f7b2ff19b6a269ebf/profile/assets/neon-v1.8/banners/support.png" alt="Support and feedback — Product guidance and official resources" width="100%" /></p>
 
-RunnerDeck is in development; no downloadable production build is asserted.
+RunnerNerve is in development; no downloadable production build is asserted.
 
-- Product direction: [RunnerDeck](https://github.com/RunnerNerve/RunnerNerve).
+- Product direction: [RunnerNerve](https://github.com/RunnerNerve/RunnerNerve).
 - Non-sensitive feedback, ideas and documentation problems: [Organization Hub issue templates](https://github.com/RunnerNerve/.github/issues/new/choose).
 - GitHub Actions incidents: [official GitHub Status](https://www.githubstatus.com/) and [Actions documentation](https://docs.github.com/en/actions).
 - Sensitive reports: follow [SECURITY.md](https://github.com/RunnerNerve/.github/blob/main/SECURITY.md); do not post publicly.

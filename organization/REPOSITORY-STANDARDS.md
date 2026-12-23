@@ -4,7 +4,7 @@
 
 ## Naming and scope
 
-Use RunnerDeck casing in product-facing text. Prefer short descriptive names for future repositories, but create a new repository only when a distinct lifecycle, access boundary or distribution purpose justifies it. Do not create empty repositories merely to make the organization look larger.
+Use RunnerNerve casing in product-facing text. Prefer short descriptive names for future repositories, but create a new repository only when a distinct lifecycle, access boundary or distribution purpose justifies it. Do not create empty repositories merely to make the organization look larger.
 
 ## Documentation
 
