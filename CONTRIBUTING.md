@@ -1,8 +1,8 @@
-# Contributing to RunnerDeck
+# Contributing to RunnerNerve
 
 <p align="center"><img src="https://raw.githubusercontent.com/RunnerNerve/.github/6b28cea29a63dc4e98f08647b6027428acc0ed0d2e374e6f7b2ff19b6a269ebf/profile/assets/neon-v1.8/banners/community.png" alt="Contributing — Constructive feedback and collaboration" width="100%" /></p>
 
-Thank you for helping improve RunnerDeck. This independent project is in development and is proprietary freeware, not an open-source source-code project. Public feedback is welcome; code submission or redistribution is not authorized by this guide.
+Thank you for helping improve RunnerNerve. This independent project is in development and is proprietary freeware, not an open-source source-code project. Public feedback is welcome; code submission or redistribution is not authorized by this guide.
 
 Use the [Organization Hub feedback templates](https://github.com/RunnerNerve/.github/issues/new/choose) for feature ideas, documentation problems and non-sensitive bug reports. Describe the expected behavior, observed behavior, platform and relevant version where available. Do not include private logs, repository names, runner tokens, API keys or personal information.
 

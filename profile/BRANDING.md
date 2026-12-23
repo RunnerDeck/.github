@@ -53,7 +53,7 @@ See [RunnerNerve Design System v1.0.0-draft](../design-system/) for the portrait
 
 <p align="center">
   <a href="https://github.com/RunnerNerve/RunnerNerve">
-    <img src="https://raw.githubusercontent.com/RunnerDeck/.github/988b3aeacc63128fb93c601b21c63b99ac3d9116dd49e6bcb0afb5bd13f0f1cf/profile/assets/RunnerDeck%20Neon%20Developer%20Platform.png" alt="RunnerDeck — independent self-hosted GitHub Actions runner management platform in development. Planned areas: runner management, diagnostics and monitoring, AI diagnostics, security and credentials, settings and configuration, and notifications." width="100%" />
+    <img src="https://raw.githubusercontent.com/RunnerNerve/.github/988b3aeacc63128fb93c601b21c63b99ac3d9116dd49e6bcb0afb5bd13f0f1cf/profile/assets/RunnerDeck%20Neon%20Developer%20Platform.png" alt="RunnerDeck — independent self-hosted GitHub Actions runner management platform in development. Planned areas: runner management, diagnostics and monitoring, AI diagnostics, security and credentials, settings and configuration, and notifications." width="100%" />
   </a>
 </p>
 

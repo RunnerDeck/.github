@@ -13,7 +13,7 @@ This handbook organizes public documentation for an independent proprietary free
 
 | Repository | Responsibility |
 | --- | --- |
-| [RunnerDeck](https://github.com/RunnerNerve/RunnerNerve) | Public product presentation, licensing, roadmap and documentation |
+| [RunnerNerve](https://github.com/RunnerNerve/RunnerNerve) | Public product presentation, licensing, roadmap and documentation |
 | [.github](https://github.com/RunnerNerve/.github) | Organization profile, shared brand assets, design system, standards and public feedback |
 
 | Resource | Purpose |
@@ -34,7 +34,7 @@ Use the [Organization Hub issue tracker](https://github.com/RunnerNerve/.github/
 
 For current product information, see the [product documentation](https://github.com/RunnerNerve/RunnerNerve/tree/main/docs), [development roadmap](https://github.com/RunnerNerve/RunnerNerve/blob/main/docs/ROADMAP.md) and [technical direction](https://github.com/RunnerNerve/RunnerNerve/blob/main/docs/ARCHITECTURE.md).
 
-RunnerDeck is in development for individual developers, home labs and teams. Its intended desktop experience brings runner administration, workflow visibility, monitoring and diagnostics together. The artwork illustrates the product direction, not released features.
+RunnerNerve is in development for individual developers, home labs and teams. Its intended desktop experience brings runner administration, workflow visibility, monitoring and diagnostics together. The artwork illustrates the product direction, not released features.
 
 | Development area | Intended experience |
 | --- | --- |
@@ -61,7 +61,7 @@ The Rust desktop foundation for Windows and Linux is the current focus. AI-assis
 
 ### GitHub Actions service status
 
-Visit the [official GitHub Status page](https://www.githubstatus.com/) for current GitHub Actions availability and incident details. This reports **GitHub's service status**, not the availability of individual RunnerDeck runners or their jobs. No live runner or service status is embedded in this profile.
+Visit the [official GitHub Status page](https://www.githubstatus.com/) for current GitHub Actions availability and incident details. This reports **GitHub's service status**, not the availability of individual RunnerNerve runners or their jobs. No live runner or service status is embedded in this profile.
 
 ### Technical direction
 
