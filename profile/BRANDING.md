@@ -1,8 +1,8 @@
-<h1 align="center"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/d5035549fae221bb6cc36149da6234bf5ec3ede4c20aa93830c0ad13b708b29f/profile/assets/neon-v1.8/banners/brand.png" alt="RunnerDeck — Brand Identity" width="100%" /></h1>
+<h1 align="center"><img src="https://raw.githubusercontent.com/RunnerNerve/.github/2b7674d91bda569c97e43d5298f7a6dafedea32a91e6dbe7ac5c93468d3645c9/profile/assets/neon-v1.9-runnernerve/banners/brand.png" alt="RunnerNerve — Brand Identity" width="100%" /></h1>
 
 ## Unified Neon v1.8
 
-Use the [asset manifest](assets/neon-v1.8/manifest.json) for the published artwork. Pair 44% cards under a compact section header. Use a single 3:1 banner and meaningful link alternatives. Reserve cyan `#00EAFC` for emphasis, green `#00DF36` for accents, blue `#11A1F2` for edges, violet `#9243F5` for light trails and turquoise `#00CCA8` for dividers. Earlier palettes and review notes below document previous versions.
+Use the [asset manifest](https://github.com/RunnerNerve/.github/blob/2b7674d91bda569c97e43d5298f7a6dafedea32a91e6dbe7ac5c93468d3645c9/profile/assets/neon-v1.9-runnernerve/manifest.json) for the published artwork. Pair 44% cards under a compact section header. Use a single 3:1 banner and meaningful link alternatives. Reserve cyan `#00EAFC` for emphasis, green `#00DF36` for accents, blue `#11A1F2` for edges, violet `#9243F5` for light trails and turquoise `#00CCA8` for dividers. Earlier palettes and review notes below document previous versions.
 
 [Organization Hub](../README.md) · [Organization handbook](../organization/README.md) · [Design system](../design-system/)
 
@@ -10,7 +10,7 @@ Use the [asset manifest](assets/neon-v1.8/manifest.json) for the published artwo
 
 ## Visual identity
 
-The [organization profile](https://github.com/RunnerDeck) is the project home. Host public documentation, artwork, feedback and future release information in the RunnerDeck GitHub organization. Keep page links current and pin shared images to verified commits.
+The [organization profile](https://github.com/RunnerNerve) is the project home. Host public documentation, artwork, feedback and future release information in the RunnerNerve GitHub organization. Keep page links current and pin shared images to verified commits.
 
 ## Approved existing artwork
 
@@ -24,7 +24,7 @@ Use descriptive alternative text and responsive image widths. Keep essential inf
 
 ## Editorial system
 
-- Name: **RunnerDeck** (exact casing).
+- Name: **RunnerNerve** (exact casing).
 - Primary descriptor: independent desktop platform for GitHub Actions self-hosted runner management.
 - Status: **In development**; Windows and Linux are target platforms.
 - Tone: concise, technical, accessible and factual.
@@ -35,7 +35,7 @@ Use descriptive alternative text and responsive image widths. Keep essential inf
 ## Page hierarchy
 
 1. One banner with a descriptive heading and meaningful alternative text.
-2. Consistent navigation: [Organization](https://github.com/RunnerDeck), [Project](https://github.com/RunnerDeck/RunnerDeck), [Organization Hub](https://github.com/RunnerDeck/.github), [Repositories](https://github.com/orgs/RunnerDeck/repositories).
+2. Consistent navigation: [Organization](https://github.com/RunnerNerve), [Project](https://github.com/RunnerNerve/RunnerNerve), [Organization Hub](https://github.com/RunnerNerve/.github), [Repositories](https://github.com/orgs/RunnerNerve/repositories).
 3. Content organized by purpose; detailed roadmaps and technical notes below the introduction.
 4. Official GitHub Status and documentation links where relevant, independent-project disclaimer and public-security guidance.
 
@@ -45,12 +45,12 @@ The previous public presentation is preserved in the `backup/branding-v1.5` bran
 
 ## Technical design system
 
-See [RunnerDeck Design System v1.0.0-draft](../design-system/) for the portrait-derived 22 named color tokens, proposed component styles, source provenance and validation. The technical specification and the public artwork have independent version numbers.
+See [RunnerNerve Design System v1.0.0-draft](../design-system/) for the portrait-derived 22 named color tokens, proposed component styles, source provenance and validation. The technical specification and the public artwork have independent version numbers.
 
 ## Original Neon Developer Platform artwork
 
 <p align="center">
-  <a href="https://github.com/RunnerDeck/RunnerDeck">
+  <a href="https://github.com/RunnerNerve/RunnerNerve">
     <img src="https://raw.githubusercontent.com/RunnerDeck/.github/988b3aeacc63128fb93c601b21c63b99ac3d9116dd49e6bcb0afb5bd13f0f1cf/profile/assets/RunnerDeck%20Neon%20Developer%20Platform.png" alt="RunnerDeck — independent self-hosted GitHub Actions runner management platform in development. Planned areas: runner management, diagnostics and monitoring, AI diagnostics, security and credentials, settings and configuration, and notifications." width="100%" />
   </a>
 </p>
@@ -100,4 +100,4 @@ The ORG-04 description above is historical. The compact organization profile pre
 
 <p align="center"><sub>Independent project · Proprietary freeware · Neon v1.8 · Limited visual acceptance</sub></p>
 
-<p align="center"><sub>Keep credentials, API keys, private logs and infrastructure details out of public issues. <a href="https://github.com/RunnerDeck/.github/blob/main/SECURITY.md">Security guidance</a></sub></p>
+<p align="center"><sub>Keep credentials, API keys, private logs and infrastructure details out of public issues. <a href="https://github.com/RunnerNerve/.github/blob/main/SECURITY.md">Security guidance</a></sub></p>

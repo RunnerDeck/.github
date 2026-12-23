@@ -1,8 +1,8 @@
-<h1 align="center"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/d5035549fae221bb6cc36149da6234bf5ec3ede4c20aa93830c0ad13b708b29f/profile/assets/neon-v1.8/banners/guidelines.png" alt="RunnerDeck — Brand Guidelines" width="100%" /></h1>
+<h1 align="center"><img src="https://raw.githubusercontent.com/RunnerNerve/.github/2b7674d91bda569c97e43d5298f7a6dafedea32a91e6dbe7ac5c93468d3645c9/profile/assets/neon-v1.9-runnernerve/banners/guidelines.png" alt="RunnerNerve — Brand Guidelines" width="100%" /></h1>
 
 [Organization Hub](../../README.md) · [Organization handbook](../../organization/README.md) · [Brand system](../../profile/BRANDING.md)
 
-Technical specification 1.0.0-draft supports the [published Neon v1.8 identity](../../profile/BRANDING.md). Use the [asset manifest](../../profile/assets/neon-v1.8/manifest.json) to check filenames and hashes. Formal visual acceptance remains open.
+Technical specification 1.0.0-draft supports the [Neon v1.9 RunnerNerve identity](../../profile/BRANDING.md). Use the [asset manifest](https://github.com/RunnerNerve/.github/blob/2b7674d91bda569c97e43d5298f7a6dafedea32a91e6dbe7ac5c93468d3645c9/profile/assets/neon-v1.9-runnernerve/manifest.json) to check filenames and hashes. Formal visual acceptance remains open.
 
 Preserve existing original banners and logo files. The owner-supplied Organization Hub reference uses an italic white/cyan RunnerDeck wordmark, dark navy background and luminous green/cyan/blue/violet/magenta accents. Preserve the aspect ratio, disclaimer and composition. Use existing artwork rather than recreating the wordmark; its original typeface has not been identified.
 
@@ -20,4 +20,4 @@ The 2026-12-09 owner banner is the reference for saturated multicolor rims, dark
 
 <p align="center"><sub>Independent project · Proprietary freeware · Neon v1.8 · Limited visual acceptance</sub></p>
 
-<p align="center"><sub>Keep credentials, API keys, private logs and infrastructure details out of public issues. <a href="https://github.com/RunnerDeck/.github/blob/main/SECURITY.md">Security guidance</a></sub></p>
+<p align="center"><sub>Keep credentials, API keys, private logs and infrastructure details out of public issues. <a href="https://github.com/RunnerNerve/.github/blob/main/SECURITY.md">Security guidance</a></sub></p>

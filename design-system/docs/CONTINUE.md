@@ -6,7 +6,7 @@ Use the [current design system](../README.md) and [publication history](../../or
 
 The versions, tasks and verdicts below describe prior work.
 
-# Continue RunnerDeck
+# Continue RunnerNerve
 
 Current technical version: 1.0.0-draft. Public branding: v1.6.
 
@@ -16,7 +16,7 @@ Implemented: 22 named color tokens, proposed effects and typography, six compone
 
 Next: independently decode portrait and validate the supplied samples; compare uploaded WebP with the existing PNG if necessary; archive the exact WebP in GitHub if a binary upload path becomes available; browser rendering, keyboard, screen-reader and cross-platform tests; map tokens to native desktop toolkit; update the version only after validation. Do not conflate planned UI with released functionality.
 
-Resume request: “Continue RunnerDeck Design System from RunnerDeck/.github/design-system on main. Read docs/CONTINUE.md and SOURCES.md first. Preserve existing artwork, follow the validation log and do not start unnecessary runner jobs.”
+Resume request: “Continue RunnerNerve Design System from RunnerNerve/.github/design-system on main. Read docs/CONTINUE.md and SOURCES.md first. Preserve existing artwork, follow the validation log and do not start unnecessary runner jobs.”
 
 ## ORG-02 branch checkpoint
 
