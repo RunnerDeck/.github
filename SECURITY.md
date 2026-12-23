@@ -1,6 +1,6 @@
 # RunnerDeck security guidance
 
-<p align="center"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/d5035549fae221bb6cc36149da6234bf5ec3ede4c20aa93830c0ad13b708b29f/profile/assets/neon-v1.8/banners/security.png" alt="Security — Responsible disclosure and safe handling" width="100%" /></p>
+<p align="center"><img src="https://raw.githubusercontent.com/RunnerNerve/.github/848477c747b8edca189d08ffc99eb1a38374293d9be31e2658e2d05eff0f9810/profile/assets/neon-v1.9-runnernerve/banners/security.png" alt="Security — Responsible disclosure and safe handling" width="100%" /></p>
 
 RunnerDeck is in development. No supported production release is asserted by this policy.
 
@@ -14,13 +14,13 @@ Revoke or rotate exposed credentials using the relevant provider; do not assume 
 
 For GitHub platform incidents, consult [GitHub Status](https://www.githubstatus.com/) and [GitHub security documentation](https://docs.github.com/en/code-security). Those resources do not report the status of individual RunnerDeck runners.
 
-See [repository standards](https://github.com/RunnerDeck/.github/blob/main/organization/REPOSITORY-STANDARDS.md) for change and release safeguards.
+See [repository standards](https://github.com/RunnerNerve/.github/blob/main/organization/REPOSITORY-STANDARDS.md) for change and release safeguards.
 
 ---
 
 <p align="center">
-  <a href="https://github.com/RunnerDeck/.github/blob/main/SECURITY.md#reporting-security-concerns"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/d5035549fae221bb6cc36149da6234bf5ec3ede4c20aa93830c0ad13b708b29f/profile/assets/neon-v1.8/cards/security.svg" alt="Security — Responsible reporting" width="44%" /></a>
-  <a href="https://github.com/RunnerDeck/.github/blob/main/organization/REPOSITORY-STANDARDS.md"><img src="https://raw.githubusercontent.com/RunnerDeck/.github/d5035549fae221bb6cc36149da6234bf5ec3ede4c20aa93830c0ad13b708b29f/profile/assets/neon-v1.8/cards/standards.svg" alt="Standards — Shared quality practices" width="44%" /></a>
+  <a href="https://github.com/RunnerNerve/.github/blob/main/SECURITY.md#reporting-security-concerns"><img src="https://raw.githubusercontent.com/RunnerNerve/.github/848477c747b8edca189d08ffc99eb1a38374293d9be31e2658e2d05eff0f9810/profile/assets/neon-v1.9-runnernerve/cards/security.svg" alt="Security — Responsible reporting" width="44%" /></a>
+  <a href="https://github.com/RunnerNerve/.github/blob/main/organization/REPOSITORY-STANDARDS.md"><img src="https://raw.githubusercontent.com/RunnerNerve/.github/848477c747b8edca189d08ffc99eb1a38374293d9be31e2658e2d05eff0f9810/profile/assets/neon-v1.9-runnernerve/cards/standards.svg" alt="Standards — Shared quality practices" width="44%" /></a>
 </p>
 
-[Organization Hub](https://github.com/RunnerDeck/.github/blob/main/README.md) · [Organization handbook](https://github.com/RunnerDeck/.github/blob/main/organization/README.md) · [Brand system](https://github.com/RunnerDeck/.github/blob/main/profile/BRANDING.md)
+[Organization Hub](https://github.com/RunnerNerve/.github/blob/main/README.md) · [Organization handbook](https://github.com/RunnerNerve/.github/blob/main/organization/README.md) · [Brand system](https://github.com/RunnerNerve/.github/blob/main/profile/BRANDING.md)

@@ -1,8 +1,8 @@
-<h1 align="center"><img src="https://raw.githubusercontent.com/RunnerNerve/.github/2b7674d91bda569c97e43d5298f7a6dafedea32a91e6dbe7ac5c93468d3645c9/profile/assets/neon-v1.9-runnernerve/banners/design.png" alt="RunnerNerve — Design System" width="100%" /></h1>
+<h1 align="center"><img src="https://raw.githubusercontent.com/RunnerNerve/.github/848477c747b8edca189d08ffc99eb1a38374293d9be31e2658e2d05eff0f9810/profile/assets/neon-v1.9-runnernerve/banners/design.png" alt="RunnerNerve — Design System" width="100%" /></h1>
 
 [Organization Hub](../README.md) · [Organization handbook](../organization/README.md) · [Brand system](../profile/BRANDING.md)
 
-**Technical specification 1.0.0-draft** · [Neon v1.9 RunnerNerve assets](https://github.com/RunnerNerve/.github/blob/2b7674d91bda569c97e43d5298f7a6dafedea32a91e6dbe7ac5c93468d3645c9/profile/assets/neon-v1.9-runnernerve/manifest.json)
+**Technical specification 1.0.0-draft** · [Neon v1.9 RunnerNerve assets](https://github.com/RunnerNerve/.github/blob/848477c747b8edca189d08ffc99eb1a38374293d9be31e2658e2d05eff0f9810/profile/assets/neon-v1.9-runnernerve/manifest.json)
 
 The public GitHub pages use static banners, badges and cards. The standalone component preview demonstrates earlier design work. Formal accessibility and cross-platform visual acceptance remain open.
 
@@ -29,6 +29,6 @@ The standalone template activates the optional `rd-neon` class: layered neon edg
 
 ---
 
-<p align="center"><sub>Independent project · Proprietary freeware · Neon v1.8 · Limited visual acceptance</sub></p>
+<p align="center"><sub>Independent project · Proprietary freeware · Neon v1.9 RunnerNerve · Limited visual acceptance</sub></p>
 
 <p align="center"><sub>Keep credentials, API keys, private logs and infrastructure details out of public issues. <a href="https://github.com/RunnerNerve/.github/blob/main/SECURITY.md">Security guidance</a></sub></p>
