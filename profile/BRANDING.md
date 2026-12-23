@@ -1,8 +1,8 @@
-<h1 align="center"><img src="https://raw.githubusercontent.com/RunnerNerve/.github/172373f577eefe28b11544a05f4cb08ee57febf7847cd2b98a7e92536dd1527b/profile/assets/neon-v1.8/banners/brand.png" alt="RunnerNerve — Brand Identity" width="100%" /></h1>
+<h1 align="center"><img src="https://raw.githubusercontent.com/RunnerNerve/.github/6b28cea29a63dc4e98f08647b6027428acc0ed0d2e374e6f7b2ff19b6a269ebf/profile/assets/neon-v1.8/banners/brand.png" alt="RunnerNerve — Brand Identity" width="100%" /></h1>
 
 ## Unified Neon v1.8
 
-The existing artwork is retained unchanged while a name-only wordmark update is prepared. Some artwork temporarily displays the former project name, RunnerDeck; RunnerNerve is the current project name.
+The existing Neon v1.8 artwork has a name-only update to RunnerNerve. [Name-only asset manifest](https://github.com/RunnerNerve/.github/blob/6b28cea29a63dc4e98f08647b6027428acc0ed0d2e374e6f7b2ff19b6a269ebf/profile/assets/neon-v1.8/name-only-manifest.json) documents those replacements; the original artwork and the original asset manifest remain preserved.
 
 Use the [asset manifest](https://github.com/RunnerNerve/.github/blob/172373f577eefe28b11544a05f4cb08ee57febf7847cd2b98a7e92536dd1527b/profile/assets/neon-v1.8/manifest.json) for the published artwork. Pair 44% cards under a compact section header. Use a single 3:1 banner and meaningful link alternatives. Reserve cyan `#00EAFC` for emphasis, green `#00DF36` for accents, blue `#11A1F2` for edges, violet `#9243F5` for light trails and turquoise `#00CCA8` for dividers. Earlier palettes and review notes below document previous versions.
 
