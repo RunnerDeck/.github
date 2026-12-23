@@ -1,5 +1,0 @@
-# RunnerNerve visual migration candidate — unpublished
-
-Active candidate assets are in `assets/neon-v1.9-runnernerve/`. The 43 current SVGs were obtained from the existing public `.github` main and carried forward; two contain the new text. The 18 banner and two subtitle PNGs are newly authored vector-based designs, not altered copies of flattened old banners. The editable SVG source is in `editable-masters/`. The logo is derived from the existing project-owned private Docs provisional monogram, with only its name updated. The nine `historical-derivatives/` SVGs are optional updated derivatives, not a replacement for historical evidence.
-
-The original public Neon artwork and all original source files were left untouched. Third-party trademarks remain descriptive only. No official release, visual integration test, trademark clearance or owner approval of this specific artwork is claimed. Raster checks: PNG dimensions verified using PIL, all SVG documents XML parsed, 20 new designs visually inspected as a contact sheet. No GUI integration or icon size test performed. New active asset SHA-256 manifest and overall candidate digests included.
