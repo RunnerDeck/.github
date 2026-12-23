@@ -1,8 +1,8 @@
-<h1 align="center"><img src="https://raw.githubusercontent.com/RunnerNerve/.github/172373f577eefe28b11544a05f4cb08ee57febf7847cd2b98a7e92536dd1527b/profile/assets/neon-v1.8/banners/design.png" alt="RunnerNerve — Design System" width="100%" /></h1>
+<h1 align="center"><img src="https://raw.githubusercontent.com/RunnerNerve/.github/6b28cea29a63dc4e98f08647b6027428acc0ed0d2e374e6f7b2ff19b6a269ebf/profile/assets/neon-v1.8/banners/design.png" alt="RunnerNerve — Design System" width="100%" /></h1>
 
 [Organization Hub](../README.md) · [Organization handbook](../organization/README.md) · [Brand system](../profile/BRANDING.md)
 
-**Technical specification 1.0.0-draft** · [Neon v1.8 assets](https://github.com/RunnerNerve/.github/blob/172373f577eefe28b11544a05f4cb08ee57febf7847cd2b98a7e92536dd1527b/profile/assets/neon-v1.8/manifest.json)
+**Technical specification 1.0.0-draft** · [Neon v1.8 assets](https://github.com/RunnerNerve/.github/blob/172373f577eefe28b11544a05f4cb08ee57febf7847cd2b98a7e92536dd1527b/profile/assets/neon-v1.8/manifest.json) · [Name-only asset manifest](https://github.com/RunnerNerve/.github/blob/6b28cea29a63dc4e98f08647b6027428acc0ed0d2e374e6f7b2ff19b6a269ebf/profile/assets/neon-v1.8/name-only-manifest.json)
 
 The public GitHub pages use static banners, badges and cards. The standalone component preview demonstrates earlier design work. Formal accessibility and cross-platform visual acceptance remain open.
 

@@ -1,4 +1,4 @@
-<h1 align="center"><img src="https://raw.githubusercontent.com/RunnerNerve/.github/172373f577eefe28b11544a05f4cb08ee57febf7847cd2b98a7e92536dd1527b/profile/assets/neon-v1.8/banners/process.png" alt="RunnerNerve — Development Process" width="100%" /></h1>
+<h1 align="center"><img src="https://raw.githubusercontent.com/RunnerNerve/.github/6b28cea29a63dc4e98f08647b6027428acc0ed0d2e374e6f7b2ff19b6a269ebf/profile/assets/neon-v1.8/banners/process.png" alt="RunnerNerve — Development Process" width="100%" /></h1>
 
 [Organization Hub](../README.md) · [Organization handbook](../organization/README.md) · [Brand system](../profile/BRANDING.md)
 
